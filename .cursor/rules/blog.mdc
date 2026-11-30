@@ -34,7 +34,7 @@ Drafts render in `next dev` and when `VERCEL_ENV=preview`. They are hidden when 
 
 `heroImage.src` is a file under `public/` that exists, or an `https` URL on `images.unsplash.com` or `images.pexels.com` (see `images.remotePatterns` in `next.config.mjs`). A remote hero needs `width`, `height`, `alt`, and `heroImageCredit` with `photographer` and an `https` photo-page `url`. Quote any URL that contains `&`.
 
-The article layout adds one `<CtaBlock>` (link to `https://app.logym.fit/`) unless the MDX already includes `<CtaBlock>`. Child text replaces the default sentence.
+The article layout adds one `<CtaBlock>` (an early access email form) unless the MDX already includes `<CtaBlock>`. Child text replaces the default sentence.
 
 `/sitemap.xml` and `/blog/rss.xml` pick up published posts on build. Do not edit them by hand.
 

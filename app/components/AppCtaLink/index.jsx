@@ -1,20 +1,11 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
-import { appCtaUrl, trackCtaClick } from '@/lib/analytics';
+import EarlyAccessButton from '@/app/components/EarlyAccess/EarlyAccessButton';
 
-export default function AppCtaLink({ location, className, children }) {
-  const pathname = usePathname() || '/';
-
+export default function AppCtaLink({ location, className, children = 'Get early access' }) {
   return (
-    <a
-      className={className}
-      href={appCtaUrl(pathname)}
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={() => trackCtaClick(location, pathname)}
-    >
+    <EarlyAccessButton location={location} className={className}>
       {children}
-    </a>
+    </EarlyAccessButton>
   );
 }

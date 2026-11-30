@@ -1,12 +1,11 @@
 'use client'
 
 import { useState, useEffect } from 'react';
-import { usePathname } from 'next/navigation';
 import styles from './style.module.scss';
-import { CTA_LOCATION, appCtaUrl, trackCtaClick } from '@/lib/analytics';
+import EarlyAccessButton from '@/app/components/EarlyAccess/EarlyAccessButton';
+import { CTA_LOCATION } from '@/lib/analytics';
 
 const CaseStudy = () => {
-  const pathname = usePathname() || '/casestudy';
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentImage, setCurrentImage] = useState(0);
   const [isMounted, setIsMounted] = useState(false);
@@ -221,15 +220,12 @@ const CaseStudy = () => {
       {/* Footer */}
       <footer className={styles.footer}>
         <div className={styles.footerLinks}>
-          <a
-            href={appCtaUrl(pathname)}
-            target="_blank"
-            rel="noopener noreferrer"
+          <EarlyAccessButton
+            location={CTA_LOCATION.caseStudy}
             className={styles.footerLink}
-            onClick={() => trackCtaClick(CTA_LOCATION.caseStudy, pathname)}
           >
-            Visit the App
-          </a>
+            Get early access
+          </EarlyAccessButton>
           <span className={styles.separator}>|</span>
           <a
             href="/"
