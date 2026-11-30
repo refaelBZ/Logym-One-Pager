@@ -21,7 +21,7 @@ export default function SiteHeader({ variant = 'site', current }) {
         </Link>
         {variant === 'site' ? (
           <AppCtaLink className={styles.cta} location={CTA_LOCATION.header}>
-            Log a workout
+            Get early access
           </AppCtaLink>
         ) : null}
       </nav>

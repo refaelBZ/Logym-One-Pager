@@ -1,4 +1,4 @@
-import AppCtaLink from '@/app/components/AppCtaLink';
+import EarlyAccessForm from '@/app/components/EarlyAccess/EarlyAccessForm';
 import { CTA_LOCATION } from '@/lib/analytics';
 import { CTA_TEXT } from '@/lib/site';
 import styles from './style.module.scss';
@@ -9,9 +9,7 @@ export default function CtaBlock({ children, location = CTA_LOCATION.blogPost })
   return (
     <aside className={styles.cta}>
       <p className={styles.text}>{text}</p>
-      <AppCtaLink className={styles.button} location={location}>
-        Log a workout
-      </AppCtaLink>
+      <EarlyAccessForm location={location} />
     </aside>
   );
 }

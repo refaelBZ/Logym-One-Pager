@@ -1,14 +1,13 @@
 "use client";
-import { usePathname } from "next/navigation";
 import styles from "./style.module.scss";
 import { useImmediateAnimation } from "../../hooks/useScrollAnimation";
-import Button from "../Button"; // ייבוא רכיב הכפתור החדש
 import SiteHeader from "../SiteHeader";
-import { CTA_LOCATION, appCtaUrl, trackCtaClick } from "@/lib/analytics";
+import EarlyAccessButton from "../EarlyAccess/EarlyAccessButton";
+import { CTA_LOCATION } from "@/lib/analytics";
+import buttonStyles from "../Button/style.module.scss";
 
 export default function Hero() {
   const textRef = useImmediateAnimation(300);
-  const pathname = usePathname() || "/";
 
   return (
     <section className={styles.hero}>
@@ -36,16 +35,12 @@ export default function Hero() {
           <p className={`${styles.subtitle} animate-on-scroll`} data-stagger="1">
             Logym is a workout tracker with a single workout screen: log every set in seconds and see your progress over time.
           </p>
-          <Button 
-            href={appCtaUrl(pathname)}
-            className="animate-on-scroll" 
-            data-stagger="3"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackCtaClick(CTA_LOCATION.landingHero, pathname)}
+          <EarlyAccessButton
+            location={CTA_LOCATION.landingHero}
+            className={`${buttonStyles.button} animate-on-scroll`}
           >
-            Start Seeing Results
-          </Button>
+            Get early access
+          </EarlyAccessButton>
         </div>
         <div className={`${styles.mockupWrapper} animate-slide-right`}>
           {/* כאן ייכנס המוקאפ המרחף של האפליקציה, אולי עם GIF בפנים */}

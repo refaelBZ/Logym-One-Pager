@@ -95,6 +95,15 @@ export default function PrivacyPage() {
         fetched from Google’s font CDN when you browse www.logym.fit.
       </p>
 
+      <h3>Early access signup</h3>
+      <p>
+        If you submit your email on this site to ask for early access, we
+        collect that email address. We use it only to tell you when early
+        access opens and to write to you about Logym. We store it in our
+        database. You can ask us to remove it by emailing{' '}
+        <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.
+      </p>
+
       <h3>What we do not currently collect</h3>
       <ul>
         <li>Payment card or billing data (no in-app payments yet)</li>
@@ -112,7 +121,7 @@ export default function PrivacyPage() {
 
       <h2>4. How we collect data</h2>
       <ul>
-        <li>Directly from you when you sign up, log in, edit your profile, create workouts, or contact us</li>
+        <li>Directly from you when you sign up, log in, edit your profile, create workouts, ask for early access, or contact us</li>
         <li>Automatically through the app’s API when you use features</li>
         <li>Automatically on the marketing site if you consent to analytics</li>
       </ul>
@@ -189,6 +198,7 @@ export default function PrivacyPage() {
         <li>JWT sessions: expire after about 30 days unless you log out earlier</li>
         <li>Analytics data: according to your Google Analytics retention settings</li>
         <li>Support emails: kept as long as needed to resolve your request</li>
+        <li>Early access emails: kept until we email you about early access, or until you ask us to remove the address</li>
       </ul>
       <p>
         When you ask us to delete your account, we will delete or anonymize
