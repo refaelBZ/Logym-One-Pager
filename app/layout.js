@@ -23,9 +23,12 @@ export const metadata = {
   },
   description: "Logym is a workout tracker with a single workout screen: log every set in seconds and see your progress over time.",
   icons: {
-    icon: '/logym.svg',
-    shortcut: '/logym.svg',
-    apple: '/logym.svg',
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/logym.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    other: [{ rel: "manifest", url: "/site.webmanifest" }],
   },
   // Preview URLs are public enough to be crawled. Keep them out of the index.
   ...(isPreviewDeployment()
