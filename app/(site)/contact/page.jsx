@@ -48,12 +48,6 @@ export default function ContactPage() {
         Formal operator details are not finalized yet:{' '}
         <strong>{OPERATOR_PLACEHOLDER}</strong>
       </p>
-
-      <h2>App</h2>
-      <p>
-        Open the workout app at{' '}
-        <a href="https://app.logym.fit">app.logym.fit</a>.
-      </p>
     </LegalDocument>
   );
 }

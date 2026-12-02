@@ -19,7 +19,7 @@ export default function PrivacyPage() {
   return (
     <LegalDocument
       title="Privacy Policy"
-      description="This policy explains what personal data Logym collects, why we collect it, and the choices you have. It covers the marketing site (www.logym.fit) and the app (app.logym.fit)."
+      description="This policy explains what personal data Logym collects, why we collect it, and the choices you have. It covers the marketing site (www.logym.fit) and the Logym service."
     >
       <h2>1. Who is responsible</h2>
       <p>
@@ -164,8 +164,8 @@ export default function PrivacyPage() {
           or equivalent via <code>MONGO_URI</code>)
         </li>
         <li>
-          <strong>App frontend hosting:</strong> Vercel (including{' '}
-          <code>app.logym.fit</code> / Vercel project hosting)
+          <strong>Service frontend hosting:</strong> Vercel (the Logym service
+          frontend / Vercel project hosting)
         </li>
         <li>
           <strong>Marketing site hosting:</strong> Vercel (<code>www.logym.fit</code>)
