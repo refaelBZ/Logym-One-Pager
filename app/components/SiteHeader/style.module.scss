@@ -76,6 +76,10 @@
   color: $main-color;
 }
 
+.link:active {
+  color: $color-accent-pressed;
+}
+
 .cta {
   @include button-premium;
   display: inline-flex;

@@ -23,18 +23,23 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
     trackCtaClick(location, pathname);
   }
 
-  function onSubmit(event) {
+  async function onSubmit(event) {
     event.preventDefault();
+    if (status === 'submitting') return;
+
     const trimmed = email.trim();
     if (!isValidEmail(trimmed)) {
       setStatus('invalid');
       return;
     }
 
-    setStatus('success');
+    setStatus('submitting');
     trackWaitlistSubmit(location, pathname);
 
-    if (company) return;
+    if (company) {
+      setStatus('success');
+      return;
+    }
 
     const payload = buildWaitlistPayload({
       email: trimmed,
@@ -44,18 +49,28 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
       search: window.location.search,
     });
 
-    submitWaitlist(payload)
-      .then(async (response) => {
-        if (response.status !== 400) return;
+    try {
+      const response = await submitWaitlist(payload, { signal: AbortSignal.timeout(12000) });
+      if (response.status === 400) {
         let body = null;
         try {
           body = await response.json();
         } catch {
           body = null;
         }
-        if (body?.error === 'invalid_email') setStatus('invalid');
-      })
-      .catch(() => {});
+        if (body?.error === 'invalid_email') {
+          setStatus('invalid');
+          return;
+        }
+      }
+      if (!response.ok) {
+        setStatus('error');
+        return;
+      }
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    }
   }
 
   if (status === 'success') {
@@ -70,8 +85,10 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
     );
   }
 
+  const pending = status === 'submitting';
+
   return (
-    <form className={styles.form} onSubmit={onSubmit} noValidate>
+    <form className={styles.form} onSubmit={onSubmit} noValidate aria-busy={pending}>
       <label className={styles.label} htmlFor={emailId}>Email</label>
       <input
         id={emailId}
@@ -86,13 +103,14 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
         enterKeyHint="send"
         maxLength={254}
         required
+        disabled={pending}
         value={email}
         aria-invalid={status === 'invalid'}
-        aria-describedby={status === 'invalid' ? `${errorId} ${noteId}` : noteId}
+        aria-describedby={status === 'invalid' || status === 'error' ? `${errorId} ${noteId}` : noteId}
         onFocus={markOpened}
         onChange={(event) => {
           setEmail(event.target.value);
-          if (status === 'invalid') setStatus('idle');
+          if (status === 'invalid' || status === 'error') setStatus('idle');
         }}
       />
       <label className={styles.honeypot} aria-hidden="true">
@@ -106,9 +124,14 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
           onChange={(event) => setCompany(event.target.value)}
         />
       </label>
-      <button className={styles.submit} type="submit">Get early access</button>
+      <button className={styles.submit} type="submit" disabled={pending} aria-busy={pending}>
+        {pending ? 'Sending…' : 'Get early access'}
+      </button>
       {status === 'invalid' ? (
         <p className={styles.error} id={errorId} role="alert">Enter a valid email address.</p>
+      ) : null}
+      {status === 'error' ? (
+        <p className={styles.error} id={errorId} role="alert">Couldn&apos;t send that. Try again.</p>
       ) : null}
       <p className={styles.note} id={noteId}>
         We&apos;ll email you when early access opens. No spam.{' '}

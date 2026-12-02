@@ -37,7 +37,6 @@ export default function Hero() {
         tabIndex={-1}
       >
         <source src="/HeroVid.webm" type="video/webm" />
-        <source src="/Hero.webp" type="image/webp" />
       </video>
       <div className={styles.overlay} />
       <SiteHeader variant="landing" current="home" />

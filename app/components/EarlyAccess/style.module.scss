@@ -91,8 +91,21 @@
 
 .note a {
   color: $color-accent;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-inline: -4px;
+  padding-inline: 4px;
   text-underline-offset: 0.18em;
   text-decoration: underline;
+}
+
+.note a:hover {
+  color: $color-accent-hover;
+}
+
+.note a:active {
+  color: $color-accent-pressed;
 }
 
 .error {
