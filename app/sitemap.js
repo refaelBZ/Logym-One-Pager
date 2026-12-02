@@ -21,6 +21,7 @@ export default function sitemap() {
     { url: `${SITE_URL}/`, lastModified: MARKETING_UPDATED },
     { url: `${SITE_URL}/blog`, lastModified: blogUpdated },
     { url: `${SITE_URL}/tools`, lastModified: TOOLS_UPDATED },
+    { url: `${SITE_URL}/casestudy`, lastModified: MARKETING_UPDATED },
     ...TOOLS.map((tool) => ({
       url: `${SITE_URL}/tools/${tool.slug}`,
       lastModified: TOOLS_UPDATED,

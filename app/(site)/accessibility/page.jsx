@@ -17,8 +17,8 @@ export default function AccessibilityPage() {
     >
       <h2>1. Our commitment</h2>
       <p>
-        Logym aims to make the marketing site (www.logym.fit) and the workout
-        app (app.logym.fit) usable for people with diverse abilities. We use
+        Logym aims to make the marketing site (www.logym.fit) and the Logym
+        service usable for people with diverse abilities. We use
         semantic HTML, keyboard-focus styles, and a “Skip to content” link on
         the landing page and on site pages that use the shared shell.
       </p>
@@ -26,8 +26,8 @@ export default function AccessibilityPage() {
       <h2>2. Conformance target</h2>
       <p>
         We work toward WCAG 2.2 Level AA for the marketing site where
-        practical. This statement does not claim full conformance. The app is a
-        mobile-first web product and continues to improve.
+        practical. This statement does not claim full conformance. The Logym
+        service continues to improve.
       </p>
 
       <h2>3. Known limitations</h2>
