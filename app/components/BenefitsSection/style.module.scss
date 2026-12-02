@@ -124,18 +124,19 @@
 
 @media (max-width: $bp-md) {
   .benefitsContainer {
-    gap: $space-48;
+    gap: $space-24;
   }
   .intro {
     margin-bottom: $space-40;
   }
   .benefitRow, .benefitRow.reversed {
-    flex-direction: column;
-    align-items: center;
+    display: grid;
     text-align: center;
 
     .textContainer {
+      grid-area: 1 / 1;
       width: 100%;
+      padding: $space-16 + 64px + $space-12 $space-20 $space-20;
       text-align: center;
     }
 
@@ -144,9 +145,14 @@
     .iconContainer:global(.animate-slide-right),
     .iconContainer:global(.animate-slide-left):global(.animate-in),
     .iconContainer:global(.animate-slide-right):global(.animate-in) {
-      position: static;
-      order: -1;
-      margin: 0 auto $space-16;
+      grid-area: 1 / 1;
+      justify-self: center;
+      align-self: start;
+      position: relative;
+      z-index: 1;
+      width: 64px;
+      height: 64px;
+      margin: $space-16 0 0;
       transform: none;
     }
   }
