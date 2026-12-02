@@ -14,20 +14,21 @@ $color-accent-hover: #D6FF98;
 $color-accent-pressed: #A3E521;
 $color-on-accent: #101708;
 $color-on-accent-muted: #3D5A22;
+// App `text` is the strong ink. App `muted` is the only secondary ink.
+// The old #C9D1C6 / #8E988C steps are not in the app palette.
 $color-text: #A5ADA2;
-$color-text-muted: #C9D1C6;
+$color-text-muted: #A5ADA2;
 $color-text-strong: #F4F7F1;
-// App stroke is #414940. These are a step lighter so borders clear
-// WCAG 1.4.11 (3:1) against the canvas and so inputs read as controls.
-$color-border: #5C675A;
-$color-field: #141714;
-$color-field-border: #6A7668;
-// Web-only hover. A step lighter than the field border so the control
-// still clears 3:1, without introducing a second accent.
-$color-field-border-hover: #7F8C7D;
+// App `stroke`. It is the hairline in the app, including where it sits
+// under the 3:1 UI-boundary guide on this canvas.
+$color-border: #414940;
+// App recessed field: fill rgba(5, 6, 5, 0.3), border bottom stop 0.141.
+$color-field: rgba(5, 6, 5, 0.3);
+$color-field-border: rgba(244, 247, 241, 0.141);
+$color-field-border-hover: rgba(244, 247, 241, 0.22);
 $color-white: $color-text-strong;
 $color-black: #101708;
-$color-dim: #8E988C;
+$color-dim: #A5ADA2;
 $color-highlight: $color-accent;
 $color-progress: $color-accent;
 $color-track: #343A33;
@@ -59,15 +60,27 @@ $font-size-xl: 44px;
 $font-size-xxl: 44px;
 $font-size-xxxl: 56px;
 
-// Fluid roles. Section titles share one size; the clamp middle is rem + vw
-// so browser zoom still scales (WCAG 1.4.4).
-$fs-h1: clamp(2.25rem, 1.4rem + 4.2vw, 4.25rem);
-$fs-h2: clamp(1.75rem, 1.2rem + 2.6vw, 3rem);
-$fs-h3: 1.25rem;
-$fs-lead: 1.0625rem;
-$fs-body: 1rem;
-$fs-small: 0.875rem;
-$fs-caption: 0.75rem;
+// App type roles, in px so a landing heading cannot outgrow the app.
+// display 38/44/-1.5, display.hero 56/60/-2, title 26/32/-0.5,
+// heading 22/28, subheading 18/24, body 14/22, body.small 13/20.
+// $font-size-base stays 16 for long articles. The one-pager uses these roles.
+$fs-h1: 38px;
+$fs-h1-lg: 56px;
+$fs-h2: 26px;
+$fs-h3: 22px;
+$fs-lead: 18px;
+$fs-body: 14px;
+$fs-small: 13px;
+$fs-caption: 12px;
+$lh-h1: 44px;
+$lh-h1-lg: 60px;
+$lh-h2: 32px;
+$lh-h3: 28px;
+$lh-lead: 24px;
+$lh-body: 22px;
+$track-h1: -1.5px;
+$track-h1-lg: -2px;
+$track-h2: -0.5px;
 
 $font-weight-light: 400;
 // Manrope has no Medium. 600 is the regular UI weight.
@@ -88,12 +101,12 @@ $tracking-logo: -0.045em;
 
 // Figma materials (Logym file, exported to the app as materials.ts).
 // Card glass is stacked: olive gradient, then a white sheen from the top.
-$glass-sheen: linear-gradient(165deg, rgba(244, 247, 241, 0.09) 0%, rgba(244, 247, 241, 0.025) 42%, rgba(244, 247, 241, 0) 72%);
-$glass-fill: linear-gradient(155deg, rgba(52, 58, 51, 0.86) 0%, rgba(36, 40, 36, 0.9) 100%);
+$glass-sheen: linear-gradient(165deg, rgba(244, 247, 241, 0.055) 0%, rgba(244, 247, 241, 0.016) 55%, rgba(244, 247, 241, 0) 100%);
+$glass-fill: linear-gradient(155deg, rgba(52, 58, 51, 0.42) 0%, rgba(36, 40, 36, 0.42) 100%);
 $glass-border: rgba(244, 247, 241, 0.18);
-$glass-highlight: rgba(244, 247, 241, 0.28);
-$lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.34) 0%, rgba(244, 247, 241, 0.06) 48%, rgba(244, 247, 241, 0) 100%);
-$shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+$glass-highlight: rgba(244, 247, 241, 0.278);
+$lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.322) 0%, rgba(244, 247, 241, 0.051) 50%, rgba(244, 247, 241, 0) 100%);
+$shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.549);
 $shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.278);
 
 $font-family-display: var(--font-display), var(--font-body), Arial, sans-serif;

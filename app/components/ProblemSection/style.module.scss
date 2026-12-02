@@ -91,24 +91,19 @@
 }
 
 .cardTitle {
-  font-size: var(--fs-h3);
+  font-size: 22px;
   font-weight: $font-weight-bold;
-  letter-spacing: -0.01em;
-  line-height: 1.3;
-  color: $color-white;
+  letter-spacing: 0;
+  line-height: 28px;
+  color: $color-text-strong;
   margin-bottom: $space-8;
-
-  @media (min-width: $bp-lg) {
-    letter-spacing: 0;
-    line-height: calc(28 / 22);
-  }
 }
 
 .cardText {
-  font-size: var(--fs-body);
-  color: $color-text-muted;
+  font-size: 14px;
+  color: $color-text;
   font-weight: $font-weight-light;
-  line-height: 1.625;
+  line-height: 22px;
 }
 
 @media (max-width: $bp-stack) {
