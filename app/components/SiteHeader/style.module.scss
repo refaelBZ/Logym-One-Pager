@@ -11,25 +11,23 @@
   z-index: 100;
 }
 
+.landing,
+.site {
+  @include liquid-glass-bar;
+}
+
 .landing {
-  position: relative;
+  position: fixed;
   top: 0;
-  z-index: 2;
+  left: 0;
+  right: 0;
+  z-index: 100;
 }
 
 .site {
   position: sticky;
   top: 0;
-  background: rgba($background-color, 0.86);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(244, 247, 241, 0.12);
-  box-shadow: inset 0 -1px 0 rgba(244, 247, 241, 0.04);
-}
-
-.landing .logo,
-.landing .link {
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+  z-index: 100;
 }
 
 .logo {
@@ -54,11 +52,12 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: $space-16;
+  gap: $space-8;
 }
 
 .link {
-  color: $color-white;
+  @include button-glass;
+  color: $color-text-strong;
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -68,12 +67,13 @@
   line-height: $line-height-normal;
   text-decoration: none;
   white-space: nowrap;
-  transition: color $motion-base $ease-standard;
+  transition: color $motion-base $ease-standard, border-color $motion-base $ease-standard, background-color $motion-base $ease-standard;
 }
 
 .link:hover,
-.site .link[aria-current='page'] {
-  color: $main-color;
+.link[aria-current='page'] {
+  color: $color-text-strong;
+  border-color: rgba(244, 247, 241, 0.28);
 }
 
 .link:active {
@@ -107,12 +107,20 @@
 }
 
 @media (max-width: 420px) {
-  .site {
+  .header {
     padding: 0 $space-8;
+  }
+
+  .nav {
+    gap: $space-4;
   }
 
   .site .link[href='/'] {
     display: none;
+  }
+
+  .site .link {
+    padding: 0 $space-4;
   }
 
   .site .nav {

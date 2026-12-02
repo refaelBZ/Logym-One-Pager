@@ -32,6 +32,7 @@
 .hero {
   position: relative;
   overflow: hidden;
+  padding-top: $header-height;
   background: $dark-gray;
   /* padding: 64px 0 48px 0; -> padding פנימי עובר ל-heroContent */
   display: flex;

@@ -2,7 +2,6 @@
 import { useEffect, useRef } from "react";
 import styles from "./style.module.scss";
 import { useImmediateAnimation } from "../../hooks/useScrollAnimation";
-import SiteHeader from "../SiteHeader";
 import EarlyAccessButton from "../EarlyAccess/EarlyAccessButton";
 import { CTA_LOCATION } from "@/lib/analytics";
 import buttonStyles from "../Button/style.module.scss";
@@ -39,7 +38,6 @@ export default function Hero() {
         <source src="/HeroVid.webm" type="video/webm" />
       </video>
       <div className={styles.overlay} />
-      <SiteHeader variant="landing" current="home" />
       <div className={styles.heroContent}>
         <div className={styles.textWrapper} ref={textRef}>
           <h1 className={`${styles.title} animate-on-scroll`} data-stagger="0">

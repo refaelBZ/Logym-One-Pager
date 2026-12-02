@@ -86,12 +86,19 @@ $tracking-display: -0.05em;
 $tracking-heading: -0.03em;
 $tracking-logo: -0.045em;
 
-// Figma materials (Logym file, exported to the app as materials.ts).
-// Card glass is stacked: olive gradient, then a white sheen from the top.
-$glass-sheen: linear-gradient(165deg, rgba(244, 247, 241, 0.09) 0%, rgba(244, 247, 241, 0.025) 42%, rgba(244, 247, 241, 0) 72%);
-$glass-fill: linear-gradient(155deg, rgba(52, 58, 51, 0.86) 0%, rgba(36, 40, 36, 0.9) 100%);
-$glass-border: rgba(244, 247, 241, 0.18);
-$glass-highlight: rgba(244, 247, 241, 0.28);
+// One liquid-glass material: fill, frost, saturate, inner highlight, border, shadow.
+// Large sections use the ambient gradients only. Blur stays on small surfaces.
+$glass-fill: rgba($color-surface, 0.72);
+$glass-fill-solid: rgba($color-surface, 0.94);
+$glass-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.08) 0%, rgba(244, 247, 241, 0.02) 42%, rgba(244, 247, 241, 0) 72%);
+$glass-border: rgba(244, 247, 241, 0.16);
+$glass-highlight: rgba(244, 247, 241, 0.22);
+$glass-blur: 16px;
+$glass-saturate: 1.35;
+$glass-shadow: inset 0 1px 0 $glass-highlight, 0 8px 24px rgba(0, 0, 0, 0.28);
+$glass-shadow-flat: inset 0 1px 0 $glass-highlight;
+$ambient-lime: radial-gradient(ellipse 48% 38% at 92% -6%, rgba($color-accent, 0.14), transparent 64%);
+$ambient-neutral: radial-gradient(ellipse 36% 32% at 0% 100%, rgba(244, 247, 241, 0.05), transparent 68%);
 $lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.34) 0%, rgba(244, 247, 241, 0.06) 48%, rgba(244, 247, 241, 0) 100%);
 $shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
 $shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.278);

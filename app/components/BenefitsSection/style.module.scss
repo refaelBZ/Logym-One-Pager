@@ -99,7 +99,7 @@
   align-items: center;
   justify-content: center;
   border-radius: $radius-24;
-  @include liquid-glass(12px);
+  @include liquid-glass;
 }
 
 .benefitTitle {

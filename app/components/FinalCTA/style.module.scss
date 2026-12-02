@@ -43,6 +43,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: min(100%, 680px);
+  padding: $space-40 $space-24 $space-32;
+  border-radius: $radius-24;
+  @include liquid-glass;
 }
 
 .title {

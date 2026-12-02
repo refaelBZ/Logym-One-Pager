@@ -7,6 +7,7 @@ import ProgressSection from "./components/ProgressSection";
 import FinalCTA from "./components/FinalCTA";
 import Footer from "./components/Footer";
 import SkipLink from "./components/SkipLink";
+import SiteHeader from "./components/SiteHeader";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
 
 const title = "Logym - Stop Checking Boxes. Start Seeing Results.";
@@ -44,6 +45,7 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <SkipLink />
+      <SiteHeader variant="landing" current="home" />
       <main id="main" className={styles.main} tabIndex={-1}>
         <Hero />
         <ProblemSection />
