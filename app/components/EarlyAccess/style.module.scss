@@ -8,30 +8,53 @@
   gap: var(--space-12);
   width: min(100%, 420px);
   margin-top: var(--space-20);
+  margin-inline: auto;
   text-align: left;
 }
 
 .label {
-  color: var(--color-text);
-  font-size: var(--font-size-sm);
+  color: $color-text-muted;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.43;
 }
 
 .input {
   width: 100%;
   min-height: 48px;
-  padding: var(--space-12) var(--space-16);
-  border: 1px solid #6a7668;
+  padding: $space-12 $space-16;
+  border: 1px solid $color-field-border;
   border-radius: $radius-12;
   background: rgba(5, 6, 5, 0.72);
-  color: var(--color-text-strong);
+  color: $color-text-strong;
   font: inherit;
-  font-size: var(--font-size-base);
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6), inset 0 -1px 0 rgba(244, 247, 241, 0.16);
+  font-size: 16px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.549), inset 0 -1px 0 rgba(244, 247, 241, 0.14);
+}
+
+.input::placeholder {
+  color: $color-dim;
+  opacity: 1;
+}
+
+.input:hover {
+  border-color: $color-field-border-hover;
 }
 
 .input:focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid $color-accent;
   outline-offset: 2px;
+  border-color: $color-accent;
+}
+
+.input[aria-invalid='true'] {
+  border-color: $color-danger;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.549), 0 0 0 1px rgba($color-danger, 0.35);
+}
+
+.input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .honeypot {
@@ -44,6 +67,7 @@
 
 .submit {
   @include button-premium;
+  width: 100%;
   cursor: pointer;
 }
 
@@ -58,24 +82,48 @@
 .success {
   margin: 0;
   font-size: var(--font-size-sm);
-  line-height: var(--line-height-relaxed);
+  line-height: 1.57;
 }
 
 .note {
-  color: var(--color-text-muted);
+  color: $color-text;
 }
 
 .note a {
-  color: var(--color-accent);
+  color: $color-accent;
+  text-underline-offset: 0.18em;
+  text-decoration: underline;
 }
 
 .error {
-  color: var(--color-danger);
+  color: $color-danger;
 }
 
 .success {
-  color: var(--color-text-strong);
-  margin-top: var(--space-20);
+  @include card-info;
+  & {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: $space-20;
+    padding: $space-16 $space-20;
+    border-radius: $radius-16;
+    display: flex;
+    align-items: center;
+    gap: $space-12;
+    color: $color-text-strong;
+  }
+}
+
+.successMark {
+  flex-shrink: 0;
+
+  circle {
+    fill: $color-accent;
+  }
+
+  path {
+    stroke: $color-on-accent;
+  }
 }
 
 .backdrop {
@@ -86,7 +134,9 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-20);
-  background: rgba(9, 11, 9, 0.72);
+  background: rgba($color-bg, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .dialog {
@@ -94,32 +144,65 @@
   width: min(100%, 440px);
   padding: var(--space-24);
   border: 1px solid rgba(244, 247, 241, 0.16);
-  border-radius: 20px;
-  background:
-    linear-gradient(165deg, rgba(244, 247, 241, 0.08), rgba(244, 247, 241, 0) 48%),
-    var(--color-surface);
-  box-shadow: inset 0 1px 0 rgba(244, 247, 241, 0.22), var(--shadow-floating);
+  border-radius: $radius-20;
+  background: rgba($color-surface, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: $shadow-floating;
+  animation: dialog-in $motion-base $ease-standard;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .title {
   margin: 0;
+  padding-right: 44px;
   color: var(--color-text-strong);
   font-family: var(--font-display), var(--font-body), Arial, sans-serif;
-  font-size: 1.75rem;
-  letter-spacing: var(--tracking-heading);
-  line-height: var(--line-height-tight);
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .close {
   position: absolute;
   top: var(--space-12);
   right: var(--space-12);
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 $space-12;
   border: 0;
+  border-radius: $radius-12;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: transparent;
-  color: var(--color-text);
+  color: $color-text;
   font: inherit;
-  font-size: var(--font-size-sm);
+  font-size: $font-size-sm;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color $motion-base $ease-standard, color $motion-base $ease-standard;
+}
+
+.close:hover {
+  background: rgba(244, 247, 241, 0.08);
+  color: $color-text-strong;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog {
+    animation: none;
+  }
 }
 
 .dialog .form {

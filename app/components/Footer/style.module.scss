@@ -4,7 +4,7 @@
 .footer {
   background: $dark-gray;
   color: $text-color;
-  padding: $space-24 0 $space-20 0;
+  padding: $space-32 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -23,16 +23,35 @@
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: $space-8;
-  max-width: 720px;
+  list-style: none;
+  margin: 0;
   padding: 0 $space-16;
+  max-width: 720px;
+}
+
+.links li {
+  display: flex;
+  align-items: center;
+}
+
+.links li + li::before {
+  content: "";
+  width: 1px;
+  height: 12px;
+  background: rgba(244, 247, 241, 0.18);
+  margin-inline: $space-12;
 }
 
 .link {
   color: $text-color;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 $space-4;
   text-decoration: underline;
-  font-weight: $font-weight-normal;
-  transition: color 0.2s;
+  text-underline-offset: 0.18em;
+  font-weight: 600;
+  transition: color $motion-base $ease-standard;
   &:hover {
     color: $main-color;
   }
@@ -43,7 +62,12 @@
   }
 }
 
-.separator {
-  color: $border-color;
-  font-size: 1.1em;
-} 
+@media (max-width: $bp-md) {
+  .links {
+    gap: 0 $space-8;
+  }
+
+  .links li + li::before {
+    margin-inline: $space-8;
+  }
+}

@@ -22,6 +22,9 @@ $color-text-strong: #F4F7F1;
 $color-border: #5C675A;
 $color-field: #141714;
 $color-field-border: #6A7668;
+// Web-only hover. A step lighter than the field border so the control
+// still clears 3:1, without introducing a second accent.
+$color-field-border-hover: #7F8C7D;
 $color-white: $color-text-strong;
 $color-black: #101708;
 $color-dim: #8E988C;
@@ -56,10 +59,23 @@ $font-size-xl: 44px;
 $font-size-xxl: 44px;
 $font-size-xxxl: 56px;
 
+// Fluid roles. Section titles share one size; the clamp middle is rem + vw
+// so browser zoom still scales (WCAG 1.4.4).
+$fs-h1: clamp(2.25rem, 1.4rem + 4.2vw, 4.25rem);
+$fs-h2: clamp(1.75rem, 1.2rem + 2.6vw, 3rem);
+$fs-h3: 1.25rem;
+$fs-lead: 1.0625rem;
+$fs-body: 1rem;
+$fs-small: 0.875rem;
+$fs-caption: 0.75rem;
+
 $font-weight-light: 400;
-$font-weight-normal: 500;
+// Manrope has no Medium. 600 is the regular UI weight.
+$font-weight-normal: 600;
 $font-weight-medium: 600;
 $font-weight-bold: 700;
+// Space Grotesk still uses Medium for row / subheading roles.
+$font-weight-display-medium: 500;
 
 $line-height-display: 0.98;
 $line-height-tight: 1.12;
@@ -78,37 +94,46 @@ $glass-border: rgba(244, 247, 241, 0.18);
 $glass-highlight: rgba(244, 247, 241, 0.28);
 $lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.34) 0%, rgba(244, 247, 241, 0.06) 48%, rgba(244, 247, 241, 0) 100%);
 $shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
-$shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.32);
+$shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.278);
 
 $font-family-display: var(--font-display), var(--font-body), Arial, sans-serif;
 $font-family-sans: var(--font-body), Arial, sans-serif;
 $font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-// Spacing — existing steps, still the 4px grid the app uses.
+// Spacing — names stay so existing rules keep compiling.
+// Off-scale steps now alias the app scale (5→6, 15→16, 18→20, 30→32).
+// 100→96 is the web section rhythm. 64, 80 and 96 are web extras.
 $space-4: 4px;
-$space-5: 5px;
+$space-5: 6px;
+$space-6: 6px;
 $space-8: 8px;
 $space-12: 12px;
-$space-15: 15px;
+$space-14: 14px;
+$space-15: 16px;
 $space-16: 16px;
-$space-18: 18px;
+$space-18: 20px;
 $space-20: 20px;
 $space-24: 24px;
-$space-30: 30px;
+$space-30: 32px;
 $space-32: 32px;
 $space-40: 40px;
 $space-48: 48px;
 $space-56: 56px;
 $space-64: 64px;
 $space-80: 80px;
-$space-100: 100px;
+$space-96: 96px;
+$space-100: $space-96;
 
-// Radii — app scale: 8, 12, 16, 24, 32.
+// Radii — app scale: 4, 8, 12, 16, 20, 24, 32, full.
+// Old names stay as aliases.
 $radius-5: 8px;
 $radius-12: 12px;
 $radius-15: 16px;
+$radius-16: 16px;
+$radius-20: 20px;
 $radius-24: 24px;
 $radius-36: 32px;
+$radius-full: 999px;
 $radius-sm: $radius-5;
 $radius-md: $radius-12;
 $radius-lg: $radius-15;
@@ -118,8 +143,8 @@ $radius-xl: $radius-24;
 $shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(244, 247, 241, 0.06);
 $shadow-card-hover: 0 14px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(244, 247, 241, 0.08);
 $shadow-floating: 0 10px 28px rgba(0, 0, 0, 0.45);
-$shadow-cta: 0 6px 20px rgba(189, 255, 50, 0.28), 0 8px 24px rgba(0, 0, 0, 0.28);
-$shadow-cta-hover: 0 8px 24px rgba(189, 255, 50, 0.38), 0 10px 28px rgba(0, 0, 0, 0.32);
+$shadow-cta: 0 6px 20px rgba(189, 255, 50, 0.278);
+$shadow-cta-hover: 0 8px 24px rgba(189, 255, 50, 0.36);
 
 // Motion — app durations. Ease stays gentle so hovers don't snap.
 $motion-fast: 120ms;

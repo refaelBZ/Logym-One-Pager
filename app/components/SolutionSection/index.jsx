@@ -6,17 +6,20 @@ const steps = [
   {
     title: "Choose Your Workout",
     desc: "Select from ready-made workout plans or create your own from scratch.",
-    img: "/mockup-step1.png"
+    img: "/mockup-step1.png",
+    alt: "Logym home screen listing your workouts"
   },
   {
     title: "Enter Your Data",
     desc: "Log weight and reps between sets in seconds, without breaking your rhythm.",
-    img: "/mockup-step2.png"
+    img: "/mockup-step2.png",
+    alt: "Logym workout screen with weight, reps and difficulty pickers"
   },
   {
     title: "See Your Results",
     desc: "Track your progress visually and watch your hard work translate into real results.",
-    img: "/mockup-step3.png"
+    img: "/mockup-step3.png",
+    alt: "Logym progress screen showing percentage change per workout"
   }
 ];
 
@@ -32,22 +35,29 @@ export default function SolutionSection() {
           We designed a 3-step workflow that makes tracking a seamless, effortless part of your routine.
         </p>
       </div>
-      <div className={styles.graphContainer} ref={timelineRef}>
+      <ol className={styles.graphContainer} ref={timelineRef}>
         {steps.map((step, idx) => (
-          <div className={`${styles.stepNode} animate-on-scroll`} data-stagger={idx} key={idx}>
+          <li className={`${styles.stepNode} animate-on-scroll`} data-stagger={idx} key={idx}>
             <div className={styles.mockup}>
-              <img src={step.img} alt={step.title} />
+              <img
+                src={step.img}
+                alt={step.alt}
+                width={402}
+                height={402}
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div className={styles.content}>
-              <div className={styles.stepNumber}>{idx + 1}</div>
+              <div className={styles.stepNumber} aria-hidden="true">{idx + 1}</div>
               <div className={styles.textContent}>
                 <h3 className={styles.stepTitle}>{step.title}</h3>
                 <p className={styles.stepDesc}>{step.desc}</p>
               </div>
             </div>
-          </div>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   );
 } 

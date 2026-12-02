@@ -5,22 +5,27 @@
   background:
     linear-gradient(180deg, rgba(244, 247, 241, 0.28) 0%, rgba(244, 247, 241, 0) 24%),
     $main-color;
-  padding: $space-100 $space-20;
+  padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
   overflow: hidden;
+
+  @media (min-width: $bp-md) {
+    padding: $space-96 $space-24;
+  }
 }
 
 .intro {
   text-align: center;
-  margin-bottom: $space-80;
+  margin-bottom: $space-56;
   max-width: 650px;
 }
 
 .title {
   @include headingTitle;
-  line-height: 1.05;
+  color: $color-on-accent;
+  line-height: 1.12;
 
   &::before {
     content: "";
@@ -36,7 +41,7 @@
 .description {
   font-size: $font-size-base;
   color: $color-on-accent-muted;
-  line-height: $line-height-relaxed;
+  line-height: 1.57;
 }
 
 .graphContainer {
@@ -44,6 +49,9 @@
   width: 100%;
   max-width: 1080px;
   height: 640px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .stepNode {
@@ -52,6 +60,9 @@
   flex-direction: column;
   align-items: flex-start;
   width: 240px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 
   &:nth-child(1) {
     left: 0;
@@ -73,8 +84,9 @@
   aspect-ratio: 1;
   margin-bottom: $space-16;
   overflow: hidden;
-  border-radius: 28px;
-  box-shadow: $shadow-floating;
+  border-radius: $radius-24;
+  box-shadow: none;
+  border: 1px solid rgba($color-on-accent, 0.18);
   line-height: 0;
   img {
     display: block;
@@ -95,9 +107,10 @@
 
 .stepNumber {
   font-family: $font-family-display;
-  font-size: 4rem;
+  font-size: 3.5rem;
   font-weight: $font-weight-bold;
-  letter-spacing: $tracking-display;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
   line-height: 1;
   color: rgba($color-on-accent, 0.18);
   flex-shrink: 0;
@@ -109,24 +122,40 @@
 }
 
 .stepTitle {
-  font-size: 1.8rem;
+  font-size: var(--fs-h3);
   font-weight: $font-weight-bold;
-  letter-spacing: $tracking-heading;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   color: $color-on-accent;
-  margin-bottom: $space-12;
+  margin-bottom: $space-8;
   text-align: left;
+
+  @media (min-width: $bp-lg) {
+    letter-spacing: 0;
+    line-height: calc(28 / 22);
+  }
 }
 
 .stepDesc {
-  font-size: $font-size-sm;
+  font-size: var(--fs-small);
   color: $color-on-accent-muted;
-  line-height: $line-height-relaxed;
+  line-height: 1.57;
   position: relative;
   z-index: 1;
   text-align: start;
 }
 
+@media (min-width: $bp-lg) {
+  .stepNumber {
+    font-size: 4rem;
+  }
+}
+
 @media (max-width: $bp-md) {
+  .intro {
+    margin-bottom: $space-40;
+  }
+
   .graphContainer {
     height: auto;
     display: flex;

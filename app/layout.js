@@ -8,7 +8,7 @@ import '../styles/globals.scss';
 const body = Manrope({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "600", "700"],
   display: "swap",
 });
 
@@ -26,15 +26,17 @@ export const metadata = {
     template: "%s | Logym",
   },
   description: "Logym is a workout tracker with a single workout screen: log every set in seconds and see your progress over time.",
-  icons: {
-    icon: '/logym.svg',
-    shortcut: '/logym.svg',
-    apple: '/logym.svg',
-  },
   // Preview URLs are public enough to be crawled. Keep them out of the index.
   ...(isPreviewDeployment()
     ? { robots: { index: false, follow: false } }
     : {}),
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#090B09",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({ children }) {

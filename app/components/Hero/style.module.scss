@@ -19,21 +19,6 @@
   @include ken-burns-effect;
 }
 
-.bgImage {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url('/Hero.webp');
-  background-size: cover;
-  background-position: center;
-  z-index: 0;
-  border-bottom-left-radius: $radius-24;
-  border-bottom-right-radius: $radius-24;
-  @include ken-burns-effect;
-}
-
 .overlay {
   position: absolute;
   top: 0;
@@ -68,7 +53,8 @@
   max-width: 1200px;
   margin: 0 auto;
   padding: $space-64 $space-48 $space-48 $space-48; /* padding פנימי במקום ב-hero */
-  min-height: calc(100vh - $header-height); /* תואם ל-hero */
+  min-height: calc(100vh - #{$header-height}); /* תואם ל-hero */
+  min-height: calc(100svh - #{$header-height});
 }
 
 .textWrapper {
@@ -79,23 +65,21 @@
 }
 
 .mockupWrapper {
-  width: 450px;
-  height: auto;
-  @include float-effect(6s);
+  display: none;
 }
 
 .title {
-  font-size: 2.65rem;
+  font-size: var(--fs-h1);
   font-weight: $font-weight-bold;
-  letter-spacing: $tracking-display;
+  letter-spacing: -0.03em;
   color: $color-white;
   margin-bottom: $space-20;
-  line-height: 0.96;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+  line-height: 1.04;
+  text-shadow: none;
 }
 
 .subtitle {
-  font-size: 1.125rem;
+  font-size: var(--fs-lead);
   color: $color-text-muted;
   font-weight: $font-weight-light;
   margin-bottom: $space-32;
@@ -112,34 +96,10 @@
   max-width: 450px;
 }
 
-.visualPlaceholder {
-  width: 320px;
-  height: 200px;
-  background: $background-color;
-  border-radius: $radius-15;
-  margin-bottom: $space-32;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .highlight {
   display: block;
   color: $main-color;
-  text-shadow: 0 0 28px rgba($main-color, 0.35);
 }
-
-@keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-15px); }
-  100% { transform: translateY(0px); }
-}
-
-@media (min-width: $bp-lg) {
-  .title {
-    font-size: 4.35rem;
-  }
-} 
 
 @media (max-width: $bp-md) {
     .heroContent{

@@ -36,6 +36,15 @@
   --font-weight-normal: #{$font-weight-normal};
   --font-weight-medium: #{$font-weight-medium};
   --font-weight-bold: #{$font-weight-bold};
+  --font-weight-display-medium: #{$font-weight-display-medium};
+
+  --fs-h1: #{$fs-h1};
+  --fs-h2: #{$fs-h2};
+  --fs-h3: #{$fs-h3};
+  --fs-lead: #{$fs-lead};
+  --fs-body: #{$fs-body};
+  --fs-small: #{$fs-small};
+  --fs-caption: #{$fs-caption};
   --line-height-display: #{$line-height-display};
   --line-height-tight: #{$line-height-tight};
   --line-height-normal: #{$line-height-normal};
@@ -46,8 +55,10 @@
 
   --space-4: #{$space-4};
   --space-5: #{$space-5};
+  --space-6: #{$space-6};
   --space-8: #{$space-8};
   --space-12: #{$space-12};
+  --space-14: #{$space-14};
   --space-15: #{$space-15};
   --space-16: #{$space-16};
   --space-18: #{$space-18};
@@ -60,13 +71,16 @@
   --space-56: #{$space-56};
   --space-64: #{$space-64};
   --space-80: #{$space-80};
+  --space-96: #{$space-96};
   --space-100: #{$space-100};
 
   --radius-sm: #{$radius-sm};
   --radius-md: #{$radius-md};
   --radius-lg: #{$radius-lg};
   --radius-xl: #{$radius-xl};
+  --radius-20: #{$radius-20};
   --radius-2xl: #{$radius-36};
+  --radius-full: #{$radius-full};
 
   --shadow-card: #{$shadow-card};
   --shadow-card-hover: #{$shadow-card-hover};
@@ -93,6 +107,22 @@ html {
   text-rendering: optimizeLegibility;
 }
 
+@media (min-width: $bp-md) {
+  :root {
+    --fs-lead: 1.125rem;
+  }
+}
+
+@media (min-width: $bp-lg) {
+  :root {
+    --fs-h3: 1.375rem;
+  }
+
+  h3 {
+    letter-spacing: 0;
+  }
+}
+
 /* CSS Reset - ביטול default margins של headings ו-paragraphs */
 h1, h2, h3, h4, h5, h6, p {
   margin: 0;
@@ -104,19 +134,36 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
 }
 
+h1, h2 {
+  text-wrap: balance;
+}
+
 h1 {
-  letter-spacing: -0.04em;
-  line-height: 1.05;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
 }
 
 h2 {
   letter-spacing: -0.03em;
-  line-height: 1.15;
+  line-height: 1.12;
 }
 
 h3, h4, h5, h6 {
-  letter-spacing: -0.02em;
-  line-height: 1.2;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 3px;
 }
 
 * {
@@ -146,6 +193,14 @@ body {
   padding: 0;
   direction: ltr;
   accent-color: $color-accent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -156,5 +211,22 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .animate-on-scroll,
+  [class*='animate-slide'],
+  [class*='animate-scale'] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .ken-burns,
+  .ken-burns.ken-burns-active {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  video {
+    animation: none !important;
   }
 }

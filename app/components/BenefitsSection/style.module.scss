@@ -3,12 +3,16 @@
 
 .benefitsSection {
   @include canvas-glow;
-  padding: $space-100 $space-20;
+  padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
   position: relative;
   overflow: hidden;
+
+  @media (min-width: $bp-md) {
+    padding: $space-96 $space-24;
+  }
 }
 
 .backgroundVisual {
@@ -23,6 +27,7 @@
   background-position: center;
   opacity: 0.1;
   filter: blur(20px);
+  pointer-events: none;
 }
 
 .benefitsSection::before {
@@ -37,7 +42,7 @@
 
 .intro {
   text-align: center;
-  margin-bottom: $space-100;
+  margin-bottom: $space-56;
   position: relative;
   z-index: 2;
 }
@@ -56,7 +61,7 @@
     margin: 0 auto $space-20;
     border-radius: 2px;
     background: $main-color;
-    box-shadow: 0 0 14px rgba($main-color, 0.7);
+    box-shadow: none;
   }
 }
 
@@ -82,67 +87,62 @@
 
 .textContainer {
   flex: 1;
-  @include card-style;
-
+  @include card-info;
 }
 
 .iconContainer {
   flex-shrink: 0;
   color: $main-color;
-  width: 96px;
-  height: 96px;
+  width: 80px;
+  height: 80px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 28px;
-  border: 1px solid rgba(244, 247, 241, 0.14);
+  border-radius: $radius-24;
+  border: 1px solid rgba(244, 247, 241, 0.10);
   background:
-    linear-gradient(165deg, rgba(244, 247, 241, 0.08), rgba(244, 247, 241, 0) 55%),
-    radial-gradient(circle at 50% 30%, rgba($main-color, 0.22), rgba($main-color, 0.04) 62%, transparent 74%);
-  box-shadow:
-    inset 0 1px 0 rgba(244, 247, 241, 0.2),
-    0 8px 22px rgba($main-color, 0.12);
-  filter: drop-shadow(0 0 10px rgba($main-color, 0.25));
+    linear-gradient(180deg, rgba(244, 247, 241, 0.051) 0%, rgba(244, 247, 241, 0) 40%),
+    rgba(244, 247, 241, 0.06);
+  box-shadow: none;
 }
 
 .benefitTitle {
-  font-size: 1.5rem;
+  font-size: var(--fs-h3);
   font-weight: $font-weight-bold;
-  letter-spacing: $tracking-heading;
-  line-height: $line-height-tight;
-  color: $main-color;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  color: $color-text-strong;
   margin-bottom: $space-8;
+
+  @media (min-width: $bp-lg) {
+    letter-spacing: 0;
+    line-height: calc(28 / 22);
+  }
 }
 
 .benefitText {
-  font-size: 1.0625rem;
+  font-size: var(--fs-body);
   color: $color-text-muted;
-  line-height: $line-height-relaxed;
+  line-height: 1.625;
 }
 
 @media (max-width: $bp-md) {
-  .benefitsSection {
-    padding: $space-80 $space-20;
-  }
-  .title {
-    font-size: 2.2rem;
-  }
   .benefitsContainer {
-    gap: $space-80;
+    gap: $space-48;
   }
-  .intro{
-    margin-bottom: 50px;
+  .intro {
+    margin-bottom: $space-40;
   }
   .benefitRow, .benefitRow.reversed {
     flex-direction: column;
     text-align: center;
     position: relative;
-    
+
     .textContainer {
       position: relative;
       padding-top: 50px;
     }
-    
+
     .iconContainer {
       position: absolute;
       top: -50px;
@@ -150,15 +150,9 @@
       transform: translateX(-50%);
       z-index: 10;
       margin: 0;
-      border-radius: 50%;
-      width: $space-100;
-      height: $space-100;
-      border: 1px solid rgba(244, 247, 241, 0.16);
-      background:
-        linear-gradient(165deg, rgba(244, 247, 241, 0.1), rgba(244, 247, 241, 0) 55%),
-        radial-gradient(circle, rgba($main-color, 0.22) 0%, rgba($main-color, 0.04) 68%);
-      
-
+      border-radius: $radius-24;
+      width: 80px;
+      height: 80px;
     }
   }
 } 

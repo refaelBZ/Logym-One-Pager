@@ -2,13 +2,17 @@
 @import "../../../styles/mixins";
 
 .problemSection {
-  padding: $space-80 $space-20;
+  padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
   @include canvas-glow;
   position: relative;
   overflow: hidden;
+
+  @media (min-width: $bp-md) {
+    padding: $space-96 $space-24;
+  }
 }
 
 .backgroundVisual {
@@ -23,6 +27,7 @@
   background-position: center;
   opacity: 0.1;
   filter: blur(20px);
+  pointer-events: none;
 }
 
 .problemSection::before {
@@ -53,7 +58,7 @@
     margin: 0 auto $space-20;
     border-radius: 2px;
     background: $main-color;
-    box-shadow: 0 0 14px rgba($main-color, 0.7);
+    box-shadow: none;
   }
 }
 
@@ -69,21 +74,11 @@
 }
 
 .card {
-  @include card-style;
-  width: 350px;
-  // height: 200px;
-//   flex: 1 1 280px;
-  text-align: center;
-  padding: $space-30;
-  transition: border-color $motion-base $ease-standard, box-shadow $motion-base $ease-standard, background-color $motion-base $ease-standard, color $motion-base $ease-standard;
-  &:hover{
-    cursor: pointer;
-    .cardTitle{
-      color: $main-color;
-    }
-    .cardText{
-      color: $color-white;
-    }
+  @include card-info;
+  & {
+    width: 350px;
+    text-align: center;
+    padding: $space-32;
   }
 }
 
@@ -93,23 +88,27 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  filter: drop-shadow(0 0 12px rgba($main-color, 0.45));
 }
 
 .cardTitle {
-  font-size: 1.25rem;
+  font-size: var(--fs-h3);
   font-weight: $font-weight-bold;
-  letter-spacing: $tracking-heading;
-  line-height: $line-height-tight;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   color: $color-white;
   margin-bottom: $space-8;
+
+  @media (min-width: $bp-lg) {
+    letter-spacing: 0;
+    line-height: calc(28 / 22);
+  }
 }
 
 .cardText {
-  font-size: $font-size-base;
+  font-size: var(--fs-body);
   color: $color-text-muted;
   font-weight: $font-weight-light;
-  line-height: $line-height-relaxed;
+  line-height: 1.625;
 }
 
 @media (max-width: $bp-stack) {
@@ -120,11 +119,11 @@
   }
   .card {
     max-width: 90vw;
-    &:hover {
-      transform: none;
-    }
   }
+}
+
+@media (max-width: $bp-md) {
   .sectionTitle {
-    font-size: 1.8rem;
+    margin-bottom: $space-40;
   }
 } 
