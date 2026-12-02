@@ -22,7 +22,7 @@
 
 .description {
   font-size: $font-size-base;
-  color: darken($main-color, 50%);
+  color: $color-on-accent-muted;
   line-height: $line-height-relaxed;
 }
 
@@ -65,7 +65,7 @@
     width: 100%;
     max-width: 250px;
     border-radius: $radius-24;
-    box-shadow: 0px 20px 40px rgba($color-black, 0.2);
+    box-shadow: $shadow-floating;
   }
 }
 
@@ -78,9 +78,12 @@
 }
 
 .stepNumber {
+  font-family: $font-family-display;
   font-size: 4rem;
   font-weight: $font-weight-bold;
-  color: rgba($background-color, 0.1);
+  letter-spacing: $tracking-display;
+  line-height: 1;
+  color: rgba($color-on-accent, 0.18);
   flex-shrink: 0;
 }
 
@@ -91,14 +94,15 @@
 .stepTitle {
   font-size: 1.8rem;
   font-weight: $font-weight-bold;
-  color: $background-color;
+  letter-spacing: $tracking-heading;
+  color: $color-on-accent;
   margin-bottom: $space-12;
   text-align: left;
 }
 
 .stepDesc {
   font-size: $font-size-sm;
-  color: darken($main-color, 55%);
+  color: $color-on-accent-muted;
   line-height: $line-height-relaxed;
   position: relative;
   z-index: 1;

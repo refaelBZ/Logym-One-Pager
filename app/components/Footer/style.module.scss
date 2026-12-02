@@ -36,6 +36,11 @@
   &:hover {
     color: $main-color;
   }
+  &:focus-visible {
+    outline: 2px solid $main-color;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
 }
 
 .separator {

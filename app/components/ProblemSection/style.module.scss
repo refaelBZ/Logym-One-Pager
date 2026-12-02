@@ -65,7 +65,7 @@
 //   flex: 1 1 280px;
   text-align: center;
   padding: $space-30;
-  transition: all 0.3s ease;
+  transition: border-color $motion-base $ease-standard, box-shadow $motion-base $ease-standard, background-color $motion-base $ease-standard, color $motion-base $ease-standard;
   &:hover{
     cursor: pointer;
     .cardTitle{
@@ -109,7 +109,6 @@
     max-width: 90vw;
     &:hover {
       transform: none;
-      box-shadow: none;
     }
   }
   .sectionTitle {

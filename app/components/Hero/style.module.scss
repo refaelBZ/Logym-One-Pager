@@ -40,7 +40,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba($background-color,0.68); // כהות קלה מעל התמונה
+  background: rgba($background-color, 0.7); // כהות קלה מעל התמונה
   z-index: 1;
 }
 
@@ -87,9 +87,10 @@
 .title {
   font-size: 3.2rem;
   font-weight: $font-weight-bold;
+  letter-spacing: $tracking-display;
   color: $color-white;
   margin-bottom: $space-18;
-  line-height: 1.1;
+  line-height: $line-height-display;
 }
 
 .subtitle {

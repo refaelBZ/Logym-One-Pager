@@ -20,14 +20,22 @@
 .site {
   position: sticky;
   top: 0;
-  background: $background-color;
+  background: rgba($background-color, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid $border-color;
+}
+
+.landing .logo,
+.landing .link {
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
 }
 
 .logo {
   color: $color-white;
+  font-family: $font-family-display;
   font-size: $font-size-lg;
-  font-weight: $font-weight-normal;
+  font-weight: $font-weight-bold;
   letter-spacing: $tracking-logo;
   text-decoration: none;
 }
@@ -48,10 +56,11 @@
 .link {
   color: $color-white;
   font-size: $font-size-sm;
-  font-weight: $font-weight-normal;
+  font-weight: $font-weight-medium;
   line-height: $line-height-normal;
   text-decoration: none;
   white-space: nowrap;
+  transition: color $motion-base $ease-standard;
 }
 
 .link:hover,
@@ -63,11 +72,11 @@
   @include button-premium;
   display: inline-flex;
   align-items: center;
-  padding: $space-8 $space-16;
-  border-radius: $radius-12;
-  font-family: var(--font-geist-sans), Arial, sans-serif;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 $space-16;
+  border-radius: $radius-md;
   font-size: $font-size-sm;
-  line-height: $line-height-tight;
   white-space: nowrap;
 }
 
@@ -77,6 +86,11 @@
   }
 
   .site .nav {
-    gap: $space-12;
+    gap: $space-8;
+  }
+
+  .site .cta {
+    padding: 0 $space-12;
+    letter-spacing: 0;
   }
 }

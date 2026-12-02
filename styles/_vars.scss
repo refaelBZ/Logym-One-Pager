@@ -1,22 +1,36 @@
-// Shared design tokens for the landing page and the blog.
-// Existing names ($main-color, $background-color, and the rest) stay so
-// current rules compile to the same CSS.
+// Shared design tokens for the landing page, blog, tools, and legal pages.
+// Names ($main-color, $background-color, and the rest) stay so existing
+// rules keep compiling. Values track the LoGym app theme in
+// Logym-App apps/mobile/src/ui/tokens (colors, type, scale, effects),
+// adapted for a marketing site: same canvas, lime, and type pairing,
+// with web sizes left large enough to read.
 
-// Colors
-$color-bg: #1A1A1A;
-$color-surface: #242424;
-$color-accent: #eaff00;
-$color-text: #98989c;
-$color-text-muted: #D9D9D9;
-$color-border: #424242;
-$color-white: #ffffff;
-$color-black: #000000;
-$color-dim: #666666;
-$color-highlight: #ff0;
-$color-progress: #00ff88;
-$color-track: #333333;
-// Marketing gray is about 6:1 on the background. Long articles use a lighter body color.
-$color-text-article: #e8e8ea;
+// Colors — app palette (canvas, card, lime, ink)
+$color-bg: #090B09;
+$color-surface: #1C201C;
+$color-raised: #2A2F2A;
+$color-accent: #BDFF32;
+$color-accent-hover: #D6FF98;
+$color-accent-pressed: #A3E521;
+$color-on-accent: #101708;
+$color-on-accent-muted: #3D5A22;
+$color-text: #A5ADA2;
+$color-text-muted: #C9D1C6;
+$color-text-strong: #F4F7F1;
+// App stroke is #414940. These are a step lighter so borders clear
+// WCAG 1.4.11 (3:1) against the canvas and so inputs read as controls.
+$color-border: #5C675A;
+$color-field: #141714;
+$color-field-border: #6A7668;
+$color-white: $color-text-strong;
+$color-black: #101708;
+$color-dim: #8E988C;
+$color-highlight: $color-accent;
+$color-progress: $color-accent;
+$color-track: #343A33;
+$color-danger: #FF6B5C;
+// Long articles sit a step under the heading ink so titles still lead.
+$color-text-article: #E4EBE0;
 
 $main-color: $color-accent;
 $background-color: $color-bg;
@@ -32,7 +46,8 @@ $header-height: 64px;
 $content-width: 720px;
 $content-wide: 960px;
 
-// Typography
+// Typography — sizes stay on the marketing scale. The app's display
+// face is Space Grotesk; body is Manrope (set in app/layout.js).
 $font-size-xs: 12px;
 $font-size-sm: 14px;
 $font-size-base: 16px;
@@ -44,17 +59,22 @@ $font-size-xxxl: 48px;
 $font-weight-light: 400;
 $font-weight-normal: 500;
 $font-weight-medium: 600;
-$font-weight-bold: 800;
+$font-weight-bold: 700;
 
-$line-height-tight: 1.2;
+$line-height-display: 1.05;
+$line-height-tight: 1.15;
 $line-height-normal: 1.5;
-$line-height-relaxed: 1.7;
-$tracking-logo: 1px;
+$line-height-relaxed: 1.65;
 
-$font-family-sans: var(--font-geist-sans), Arial, sans-serif;
-$font-family-mono: var(--font-geist-mono), ui-monospace, monospace;
+$tracking-display: -0.04em;
+$tracking-heading: -0.025em;
+$tracking-logo: -0.04em;
 
-// Spacing
+$font-family-display: var(--font-display), var(--font-body), Arial, sans-serif;
+$font-family-sans: var(--font-body), Arial, sans-serif;
+$font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+// Spacing — existing steps, still the 4px grid the app uses.
 $space-4: 4px;
 $space-5: 5px;
 $space-8: 8px;
@@ -73,16 +93,29 @@ $space-64: 64px;
 $space-80: 80px;
 $space-100: 100px;
 
-// Radii
-$radius-5: 5px;
+// Radii — app scale: 8, 12, 16, 24, 32.
+$radius-5: 8px;
 $radius-12: 12px;
-$radius-15: 15px;
+$radius-15: 16px;
 $radius-24: 24px;
-$radius-36: 36px;
+$radius-36: 32px;
 $radius-sm: $radius-5;
 $radius-md: $radius-12;
 $radius-lg: $radius-15;
 $radius-xl: $radius-24;
+
+// Elevation — app effects: soft black float, restrained lime CTA glow.
+$shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(244, 247, 241, 0.06);
+$shadow-card-hover: 0 14px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(244, 247, 241, 0.08);
+$shadow-floating: 0 10px 28px rgba(0, 0, 0, 0.45);
+$shadow-cta: 0 6px 20px rgba(189, 255, 50, 0.28), 0 8px 24px rgba(0, 0, 0, 0.28);
+$shadow-cta-hover: 0 8px 24px rgba(189, 255, 50, 0.38), 0 10px 28px rgba(0, 0, 0, 0.32);
+
+// Motion — app durations. Ease stays gentle so hovers don't snap.
+$motion-fast: 120ms;
+$motion-base: 180ms;
+$motion-slow: 260ms;
+$ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
 
 // Breakpoints
 $bp-md: 768px;
