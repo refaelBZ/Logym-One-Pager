@@ -14,8 +14,8 @@
     font-family: $font-family-display;
     font-size: var(--fs-h2);
     font-weight: $font-weight-bold;
-    letter-spacing: -0.5px;
-    line-height: 32px;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
     color: $color-text-strong;
     margin-bottom: $space-16;
   }
@@ -23,8 +23,8 @@
     font-family: $font-family-display;
     font-size: var(--fs-h2);
     font-weight: $font-weight-bold;
-    letter-spacing: -0.5px;
-    line-height: 32px;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
     color: $color-text-strong;
     margin-bottom: $space-16;
   }
@@ -37,49 +37,48 @@
   @mixin canvas-glow {
     background-color: $color-bg;
     background-image:
-      radial-gradient(ellipse 110% 56% at 95% -4%, rgba($color-accent, 0.251) 0%, rgba($color-accent, 0.075) 48%, transparent 100%),
-      radial-gradient(ellipse 115% 46% at -25% 77%, rgba($color-accent, 0.129) 0%, rgba($color-accent, 0.039) 48%, transparent 100%);
+      radial-gradient(ellipse 55% 42% at 92% -8%, rgba($color-accent, 0.14), transparent 62%),
+      radial-gradient(ellipse 48% 36% at -8% 108%, rgba($color-accent, 0.07), transparent 58%);
   }
 
-  // Static information cards. No drop shadow: only floating surfaces cast one.
-  @mixin card-info {
-    position: relative;
+  // Restrained liquid glass. Translucent surface, frost, a 1px inner
+  // highlight, and a soft shadow. Solid surface when blur is unavailable.
+  @mixin liquid-glass($blur: 16px) {
     background:
-      linear-gradient(180deg, rgba(244, 247, 241, 0.051) 0%, rgba(244, 247, 241, 0) 40%),
-      rgba(244, 247, 241, 0.06);
-    border: 1px solid rgba(244, 247, 241, 0.098);
-    border-radius: $radius-20;
-    padding: $space-32;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    box-shadow: none;
+      linear-gradient(180deg, rgba(244, 247, 241, 0.08) 0%, rgba(244, 247, 241, 0.02) 42%, rgba(244, 247, 241, 0) 72%),
+      rgba($color-surface, 0.72);
+    border: 1px solid rgba(244, 247, 241, 0.16);
+    backdrop-filter: blur(#{$blur}) saturate(1.35);
+    -webkit-backdrop-filter: blur(#{$blur}) saturate(1.35);
+    box-shadow:
+      inset 0 1px 0 rgba(244, 247, 241, 0.22),
+      0 8px 24px rgba(0, 0, 0, 0.28);
 
     @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
       background: $color-surface;
+      box-shadow: inset 0 1px 0 rgba(244, 247, 241, 0.22);
     }
+  }
+
+  @mixin card-info {
+    position: relative;
+    border-radius: $radius-20;
+    padding: $space-32;
+    @include liquid-glass;
   }
 
   // Whole-card tap targets (blog and tool cards). Not used on the landing page.
   @mixin card-interactive {
     position: relative;
-    background:
-      linear-gradient(180deg, rgba(244, 247, 241, 0.086) 0%, rgba(244, 247, 241, 0.024) 42%, rgba(244, 247, 241, 0) 70%),
-      linear-gradient(180deg, rgba(52, 58, 51, 0.42), rgba(36, 40, 36, 0.42));
-    border: 1px solid rgba(244, 247, 241, 0.28);
     border-radius: $radius-20;
     padding: $space-32;
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    box-shadow: none;
     transition: border-color $motion-base $ease-standard;
 
     &:hover {
-      border-color: rgba(244, 247, 241, 0.34);
+      border-color: rgba(244, 247, 241, 0.28);
     }
 
-    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-      background: $color-surface;
-    }
+    @include liquid-glass(18px);
   }
 
   @mixin card-style {
@@ -146,26 +145,29 @@
   text-align: center;
   text-decoration: none;
   font-family: $font-family-sans;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 20px;
+  font-size: $font-size-base;
+  font-weight: $font-weight-bold;
+  letter-spacing: 0.01em;
+  line-height: 1;
   color: $color-on-accent;
   min-height: 52px;
-  padding: 0 20px;
+  padding: 0 $space-32;
   border-radius: $radius-lg;
   background: $lime-sheen, $main-color;
   box-shadow:
-    inset 0 1px 0 rgba(244, 247, 241, 0.698),
+    inset 0 1px 0 rgba(244, 247, 241, 0.7),
     $shadow-glow;
   transition: background-color $motion-base $ease-standard, box-shadow $motion-base $ease-standard, transform $motion-fast $ease-standard;
 
   &:hover {
-    filter: brightness(1.04);
+    background: $lime-sheen, $color-accent-hover;
+    box-shadow:
+      inset 0 1px 0 rgba(244, 247, 241, 0.8),
+      0 8px 24px rgba(189, 255, 50, 0.36);
   }
 
   &:active {
-    filter: brightness(0.96);
+    background: $color-accent-pressed;
     transform: scale(0.98);
   }
 
@@ -189,7 +191,6 @@
       border-color: rgba(244, 247, 241, 0.08);
       color: rgba(244, 247, 241, 0.35);
       box-shadow: none;
-      filter: none;
       transform: none;
     }
   }
@@ -228,10 +229,9 @@
   
   @mixin input {
     border: 1px solid $color-field-border;
-    border-radius: $radius-12;
+    border-radius: $radius-md;
     background-color: $color-field;
-    box-shadow: $shadow-inset;
-    padding: $space-12 $space-14;
+    padding: $space-12 $space-16;
     font-size: $font-size-base;
     line-height: $line-height-normal;
     display: flex;

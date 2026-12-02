@@ -49,7 +49,7 @@
   @include headingTitle;
   color: $color-white;
   margin-bottom: $space-24;
-  line-height: 32px;
+  line-height: 1.12;
   max-width: 14em;
 
   &::before {
@@ -65,13 +65,11 @@
 }
 
 .subtitle {
-  font-family: $font-family-display;
-  font-size: 18px;
-  font-weight: 500;
-  color: $color-text;
+  font-size: var(--fs-lead);
+  color: $color-text-muted;
   margin-bottom: $space-40;
   max-width: 42ch;
-  line-height: 24px;
+  line-height: 1.6;
 }
 
 @media (min-width: $bp-md) {

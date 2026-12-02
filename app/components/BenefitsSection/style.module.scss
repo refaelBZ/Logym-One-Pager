@@ -93,32 +93,33 @@
 .iconContainer {
   flex-shrink: 0;
   color: $main-color;
-  width: 48px;
-  height: 48px;
+  width: 80px;
+  height: 80px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: $radius-24;
-  border: 1px solid rgba(244, 247, 241, 0.10);
-  background:
-    linear-gradient(180deg, rgba(244, 247, 241, 0.051) 0%, rgba(244, 247, 241, 0) 40%),
-    rgba(244, 247, 241, 0.06);
-  box-shadow: none;
+  @include liquid-glass(12px);
 }
 
 .benefitTitle {
-  font-size: 22px;
+  font-size: var(--fs-h3);
   font-weight: $font-weight-bold;
-  letter-spacing: 0;
-  line-height: 28px;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   color: $color-text-strong;
   margin-bottom: $space-8;
+
+  @media (min-width: $bp-lg) {
+    letter-spacing: 0;
+    line-height: calc(28 / 22);
+  }
 }
 
 .benefitText {
-  font-size: 14px;
-  color: $color-text;
-  line-height: 22px;
+  font-size: var(--fs-body);
+  color: $color-text-muted;
+  line-height: 1.625;
 }
 
 @media (max-width: $bp-md) {
@@ -130,24 +131,23 @@
   }
   .benefitRow, .benefitRow.reversed {
     flex-direction: column;
+    align-items: center;
     text-align: center;
-    position: relative;
 
     .textContainer {
-      position: relative;
-      padding-top: 32px;
+      width: 100%;
+      text-align: center;
     }
 
-    .iconContainer {
-      position: absolute;
-      top: -24px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 10;
-      margin: 0;
-      border-radius: $radius-24;
-      width: 48px;
-      height: 48px;
+    .iconContainer,
+    .iconContainer:global(.animate-slide-left),
+    .iconContainer:global(.animate-slide-right),
+    .iconContainer:global(.animate-slide-left):global(.animate-in),
+    .iconContainer:global(.animate-slide-right):global(.animate-in) {
+      position: static;
+      order: -1;
+      margin: 0 auto $space-16;
+      transform: none;
     }
   }
 } 

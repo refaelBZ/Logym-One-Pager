@@ -69,28 +69,21 @@
 }
 
 .title {
-  font-size: 38px;
+  font-size: var(--fs-h1);
   font-weight: $font-weight-bold;
-  letter-spacing: -1.5px;
-  color: $color-text-strong;
-  margin-bottom: $space-16;
-  line-height: 44px;
+  letter-spacing: -0.03em;
+  color: $color-white;
+  margin-bottom: $space-20;
+  line-height: 1.04;
   text-shadow: none;
-
-  @media (min-width: $bp-lg) {
-    font-size: 56px;
-    line-height: 60px;
-    letter-spacing: -2px;
-  }
 }
 
 .subtitle {
-  font-family: $font-family-display;
-  font-size: 18px;
-  color: $color-text;
-  font-weight: 500;
+  font-size: var(--fs-lead);
+  color: $color-text-muted;
+  font-weight: $font-weight-light;
   margin-bottom: $space-32;
-  line-height: 24px;
+  line-height: 1.6;
   max-width: 36ch;
 }
 
