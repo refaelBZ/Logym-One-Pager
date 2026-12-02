@@ -5,7 +5,7 @@ import { useScrollAnimation } from "../../hooks/useScrollAnimation";
 const steps = [
   {
     title: "Choose Your Workout",
-    desc: "Select from ready-made workout plans or create your own from scratch.",
+    desc: "Create your own workout from scratch, then pick it when you train.",
     img: "/mockup-step1.png",
     alt: "Logym home screen listing your workouts"
   },
@@ -17,7 +17,7 @@ const steps = [
   },
   {
     title: "See Your Results",
-    desc: "Track your progress visually and watch your hard work translate into real results.",
+    desc: "Track your progress visually from the sets you logged, workout by workout.",
     img: "/mockup-step3.png",
     alt: "Logym progress screen showing percentage change per workout"
   }

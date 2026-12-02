@@ -85,12 +85,29 @@
   outline-offset: 3px;
 }
 
+.proof,
+.reassurance,
 .note,
 .error,
 .success {
   margin: 0;
   font-size: var(--font-size-sm);
   line-height: 1.57;
+}
+
+.proof {
+  color: $color-text-strong;
+  font-weight: $font-weight-medium;
+  text-align: center;
+}
+
+.reassurance {
+  color: $color-text-muted;
+}
+
+.submit:disabled {
+  cursor: progress;
+  opacity: 0.72;
 }
 
 .note {

@@ -7,7 +7,7 @@ const benefits = [
   {
     icon: <FiEye size={40} strokeWidth={1.75} />,
     title: "Clarity & Focus",
-    text: "Know exactly what you need to do on every exercise to move forward."
+    text: "See last time's weight and reps on the exercise before you log the set."
   },
   {
     icon: <FiTrendingUp size={40} strokeWidth={1.75} />,

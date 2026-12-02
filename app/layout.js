@@ -25,7 +25,7 @@ export const metadata = {
     default: "Logym - Stop Checking Boxes. Start Seeing Results.",
     template: "%s | Logym",
   },
-  description: "Logym is a workout tracker with a single workout screen: log every set in seconds and see your progress over time.",
+  description: "Logym is a workout tracker: log weight and reps in seconds and see your progress over time.",
   // Preview URLs are public enough to be crawled. Keep them out of the index.
   ...(isPreviewDeployment()
     ? { robots: { index: false, follow: false } }

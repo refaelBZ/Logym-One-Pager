@@ -43,9 +43,9 @@ Last reviewed in-repo: 2026-11-16.
 - OpenAI dependency is present but inactive; confirm it stays off or update
   Privacy Policy before enabling.
 - Marketing and blog previously claimed **ready-made workout plans**; the app
-  only supports **user-created** plans. Landing CTA + Solution step copy were
-  fixed earlier; absolute “only/revolutionary” claims were softened in the
-  compliance-critical PR. Remaining blog CTA phrases should be swept if needed.
+  only supports **user-created** plans. Landing, `CTA_TEXT`, and the blog
+  product lines now say you build your own workout. Absolute
+  “only/revolutionary” claims were softened in the compliance-critical PR.
 - Do **not** remount `ConsentBanner` while `CookieConsent` is live — they used
   different storage keys. Live preference key is `logym_cookie_consent`.
 - See `COMPLIANCE-SCAN.md` for the 2026-11-16 legal / privacy / WCAG scan and

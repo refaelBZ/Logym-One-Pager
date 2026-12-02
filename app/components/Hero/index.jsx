@@ -44,7 +44,7 @@ export default function Hero() {
             STOP CHECKING BOXES. <span className={styles.highlight}>START SEEING RESULTS.</span>
           </h1>
           <p className={`${styles.subtitle} animate-on-scroll`} data-stagger="1">
-            Logym is a workout tracker with a single workout screen: log every set in seconds and see your progress over time.
+            Logym is a workout tracker: log weight and reps in seconds and see your progress over time.
           </p>
           <EarlyAccessButton
             location={CTA_LOCATION.landingHero}
