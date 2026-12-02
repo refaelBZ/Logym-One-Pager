@@ -2,7 +2,7 @@
 @import "../../../styles/mixins";
 
 .benefitsSection {
-  background: $background-color;
+  @include canvas-glow;
   padding: $space-100 $space-20;
   display: flex;
   flex-direction: column;
@@ -45,6 +45,19 @@
 .title {
   @include subHeadingTitle;
   color: $color-white;
+  max-width: 14em;
+  margin-inline: auto;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    margin: 0 auto $space-20;
+    border-radius: 2px;
+    background: $main-color;
+    box-shadow: 0 0 14px rgba($main-color, 0.7);
+  }
 }
 
 .benefitsContainer {
@@ -76,23 +89,34 @@
 .iconContainer {
   flex-shrink: 0;
   color: $main-color;
-  width: 120px;
-  height: 120px;
+  width: 96px;
+  height: 96px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle, rgba($main-color, 0.08) 0%, rgba($main-color, 0) 70%);
+  border-radius: 28px;
+  border: 1px solid rgba(244, 247, 241, 0.14);
+  background:
+    linear-gradient(165deg, rgba(244, 247, 241, 0.08), rgba(244, 247, 241, 0) 55%),
+    radial-gradient(circle at 50% 30%, rgba($main-color, 0.22), rgba($main-color, 0.04) 62%, transparent 74%);
+  box-shadow:
+    inset 0 1px 0 rgba(244, 247, 241, 0.2),
+    0 8px 22px rgba($main-color, 0.12);
+  filter: drop-shadow(0 0 10px rgba($main-color, 0.25));
 }
 
 .benefitTitle {
-  font-size: $font-size-lg;
-  font-weight: $font-weight-normal;
+  font-size: 1.5rem;
+  font-weight: $font-weight-bold;
+  letter-spacing: $tracking-heading;
+  line-height: $line-height-tight;
   color: $main-color;
+  margin-bottom: $space-8;
 }
 
 .benefitText {
-  font-size: $font-size-base;
-  color: $text-color;
+  font-size: 1.0625rem;
+  color: $color-text-muted;
   line-height: $line-height-relaxed;
 }
 
@@ -126,10 +150,13 @@
       transform: translateX(-50%);
       z-index: 10;
       margin: 0;
-      background: radial-gradient(circle, rgba($main-color, 0.15) 0%, rgba($main-color, 0) 70%);
       border-radius: 50%;
       width: $space-100;
       height: $space-100;
+      border: 1px solid rgba(244, 247, 241, 0.16);
+      background:
+        linear-gradient(165deg, rgba(244, 247, 241, 0.1), rgba(244, 247, 241, 0) 55%),
+        radial-gradient(circle, rgba($main-color, 0.22) 0%, rgba($main-color, 0.04) 68%);
       
 
     }

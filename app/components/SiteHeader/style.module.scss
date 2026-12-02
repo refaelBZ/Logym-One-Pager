@@ -23,7 +23,8 @@
   background: rgba($background-color, 0.86);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid $border-color;
+  border-bottom: 1px solid rgba(244, 247, 241, 0.12);
+  box-shadow: inset 0 -1px 0 rgba(244, 247, 241, 0.04);
 }
 
 .landing .logo,
@@ -34,7 +35,7 @@
 .logo {
   color: $color-white;
   font-family: $font-family-display;
-  font-size: $font-size-lg;
+  font-size: 1.5rem;
   font-weight: $font-weight-bold;
   letter-spacing: $tracking-logo;
   text-decoration: none;

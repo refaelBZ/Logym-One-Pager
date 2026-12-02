@@ -85,20 +85,22 @@
 }
 
 .title {
-  font-size: 3.2rem;
+  font-size: 2.65rem;
   font-weight: $font-weight-bold;
   letter-spacing: $tracking-display;
   color: $color-white;
-  margin-bottom: $space-18;
-  line-height: $line-height-display;
+  margin-bottom: $space-20;
+  line-height: 0.96;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
 }
 
 .subtitle {
-  font-size: $font-size-lg;
-  color: $color-white;
+  font-size: 1.125rem;
+  color: $color-text-muted;
   font-weight: $font-weight-light;
-  margin-bottom: $space-12;
-  line-height: $line-height-normal;
+  margin-bottom: $space-32;
+  line-height: 1.6;
+  max-width: 36ch;
 }
 
 .description {
@@ -122,7 +124,9 @@
 }
 
 .highlight {
+  display: block;
   color: $main-color;
+  text-shadow: 0 0 28px rgba($main-color, 0.35);
 }
 
 @keyframes float {
@@ -133,7 +137,7 @@
 
 @media (min-width: $bp-lg) {
   .title {
-    font-size: 3.8rem;
+    font-size: 4.35rem;
   }
 } 
 

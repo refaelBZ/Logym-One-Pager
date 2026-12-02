@@ -46,29 +46,39 @@ $header-height: 64px;
 $content-width: 720px;
 $content-wide: 960px;
 
-// Typography — sizes stay on the marketing scale. The app's display
-// face is Space Grotesk; body is Manrope (set in app/layout.js).
+// Typography — display steps are larger than the old marketing scale
+// so headlines lead and body copy steps down. Space Grotesk + Manrope.
 $font-size-xs: 12px;
 $font-size-sm: 14px;
 $font-size-base: 16px;
-$font-size-lg: 24px;
-$font-size-xl: 36px;
-$font-size-xxl: 36px;
-$font-size-xxxl: 48px;
+$font-size-lg: 22px;
+$font-size-xl: 44px;
+$font-size-xxl: 44px;
+$font-size-xxxl: 56px;
 
 $font-weight-light: 400;
 $font-weight-normal: 500;
 $font-weight-medium: 600;
 $font-weight-bold: 700;
 
-$line-height-display: 1.05;
-$line-height-tight: 1.15;
+$line-height-display: 0.98;
+$line-height-tight: 1.12;
 $line-height-normal: 1.5;
 $line-height-relaxed: 1.65;
 
-$tracking-display: -0.04em;
-$tracking-heading: -0.025em;
-$tracking-logo: -0.04em;
+$tracking-display: -0.05em;
+$tracking-heading: -0.03em;
+$tracking-logo: -0.045em;
+
+// Figma materials (Logym file, exported to the app as materials.ts).
+// Card glass is stacked: olive gradient, then a white sheen from the top.
+$glass-sheen: linear-gradient(165deg, rgba(244, 247, 241, 0.09) 0%, rgba(244, 247, 241, 0.025) 42%, rgba(244, 247, 241, 0) 72%);
+$glass-fill: linear-gradient(155deg, rgba(52, 58, 51, 0.86) 0%, rgba(36, 40, 36, 0.9) 100%);
+$glass-border: rgba(244, 247, 241, 0.18);
+$glass-highlight: rgba(244, 247, 241, 0.28);
+$lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.34) 0%, rgba(244, 247, 241, 0.06) 48%, rgba(244, 247, 241, 0) 100%);
+$shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+$shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.32);
 
 $font-family-display: var(--font-display), var(--font-body), Arial, sans-serif;
 $font-family-sans: var(--font-body), Arial, sans-serif;

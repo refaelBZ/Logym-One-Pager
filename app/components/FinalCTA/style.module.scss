@@ -2,7 +2,7 @@
 @import "../../../styles/mixins";
 
 .finalCtaSection {
-  background: $background-color;
+  @include canvas-glow;
   padding: $space-100 $space-20;
   display: flex;
   flex-direction: column;
@@ -48,17 +48,28 @@
 .title {
   @include headingTitle;
   color: $color-white;
-  margin-bottom: $space-40;
-  line-height: $line-height-tight;
-  max-width: 750px;
+  margin-bottom: $space-24;
+  line-height: 1.08;
+  max-width: 14em;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    margin: 0 auto $space-20;
+    border-radius: 2px;
+    background: $main-color;
+    box-shadow: 0 0 14px rgba($main-color, 0.7);
+  }
 }
 
 .subtitle {
-  font-size: $font-size-base;
-  color: $text-color;
+  font-size: 1.125rem;
+  color: $color-text-muted;
   margin-bottom: $space-40;
-  max-width: 500px;
-  line-height: $line-height-relaxed;
+  max-width: 42ch;
+  line-height: 1.6;
 }
 
 @media (max-width: $bp-md) {

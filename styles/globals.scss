@@ -134,7 +134,10 @@ body {
   --font-geist-sans: var(--font-body);
   --font-sans: var(--font-body), Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  background: $background-color;
+  background-color: $color-bg;
+  background-image:
+    radial-gradient(ellipse 60% 40% at 100% -10%, rgba($color-accent, 0.12), transparent 60%),
+    radial-gradient(ellipse 45% 35% at -12% 100%, rgba($color-accent, 0.06), transparent 55%);
   color: $text-color;
   font-family: var(--font-body), Arial, sans-serif;
   font-weight: 400;

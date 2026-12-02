@@ -6,7 +6,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: $background-color;
+  @include canvas-glow;
   position: relative;
   overflow: hidden;
 }
@@ -41,9 +41,20 @@
   color: $color-white;
   margin-bottom: $space-56;
   text-align: center;
-  max-width: 600px;
+  max-width: 16em;
   position: relative;
   z-index: 2;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    margin: 0 auto $space-20;
+    border-radius: 2px;
+    background: $main-color;
+    box-shadow: 0 0 14px rgba($main-color, 0.7);
+  }
 }
 
 .cards {
@@ -59,7 +70,6 @@
 
 .card {
   @include card-style;
-  border: 1px solid $border-color;
   width: 350px;
   // height: 200px;
 //   flex: 1 1 280px;
@@ -79,22 +89,25 @@
 
 .icon {
   color: $main-color;
-  margin-bottom: $space-24;
+  margin-bottom: $space-20;
   display: flex;
   justify-content: center;
   align-items: center;
+  filter: drop-shadow(0 0 12px rgba($main-color, 0.45));
 }
 
 .cardTitle {
-  font-size: $font-size-lg;
-  font-weight: $font-weight-normal;
+  font-size: 1.25rem;
+  font-weight: $font-weight-bold;
+  letter-spacing: $tracking-heading;
+  line-height: $line-height-tight;
   color: $color-white;
-  margin-bottom: $space-12;
+  margin-bottom: $space-8;
 }
 
 .cardText {
-  font-size: $font-size-sm;
-  color: $text-color;
+  font-size: $font-size-base;
+  color: $color-text-muted;
   font-weight: $font-weight-light;
   line-height: $line-height-relaxed;
 }
