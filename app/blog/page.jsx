@@ -65,14 +65,14 @@ export default function BlogIndexPage() {
               <article className={styles.card}>
                 <div
                   className={styles.thumbWrap}
-                  style={{ aspectRatio: `${post.heroImage.width} / ${post.heroImage.height}` }}
+                  style={{ '--thumb-ratio': `${post.heroImage.width} / ${post.heroImage.height}` }}
                 >
                   <Image
                     className={styles.thumb}
                     src={post.heroImage.src}
                     alt={post.heroImage.alt}
                     fill
-                    sizes={`(max-width: ${BREAKPOINT_MD}px) 112px, 180px`}
+                    sizes={`(max-width: ${BREAKPOINT_MD}px) 100vw, 180px`}
                     priority={index === 0}
                   />
                 </div>
