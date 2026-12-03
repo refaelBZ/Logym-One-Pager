@@ -68,11 +68,11 @@
 
   &:nth-child(1) {
     justify-self: start;
-    margin-top: 32px;
+    margin-top: 112px;
   }
   &:nth-child(2) {
     justify-self: center;
-    margin-top: 16px;
+    margin-top: 56px;
   }
   &:nth-child(3) {
     justify-self: end;
@@ -144,6 +144,18 @@
   position: relative;
   z-index: 1;
   text-align: start;
+}
+
+@media (min-width: #{$bp-md + 1px}) and (max-width: #{$bp-lg - 1px}) {
+  .stepNode:nth-child(1) {
+    margin-top: 80px;
+  }
+  .stepNode:nth-child(2) {
+    margin-top: 40px;
+  }
+  .stepNode:nth-child(3) {
+    margin-top: 0;
+  }
 }
 
 @media (min-width: $bp-lg) {

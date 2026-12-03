@@ -160,9 +160,18 @@
 }
 
 .mark {
-  width: 20px;
-  height: 20px;
+  display: block;
   flex-shrink: 0;
+}
+
+.markApple {
+  width: 22px;
+  height: 22px;
+}
+
+.markPlay {
+  width: auto;
+  height: 22px;
 }
 
 @media (max-width: $bp-md) {
