@@ -101,12 +101,88 @@
   color: $main-color;
 }
 
+.launch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-top: $space-32;
+}
+
+.proof {
+  margin: 0;
+  font-family: $font-family-sans;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-light;
+  line-height: calc(22 / 14);
+  color: $color-text-muted;
+}
+
+.overline {
+  margin: $space-8 0 $space-12;
+  font-family: $font-family-sans;
+  font-size: 11px;
+  font-weight: $font-weight-bold;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: $color-accent;
+}
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-12;
+  width: 100%;
+}
+
+.store {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 $space-16;
+  border-radius: $radius-16;
+  background: $glass-sheen, $glass-fill;
+  border: 1px solid $glass-border;
+  box-shadow: $glass-shadow-flat;
+  color: $color-text-strong;
+  font-family: $font-family-sans;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-bold;
+  line-height: calc(20 / 14);
+  backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+  -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background: $color-surface;
+  }
+}
+
+.mark {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
 @media (max-width: $bp-md) {
     .heroContent{
         width: auto;
         padding: $space-20
     }
     .textWrapper{
+      width: 100%;
+    }
+
+    .launch {
+      margin-top: $space-24;
+    }
+
+    .stores {
+      flex-direction: column;
+    }
+
+    .store {
       width: 100%;
     }
     

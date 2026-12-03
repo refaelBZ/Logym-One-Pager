@@ -1,6 +1,5 @@
 import styles from "./page.module.scss";
 import Hero from "./components/Hero";
-import TrustStrip from "./components/TrustStrip";
 import ProblemSection from "./components/ProblemSection";
 import SolutionSection from "./components/SolutionSection";
 import BenefitsSection from "./components/BenefitsSection";
@@ -49,7 +48,6 @@ export default function Home() {
       <SiteHeader variant="landing" current="home" />
       <main id="main" className={styles.main} tabIndex={-1}>
         <Hero />
-        <TrustStrip />
         <ProblemSection />
         <SolutionSection />
         <BenefitsSection />
