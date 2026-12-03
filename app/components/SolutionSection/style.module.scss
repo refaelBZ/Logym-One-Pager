@@ -3,8 +3,7 @@
 
 .solutionSection {
   background:
-    radial-gradient(ellipse 46% 32% at 50% 0%, rgba(244, 247, 241, 0.28), transparent 62%),
-    radial-gradient(ellipse 34% 40% at 100% 100%, rgba(16, 23, 8, 0.16), transparent 70%),
+    linear-gradient(180deg, rgba(244, 247, 241, 0.28) 0%, rgba(244, 247, 241, 0) 24%),
     $main-color;
   padding: $space-64 $space-20;
   display: flex;
@@ -102,10 +101,7 @@
   align-items: flex-start;
   gap: $space-12;
   justify-content: flex-start;
-  width: 220px;
-  border-radius: $radius-16;
-  padding: $space-12;
-  @include liquid-glass;
+  width: min(220px, 100%);
 }
 
 .stepNumber {
@@ -115,7 +111,7 @@
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.02em;
   line-height: 1;
-  color: $color-accent;
+  color: rgba($color-on-accent, 0.18);
   flex-shrink: 0;
 }
 
@@ -129,7 +125,7 @@
   font-weight: $font-weight-bold;
   letter-spacing: -0.01em;
   line-height: 1.3;
-  color: $color-text-strong;
+  color: $color-on-accent;
   margin-bottom: $space-8;
   text-align: left;
 
@@ -141,7 +137,7 @@
 
 .stepDesc {
   font-size: var(--fs-small);
-  color: $color-text-muted;
+  color: $color-on-accent-muted;
   line-height: 1.57;
   position: relative;
   z-index: 1;

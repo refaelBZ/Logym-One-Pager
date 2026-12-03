@@ -52,28 +52,30 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: $space-8;
+  gap: $space-16;
 }
 
 .link {
-  @include button-glass;
-  color: $color-text-strong;
+  color: $color-white;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 44px;
   padding: 0 $space-8;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
   font-size: $font-size-sm;
   font-weight: $font-weight-medium;
   line-height: $line-height-normal;
   text-decoration: none;
   white-space: nowrap;
-  transition: color $motion-base $ease-standard, border-color $motion-base $ease-standard, background-color $motion-base $ease-standard;
+  transition: color $motion-base $ease-standard;
 }
 
 .link:hover,
 .link[aria-current='page'] {
-  color: $color-text-strong;
-  border-color: rgba(244, 247, 241, 0.28);
+  color: $main-color;
 }
 
 .link:active {
