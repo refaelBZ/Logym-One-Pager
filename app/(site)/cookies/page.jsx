@@ -23,10 +23,9 @@ export default function CookiesPage() {
         aggregated traffic and CTA clicks.
       </p>
       <p>
-        The workout app (<strong>app.logym.fit</strong>) primarily uses browser{' '}
-        <code>localStorage</code> for your login session and in-progress workout
-        state. That storage is needed for the app to work and is not used for
-        advertising.
+        The Logym service primarily uses browser <code>localStorage</code> for
+        your login session and in-progress workout state. That storage is needed
+        for the service to work and is not used for advertising.
       </p>
 
       <h2>2. Manage your choice</h2>
@@ -58,8 +57,8 @@ export default function CookiesPage() {
         snippet loads with the page.
       </p>
 
-      <h2>4. App (app.logym.fit)</h2>
-      <p>The app uses local storage rather than advertising cookies:</p>
+      <h2>4. The Logym service</h2>
+      <p>The Logym service uses local storage rather than advertising cookies:</p>
       <ul>
         <li>
           <code>logym_token</code> — JWT session token for API authentication

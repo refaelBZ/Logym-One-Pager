@@ -26,6 +26,14 @@ export const metadata = {
     template: "%s | Logym",
   },
   description: "Logym is a workout tracker: log weight and reps in seconds and see your progress over time.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/logym.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    other: [{ rel: "manifest", url: "/site.webmanifest" }],
+  },
   // Preview URLs are public enough to be crawled. Keep them out of the index.
   ...(isPreviewDeployment()
     ? { robots: { index: false, follow: false } }

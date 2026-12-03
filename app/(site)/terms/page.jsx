@@ -23,8 +23,8 @@ export default function TermsPage() {
       <h2>1. Who we are</h2>
       <p>
         Logym (“Logym”, “we”, “us”) is a workout tracking product available at{' '}
-        <a href="https://www.logym.fit">www.logym.fit</a> (marketing site) and{' '}
-        <a href="https://app.logym.fit">app.logym.fit</a> (the app). The legal
+        <a href="https://www.logym.fit">www.logym.fit</a> (marketing site) and
+        through the Logym service. The legal
         operator of Logym is currently: <strong>{OPERATOR_PLACEHOLDER}</strong>.
       </p>
 
