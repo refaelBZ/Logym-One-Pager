@@ -19,7 +19,7 @@
 .intro {
   text-align: center;
   margin-bottom: $space-56;
-  max-width: 650px;
+  max-width: $content-width;
 }
 
 .title {
@@ -45,17 +45,19 @@
 }
 
 .graphContainer {
-  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   width: 100%;
-  max-width: 1080px;
-  height: 640px;
+  max-width: $landing-wide;
+  height: auto;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .stepNode {
-  position: absolute;
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -65,16 +67,16 @@
   padding: 0;
 
   &:nth-child(1) {
-    left: 0;
-    bottom: 0;
+    justify-self: start;
+    margin-top: 32px;
   }
   &:nth-child(2) {
-    left: calc(50% - 120px);
-    top: 148px;
+    justify-self: center;
+    margin-top: 16px;
   }
   &:nth-child(3) {
-    right: 0;
-    top: 0;
+    justify-self: end;
+    margin-top: 0;
   }
 }
 
@@ -156,21 +158,19 @@
   }
 
   .graphContainer {
-    height: auto;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: $space-48;
+    align-items: flex-start;
+    gap: $space-24;
+    height: auto;
   }
 
   .stepNode,
+  .stepNode:nth-child(1),
   .stepNode:nth-child(2),
   .stepNode:nth-child(3) {
-    position: relative;
-    left: auto;
-    right: auto;
-    top: auto;
-    bottom: auto;
+    justify-self: auto;
+    margin-top: 0;
     width: min(240px, 100%);
   }
 } 

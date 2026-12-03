@@ -27,7 +27,6 @@ export default function ProgressSection() {
 
   return (
     <section className={styles.progressSection}>
-      <div className={styles.backgroundVisual} aria-hidden="true"></div>
       <div className={styles.progressBarContainer} ref={progressRef}>
         <ProgressBar percent={80} isVisible={isProgressVisible} />
       </div>

@@ -2,51 +2,23 @@
 @import "../../../styles/mixins";
 
 .finalCtaSection {
-  @include canvas-glow;
   padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.backgroundVisual {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 80%;
-  height: 80%;
-  transform: translate(-50%, -50%);
-  background-image: url('/Hero.webp'); // החלף בתמונה/טקסטורה מתאימה
-  background-size: cover;
-  background-position: center;
-  opacity: 0.1;
-  filter: blur(20px);
-}
-
-
-.finalCtaSection::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(ellipse at center, rgba($background-color,0) 0%, rgba($background-color,0.8) 100%);
-  z-index: 1;
+  background: transparent;
 }
 
 .content {
-  position: relative;
-  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: min(100%, 680px);
+  width: min(100%, $content-width);
   padding: $space-40 $space-24 $space-32;
   border-radius: $radius-24;
   @include liquid-glass;
+  box-shadow: $glass-shadow-flat;
 }
 
 .title {
@@ -70,7 +42,7 @@
 
 .subtitle {
   font-size: var(--fs-lead);
-  color: $color-text-muted;
+  color: $color-text;
   margin-bottom: $space-40;
   max-width: 42ch;
   line-height: 1.6;

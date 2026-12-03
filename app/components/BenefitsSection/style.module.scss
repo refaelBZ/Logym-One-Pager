@@ -2,49 +2,20 @@
 @import "../../../styles/mixins";
 
 .benefitsSection {
-  @include canvas-glow;
   padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
-  position: relative;
-  overflow: hidden;
+  background: transparent;
 
   @media (min-width: $bp-md) {
     padding: $space-96 $space-24;
   }
 }
 
-.backgroundVisual {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 80%;
-  height: 80%;
-  transform: translate(-50%, -50%);
-  background-image: url('/Hero.webp');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.1;
-  filter: blur(20px);
-  pointer-events: none;
-}
-
-.benefitsSection::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(ellipse at center, rgba($background-color,0) 0%, rgba($background-color,0.8) 100%);
-  z-index: 1;
-}
-
 .intro {
   text-align: center;
   margin-bottom: $space-56;
-  position: relative;
-  z-index: 2;
 }
 
 .title {
@@ -70,9 +41,7 @@
   flex-direction: column;
   gap: $space-40;
   width: 100%;
-  max-width: 900px;
-  position: relative;
-  z-index: 2;
+  max-width: $landing-wide;
 }
 
 .benefitRow {
@@ -100,6 +69,7 @@
   justify-content: center;
   border-radius: $radius-24;
   @include liquid-glass;
+  box-shadow: $glass-shadow-flat;
 }
 
 .benefitTitle {
@@ -118,7 +88,7 @@
 
 .benefitText {
   font-size: var(--fs-body);
-  color: $color-text-muted;
+  color: $color-text;
   line-height: 1.625;
 }
 

@@ -96,6 +96,7 @@
     border-radius: $radius-20;
     padding: $space-32;
     @include liquid-glass;
+    box-shadow: $glass-shadow-flat;
   }
 
   // Whole-card tap targets (blog and tool cards). Not used on the landing page.

@@ -45,7 +45,6 @@ export default function BenefitsSection() {
   const titleRef = useScrollAnimation({ threshold: 0.4 });
   return (
     <section className={styles.benefitsSection}>
-      <div className={styles.backgroundVisual} aria-hidden="true"></div>
       <div className={`${styles.intro} animate-on-scroll`} ref={titleRef}>
         <h2 className={styles.title}>More than tracking. Real results.</h2>
       </div>

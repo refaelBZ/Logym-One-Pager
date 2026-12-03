@@ -2,9 +2,13 @@
 @import "../../../styles/mixins";
 
 .footer {
-  background: $dark-gray;
+  background: $color-bg;
   color: $text-color;
   padding: $space-32 $space-20;
+
+  @media (min-width: $bp-md) {
+    padding: $space-32 $space-24;
+  }
   display: flex;
   flex-direction: column;
   align-items: center;

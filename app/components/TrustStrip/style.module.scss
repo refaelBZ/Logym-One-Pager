@@ -8,13 +8,14 @@
   justify-content: center;
   gap: $space-12 $space-20;
   width: 100%;
-  padding: $space-12 $space-20;
+  padding: $space-12 $space-24;
   @include liquid-glass;
 
   & {
     border-left: 0;
     border-right: 0;
     border-radius: 0;
+    box-shadow: $glass-shadow-flat;
   }
 }
 
@@ -55,7 +56,7 @@
 }
 
 .kicker {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -85,7 +86,7 @@
 @media (max-width: $bp-md) {
   .strip {
     gap: $space-8;
-    padding: $space-8 $space-12;
+    padding: $space-8 $space-20;
   }
 
   .chip {
