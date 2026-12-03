@@ -11,25 +11,35 @@
   z-index: 100;
 }
 
+.landing,
+.site {
+  @include liquid-glass-bar;
+}
+
 .landing {
+  position: fixed;
   top: 0;
-  border-bottom-left-radius: $radius-15;
-  border-bottom-right-radius: $radius-15;
+  left: 0;
+  right: 0;
+  z-index: 100;
 }
 
 .site {
   position: sticky;
   top: 0;
-  background: $background-color;
-  border-bottom: 1px solid $border-color;
+  z-index: 100;
 }
 
 .logo {
   color: $color-white;
-  font-size: $font-size-lg;
-  font-weight: $font-weight-normal;
+  font-family: $font-family-display;
+  font-size: 1.5rem;
+  font-weight: $font-weight-bold;
   letter-spacing: $tracking-logo;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .logo:focus-visible,
@@ -42,32 +52,45 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: $space-24;
+  gap: $space-16;
 }
 
 .link {
   color: $color-white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 $space-8;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
   font-size: $font-size-sm;
-  font-weight: $font-weight-normal;
+  font-weight: $font-weight-medium;
   line-height: $line-height-normal;
   text-decoration: none;
   white-space: nowrap;
+  transition: color $motion-base $ease-standard;
 }
 
 .link:hover,
-.site .link[aria-current='page'] {
+.link[aria-current='page'] {
   color: $main-color;
+}
+
+.link:active {
+  color: $color-accent-pressed;
 }
 
 .cta {
   @include button-premium;
   display: inline-flex;
   align-items: center;
-  padding: $space-8 $space-16;
-  border-radius: $radius-12;
-  font-family: var(--font-geist-sans), Arial, sans-serif;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 $space-16;
+  border-radius: $radius-md;
   font-size: $font-size-sm;
-  line-height: $line-height-tight;
   white-space: nowrap;
 }
 
@@ -77,6 +100,37 @@
   }
 
   .site .nav {
-    gap: $space-12;
+    gap: $space-8;
+  }
+
+  .site .cta {
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .header {
+    padding: 0 $space-8;
+  }
+
+  .nav {
+    gap: $space-4;
+  }
+
+  .site .link[href='/'] {
+    display: none;
+  }
+
+  .site .link {
+    padding: 0 $space-4;
+  }
+
+  .site .nav {
+    gap: $space-4;
+  }
+
+  .site .cta {
+    padding: 0 $space-6;
+    font-size: 13px;
   }
 }

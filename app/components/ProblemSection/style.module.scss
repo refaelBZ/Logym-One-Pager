@@ -2,38 +2,15 @@
 @import "../../../styles/mixins";
 
 .problemSection {
-  padding: $space-80 $space-20;
+  padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: $background-color;
-  position: relative;
-  overflow: hidden;
-}
+  background: transparent;
 
-.backgroundVisual {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 80%;
-  height: 80%;
-  transform: translate(-50%, -50%);
-  background-image: url('/Hero.webp');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.1;
-  filter: blur(20px);
-}
-
-.problemSection::before {
-  content: '';
-  position: absolute;
-  top: 0; 
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(ellipse at center, rgba($background-color,0) 0%, rgba($background-color,0.8) 100%);
-  z-index: 1;
+  @media (min-width: $bp-md) {
+    padding: $space-96 $space-24;
+  }
 }
 
 .sectionTitle {
@@ -41,9 +18,17 @@
   color: $color-white;
   margin-bottom: $space-56;
   text-align: center;
-  max-width: 600px;
-  position: relative;
-  z-index: 2;
+  max-width: 16em;
+  &::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    margin: 0 auto $space-20;
+    border-radius: 2px;
+    background: $main-color;
+    box-shadow: none;
+  }
 }
 
 .cards {
@@ -52,67 +37,66 @@
   justify-content: center;
   flex-wrap: wrap;
   width: 100%;
-  // max-width: 1100px;
-  position: relative;
-  z-index: 2;
+  max-width: $landing-wide;
 }
 
 .card {
-  @include card-style;
-  border: 1px solid $border-color;
-  width: 350px;
-  // height: 200px;
-//   flex: 1 1 280px;
-  text-align: center;
-  padding: $space-30;
-  transition: all 0.3s ease;
-  &:hover{
-    cursor: pointer;
-    .cardTitle{
-      color: $main-color;
-    }
-    .cardText{
-      color: $color-white;
-    }
+  @include card-info;
+  & {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    text-align: center;
+    padding: $space-32;
   }
 }
 
 .icon {
   color: $main-color;
-  margin-bottom: $space-24;
+  margin-bottom: $space-20;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .cardTitle {
-  font-size: $font-size-lg;
-  font-weight: $font-weight-normal;
+  font-size: var(--fs-h3);
+  font-weight: $font-weight-bold;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   color: $color-white;
-  margin-bottom: $space-12;
+  margin-bottom: $space-8;
+
+  @media (min-width: $bp-lg) {
+    letter-spacing: 0;
+    line-height: calc(28 / 22);
+  }
 }
 
 .cardText {
-  font-size: $font-size-sm;
-  color: $text-color;
+  font-size: var(--fs-body);
+  color: $color-text;
   font-weight: $font-weight-light;
-  line-height: $line-height-relaxed;
+  line-height: 1.625;
 }
 
 @media (max-width: $bp-stack) {
   .cards {
     flex-direction: column;
     gap: $space-24;
-    align-items: center;
+    align-items: stretch;
   }
   .card {
-    max-width: 90vw;
-    &:hover {
-      transform: none;
-      box-shadow: none;
-    }
+    width: 100%;
+    max-width: none;
   }
+}
+
+@media (max-width: $bp-md) {
   .sectionTitle {
-    font-size: 1.8rem;
+    margin-bottom: $space-40;
+  }
+  .icon {
+    margin-bottom: $space-12;
   }
 } 

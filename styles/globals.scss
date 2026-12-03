@@ -4,17 +4,25 @@
 :root {
   --color-bg: #{$color-bg};
   --color-surface: #{$color-surface};
+  --color-raised: #{$color-raised};
   --color-accent: #{$color-accent};
+  --color-accent-hover: #{$color-accent-hover};
+  --color-accent-pressed: #{$color-accent-pressed};
+  --color-on-accent: #{$color-on-accent};
+  --color-on-accent-muted: #{$color-on-accent-muted};
   --color-text: #{$color-text};
   --color-text-muted: #{$color-text-muted};
-  --color-text-strong: #{$color-white};
+  --color-text-strong: #{$color-text-strong};
   --color-border: #{$color-border};
+  --color-field: #{$color-field};
+  --color-field-border: #{$color-field-border};
   --color-white: #{$color-white};
   --color-black: #{$color-black};
   --color-dim: #{$color-dim};
   --color-highlight: #{$color-highlight};
   --color-progress: #{$color-progress};
   --color-track: #{$color-track};
+  --color-danger: #{$color-danger};
   --text-article: #{$color-text-article};
 
   --font-size-xs: #{$font-size-xs};
@@ -28,15 +36,29 @@
   --font-weight-normal: #{$font-weight-normal};
   --font-weight-medium: #{$font-weight-medium};
   --font-weight-bold: #{$font-weight-bold};
+  --font-weight-display-medium: #{$font-weight-display-medium};
+
+  --fs-h1: #{$fs-h1};
+  --fs-h2: #{$fs-h2};
+  --fs-h3: #{$fs-h3};
+  --fs-lead: #{$fs-lead};
+  --fs-body: #{$fs-body};
+  --fs-small: #{$fs-small};
+  --fs-caption: #{$fs-caption};
+  --line-height-display: #{$line-height-display};
   --line-height-tight: #{$line-height-tight};
   --line-height-normal: #{$line-height-normal};
   --line-height-relaxed: #{$line-height-relaxed};
+  --tracking-display: #{$tracking-display};
+  --tracking-heading: #{$tracking-heading};
   --tracking-logo: #{$tracking-logo};
 
   --space-4: #{$space-4};
   --space-5: #{$space-5};
+  --space-6: #{$space-6};
   --space-8: #{$space-8};
   --space-12: #{$space-12};
+  --space-14: #{$space-14};
   --space-15: #{$space-15};
   --space-16: #{$space-16};
   --space-18: #{$space-18};
@@ -49,13 +71,27 @@
   --space-56: #{$space-56};
   --space-64: #{$space-64};
   --space-80: #{$space-80};
+  --space-96: #{$space-96};
   --space-100: #{$space-100};
 
   --radius-sm: #{$radius-sm};
   --radius-md: #{$radius-md};
   --radius-lg: #{$radius-lg};
   --radius-xl: #{$radius-xl};
+  --radius-20: #{$radius-20};
   --radius-2xl: #{$radius-36};
+  --radius-full: #{$radius-full};
+
+  --shadow-card: #{$shadow-card};
+  --shadow-card-hover: #{$shadow-card-hover};
+  --shadow-floating: #{$shadow-floating};
+  --shadow-cta: #{$shadow-cta};
+  --shadow-cta-hover: #{$shadow-cta-hover};
+
+  --motion-fast: #{$motion-fast};
+  --motion-base: #{$motion-base};
+  --motion-slow: #{$motion-slow};
+  --ease-standard: #{$ease-standard};
 
   --header-height: #{$header-height};
   --footer-height: #{$footer-height};
@@ -65,25 +101,130 @@
   --bp-lg: #{$bp-lg};
 }
 
+html {
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (min-width: $bp-md) {
+  :root {
+    --fs-lead: 1.125rem;
+  }
+}
+
+@media (min-width: $bp-lg) {
+  :root {
+    --fs-h3: 1.375rem;
+  }
+
+  h3 {
+    letter-spacing: 0;
+  }
+}
+
 /* CSS Reset - ביטול default margins של headings ו-paragraphs */
 h1, h2, h3, h4, h5, h6, p {
   margin: 0;
   padding: 0;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display), var(--font-body), Arial, sans-serif;
+  font-weight: 700;
+}
+
+h1, h2 {
+  text-wrap: balance;
+}
+
+h1 {
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+}
+
+h2 {
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+h3, h4, h5, h6 {
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 3px;
+}
+
 * {
   box-sizing: border-box;
 }
 
+::selection {
+  background: $color-accent;
+  color: $color-on-accent;
+}
+
 body {
-  // next/font sets --font-geist-sans on body, not on :root, so the stack is
-  // declared here. This is the same font-family main compiles for the landing page.
-  --font-sans: var(--font-geist-sans), Arial, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  background: $background-color;
+  // next/font sets --font-body and --font-display on body. Older rules
+  // still say var(--font-geist-sans); alias it so they resolve to Manrope.
+  --font-geist-sans: var(--font-body);
+  --font-sans: var(--font-body), Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background-color: $color-bg;
+  background-image: $ambient-lime, $ambient-neutral;
   color: $text-color;
-  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-family: var(--font-body), Arial, sans-serif;
+  font-weight: 400;
+  line-height: $line-height-normal;
   margin: 0;
   padding: 0;
   direction: ltr;
+  accent-color: $color-accent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-on-scroll,
+  [class*='animate-slide'],
+  [class*='animate-scale'] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .ken-burns,
+  .ken-burns.ken-burns-active {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  video {
+    animation: none !important;
+  }
 }

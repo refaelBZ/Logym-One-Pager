@@ -4,6 +4,9 @@
   top: var(--space-16);
   z-index: 200;
   transform: translateY(-150%);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: var(--space-8) var(--space-16);
   border-radius: var(--radius-md);
   background: var(--color-accent);
@@ -14,6 +17,11 @@
 
 .skip:focus {
   transform: none;
+}
+
+.skip:focus-visible {
+  outline: 2px solid var(--color-on-accent);
+  outline-offset: 3px;
 }
 
 .main {

@@ -14,23 +14,6 @@
   object-fit: cover;
   object-position: center;
   z-index: 0;
-  border-bottom-left-radius: $radius-24;
-  border-bottom-right-radius: $radius-24;
-  @include ken-burns-effect;
-}
-
-.bgImage {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url('/Hero.webp');
-  background-size: cover;
-  background-position: center;
-  z-index: 0;
-  border-bottom-left-radius: $radius-24;
-  border-bottom-right-radius: $radius-24;
   @include ken-burns-effect;
 }
 
@@ -40,14 +23,15 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba($background-color,0.68); // כהות קלה מעל התמונה
+  background: rgba($background-color, 0.7); // כהות קלה מעל התמונה
   z-index: 1;
 }
 
 .hero {
   position: relative;
   overflow: hidden;
-  background: $dark-gray;
+  padding-top: $header-height;
+  background: $color-bg;
   /* padding: 64px 0 48px 0; -> padding פנימי עובר ל-heroContent */
   display: flex;
   justify-content: flex-start;
@@ -65,10 +49,11 @@
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  max-width: 1200px;
+  max-width: $landing-wide;
   margin: 0 auto;
-  padding: $space-64 $space-48 $space-48 $space-48; /* padding פנימי במקום ב-hero */
-  min-height: calc(100vh - $header-height); /* תואם ל-hero */
+  padding: $space-64 $space-24 $space-48;
+  min-height: calc(100vh - #{$header-height}); /* תואם ל-hero */
+  min-height: calc(100svh - #{$header-height});
 }
 
 .textWrapper {
@@ -79,25 +64,27 @@
 }
 
 .mockupWrapper {
-  width: 450px;
-  height: auto;
-  @include float-effect(6s);
+  display: none;
 }
 
 .title {
-  font-size: 3.2rem;
+  font-size: var(--fs-h1);
   font-weight: $font-weight-bold;
+  letter-spacing: -0.03em;
   color: $color-white;
-  margin-bottom: $space-18;
-  line-height: 1.1;
+  margin-bottom: $space-20;
+  line-height: 1.04;
+  text-shadow: none;
 }
 
 .subtitle {
-  font-size: $font-size-lg;
-  color: $color-white;
+  font-size: var(--fs-lead);
+  // On the hero video, app muted (#A5ADA2) is 3.5:1 on the brightest frame.
+  color: $color-text-muted;
   font-weight: $font-weight-light;
-  margin-bottom: $space-12;
-  line-height: $line-height-normal;
+  margin-bottom: $space-32;
+  line-height: 1.6;
+  max-width: 36ch;
 }
 
 .description {
@@ -109,32 +96,83 @@
   max-width: 450px;
 }
 
-.visualPlaceholder {
-  width: 320px;
-  height: 200px;
-  background: $background-color;
-  border-radius: $radius-15;
-  margin-bottom: $space-32;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .highlight {
+  display: block;
   color: $main-color;
 }
 
-@keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-15px); }
-  100% { transform: translateY(0px); }
+.launch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-top: $space-32;
 }
 
-@media (min-width: $bp-lg) {
-  .title {
-    font-size: 3.8rem;
+.proof {
+  margin: 0;
+  font-family: $font-family-sans;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-light;
+  line-height: calc(22 / 14);
+  color: $color-text-muted;
+}
+
+.overline {
+  margin: $space-8 0 $space-12;
+  font-family: $font-family-sans;
+  font-size: 11px;
+  font-weight: $font-weight-bold;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: $color-accent;
+}
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-12;
+  width: 100%;
+}
+
+.store {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 $space-16;
+  border-radius: $radius-16;
+  background: $glass-sheen, $glass-fill;
+  border: 1px solid $glass-border;
+  box-shadow: $glass-shadow-flat;
+  color: $color-text-strong;
+  font-family: $font-family-sans;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-bold;
+  line-height: calc(20 / 14);
+  backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+  -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background: $color-surface;
   }
-} 
+}
+
+.mark {
+  display: block;
+  flex-shrink: 0;
+}
+
+.markApple {
+  width: 22px;
+  height: 22px;
+}
+
+.markPlay {
+  width: auto;
+  height: 22px;
+}
 
 @media (max-width: $bp-md) {
     .heroContent{
@@ -142,7 +180,19 @@
         padding: $space-20
     }
     .textWrapper{
-      width: 80vw;
+      width: 100%;
+    }
+
+    .launch {
+      margin-top: $space-24;
+    }
+
+    .stores {
+      flex-direction: column;
+    }
+
+    .store {
+      width: 100%;
     }
     
     .bgVideo {

@@ -4,6 +4,7 @@ import { useId, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { trackCtaClick, trackWaitlistSubmit } from '@/lib/analytics';
+import { WAITLIST_SOCIAL_PROOF } from '@/lib/site';
 import { buildWaitlistPayload, isValidEmail, submitWaitlist } from '@/lib/waitlist';
 import styles from './style.module.scss';
 
@@ -11,6 +12,7 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
   const pathname = usePathname() || '/';
   const emailId = useId();
   const noteId = useId();
+  const errorId = useId();
   const [email, setEmail] = useState('');
   const [company, setCompany] = useState('');
   const [status, setStatus] = useState('idle');
@@ -22,18 +24,21 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
     trackCtaClick(location, pathname);
   }
 
-  function onSubmit(event) {
+  async function onSubmit(event) {
     event.preventDefault();
+
     const trimmed = email.trim();
     if (!isValidEmail(trimmed)) {
       setStatus('invalid');
       return;
     }
 
-    setStatus('success');
-    trackWaitlistSubmit(location, pathname);
+    setStatus('sending');
 
-    if (company) return;
+    if (company) {
+      setStatus('success');
+      return;
+    }
 
     const payload = buildWaitlistPayload({
       email: trimmed,
@@ -43,26 +48,46 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
       search: window.location.search,
     });
 
-    submitWaitlist(payload)
-      .then(async (response) => {
-        if (response.status !== 400) return;
+    try {
+      const response = await submitWaitlist(payload);
+      if (response.ok) {
+        trackWaitlistSubmit(location, pathname);
+        setStatus('success');
+        return;
+      }
+      if (response.status === 400) {
         let body = null;
         try {
           body = await response.json();
         } catch {
           body = null;
         }
-        if (body?.error === 'invalid_email') setStatus('invalid');
-      })
-      .catch(() => {});
+        if (body?.error === 'invalid_email') {
+          setStatus('invalid');
+          return;
+        }
+      }
+      setStatus('error');
+    } catch {
+      setStatus('error');
+    }
   }
 
   if (status === 'success') {
-    return <p className={styles.success} role="status">You&apos;re on the list.</p>;
+    return (
+      <p className={styles.success} role="status">
+        <svg className={styles.successMark} aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
+          <circle cx="10" cy="10" r="10" />
+          <path d="M5.5 10.2 8.4 13.1 14.5 7" fill="none" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        You&apos;re on the list.
+      </p>
+    );
   }
 
   return (
     <form className={styles.form} onSubmit={onSubmit} noValidate>
+      <p className={styles.proof}>{WAITLIST_SOCIAL_PROOF}</p>
       <label className={styles.label} htmlFor={emailId}>Email</label>
       <input
         id={emailId}
@@ -71,14 +96,20 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
         name="email"
         autoComplete="email"
         inputMode="email"
+        placeholder="you@example.com"
+        autoCapitalize="off"
+        spellCheck={false}
+        enterKeyHint="send"
+        maxLength={254}
         required
+        disabled={status === 'sending'}
         value={email}
         aria-invalid={status === 'invalid'}
-        aria-describedby={noteId}
+        aria-describedby={status === 'invalid' || status === 'error' ? `${errorId} ${noteId}` : noteId}
         onFocus={markOpened}
         onChange={(event) => {
           setEmail(event.target.value);
-          if (status === 'invalid') setStatus('idle');
+          if (status === 'invalid' || status === 'error') setStatus('idle');
         }}
       />
       <label className={styles.honeypot} aria-hidden="true">
@@ -92,12 +123,18 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
           onChange={(event) => setCompany(event.target.value)}
         />
       </label>
-      <button className={styles.submit} type="submit">Get early access</button>
+      <p className={styles.reassurance}>No spam. Unsubscribe anytime.</p>
+      <button className={styles.submit} type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>
+        {status === 'sending' ? 'Sending...' : 'Get early access'}
+      </button>
       {status === 'invalid' ? (
-        <p className={styles.error} role="alert">Enter a valid email address.</p>
+        <p className={styles.error} id={errorId} role="alert">Enter a valid email address.</p>
+      ) : null}
+      {status === 'error' ? (
+        <p className={styles.error} id={errorId} role="alert">Couldn&apos;t send that. Try again.</p>
       ) : null}
       <p className={styles.note} id={noteId}>
-        We&apos;ll email you when early access opens. No spam.{' '}
+        We&apos;ll email you when early access opens.{' '}
         <Link href="/privacy">Privacy</Link>
       </p>
     </form>

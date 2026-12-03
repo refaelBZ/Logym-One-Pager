@@ -11,15 +11,21 @@
   }
 
   @mixin headingTitle {
-    font-size: $font-size-xxxl;
+    font-family: $font-family-display;
+    font-size: var(--fs-h2);
     font-weight: $font-weight-bold;
-    color: $background-color;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: $color-text-strong;
     margin-bottom: $space-16;
   }
   @mixin subHeadingTitle {
-    font-size: $font-size-xl;
+    font-family: $font-family-display;
+    font-size: var(--fs-h2);
     font-weight: $font-weight-bold;
-    color: $background-color;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: $color-text-strong;
     margin-bottom: $space-16;
   }
 
@@ -28,25 +34,97 @@
     padding: $space-20;
   }
   
+  @mixin canvas-glow {
+    background-color: $color-bg;
+    background-image: $ambient-lime, $ambient-neutral;
+  }
+
+  // $blur: card frost from tablet up. Bars pass true for the single sticky layer.
+  @mixin liquid-glass($blur: false) {
+    background: $glass-sheen, $glass-fill;
+    border: 1px solid $glass-border;
+    box-shadow: $glass-shadow;
+
+    @if $blur {
+      backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+      -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+    } @else {
+      @media (min-width: $bp-md) {
+        backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+        -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+      }
+
+      @media (max-width: #{$bp-md - 1px}) {
+        background: $glass-sheen, $glass-fill-solid;
+      }
+    }
+
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      background: $color-surface;
+      box-shadow: $glass-shadow-flat;
+    }
+  }
+
+  @mixin liquid-glass-bar {
+    background: $glass-sheen, rgba($color-bg, 0.62);
+    border: 0;
+    border-bottom: 1px solid $glass-border;
+    box-shadow: $glass-shadow-flat;
+    backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+    -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      background: rgba($color-bg, 0.96);
+      box-shadow: none;
+    }
+  }
+
+  @mixin button-glass {
+    background: $glass-sheen, rgba($color-surface, 0.55);
+    border: 1px solid $glass-border;
+    box-shadow: $glass-shadow-flat;
+    color: $color-text-strong;
+    border-radius: $radius-full;
+
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      background: $color-surface;
+    }
+  }
+
+  @mixin card-info {
+    position: relative;
+    border-radius: $radius-20;
+    padding: $space-32;
+    @include liquid-glass;
+    box-shadow: $glass-shadow-flat;
+  }
+
+  // Whole-card tap targets (blog and tool cards). Not used on the landing page.
+  @mixin card-interactive {
+    position: relative;
+    border-radius: $radius-20;
+    padding: $space-32;
+    transition: border-color $motion-base $ease-standard;
+
+    &:hover {
+      border-color: rgba(244, 247, 241, 0.28);
+    }
+
+    @include liquid-glass;
+  }
+
   @mixin card-style {
-    background-color: rgba($dark-gray, 0.7);
-    backdrop-filter: blur(20px);
-    border-radius: $radius-15;
-    padding: $space-40;
     display: flex;
     flex-direction: column;
-    // align-items: center;
-    border: 1px solid $border-color;
-    box-shadow: 0px 8px 30px rgba($dark-gray, 0.35);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    &:hover {
-      // transform: translateY(-8px);
-      // box-shadow: 0px 10px 30px rgba($main-color, 0.1);
-      box-shadow: 0px 2px 15px rgba($main-color, 0.05);
-      background-color: rgba($dark-gray, 0.9);
+    border-radius: $radius-20;
+    padding: $space-32;
+    transition: border-color $motion-base $ease-standard;
 
+    &:hover {
+      border-color: rgba(244, 247, 241, 0.28);
     }
-    
+
+    @include liquid-glass;
   }
   
   @mixin border-card-style {
@@ -71,49 +149,73 @@
     cursor: pointer;
     text-align: center;
   
+    transition: background-color $motion-base $ease-standard, color $motion-base $ease-standard, box-shadow $motion-base $ease-standard;
+
     &:hover {
-      opacity: 0.8;
+      filter: brightness(1.06);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-text-strong;
+      outline-offset: 3px;
     }
   }
 
 // === PREMIUM BUTTON MIXIN (V2) ===
 @mixin button-premium {
-  // בסיס וטיפוגרפיה
-  border: none;
+  border: 1px solid transparent;
   cursor: pointer;
   text-align: center;
   text-decoration: none;
-  // display: inline-block;
-  // font-size: 1.25rem;
-  font-weight: $font-weight-medium;
-  color: $background-color;
-  
-  // עיצוב ומידות
-  padding: $space-16 $space-48;
-  // height: 48px;
-  border-radius: $radius-12;
-  border: 1px solid transparent; // הכנה לאנימציית המסגרת
-  // רקע וצל
-  background: linear-gradient(45deg, lighten($main-color, 5%), $main-color);
-  box-shadow: 0px 8px 30px rgba($main-color, 0.35);
-  // אנימציות ואינטראקציות
-  transition: all 0.3s ease; // Transition כללי יותר
-  // animation: pulse-glow-mixin 2.5s infinite ease-in-out;
+  font-family: $font-family-sans;
+  font-size: $font-size-base;
+  font-weight: $font-weight-bold;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  color: $color-on-accent;
+  min-height: 52px;
+  padding: 0 $space-32;
+  border-radius: $radius-lg;
+  background: $lime-sheen, $main-color;
+  box-shadow:
+    inset 0 1px 0 rgba(244, 247, 241, 0.7),
+    $shadow-glow;
+  transition: background-color $motion-base $ease-standard, box-shadow $motion-base $ease-standard, transform $motion-fast $ease-standard;
+
   &:hover {
-    // שינוי הרקע והטקסט ב-hover
-    // background: $background-color;
-    // color: $main-color;
-    // transition: all 0.1s ease;
-    // // transform: scale(1.05) translateY(-2px);
-    box-shadow: none; // מסירים את הצל הרגיל
-
-    // // הפעלת אנימציית המסגרת
-    // animation: borderRotateHover 2s infinite linear;
-
+    background: $lime-sheen, $color-accent-hover;
+    box-shadow:
+      inset 0 1px 0 rgba(244, 247, 241, 0.8),
+      0 8px 24px rgba(189, 255, 50, 0.36);
   }
 
   &:active {
-    transform: scale(0.98); // אפקט לחיצה
+    background: $color-accent-pressed;
+    transform: scale(0.98);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text-strong;
+    outline-offset: 3px;
+  }
+
+  &:disabled,
+  &[aria-busy='true'] {
+    background: rgba(244, 247, 241, 0.06);
+    border-color: rgba(244, 247, 241, 0.08);
+    color: rgba(244, 247, 241, 0.35);
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+
+    &:hover,
+    &:active {
+      background: rgba(244, 247, 241, 0.06);
+      border-color: rgba(244, 247, 241, 0.08);
+      color: rgba(244, 247, 241, 0.35);
+      box-shadow: none;
+      transform: none;
+    }
   }
 }
 
@@ -149,17 +251,17 @@
   }
   
   @mixin input {
-    border: 1px solid $border-color;
-    border-radius: $radius-15;
-    background-color: $dark-gray;
-    padding: $space-15 $space-30;
+    border: 1px solid $color-field-border;
+    border-radius: $radius-md;
+    background-color: $color-field;
+    padding: $space-12 $space-16;
     font-size: $font-size-base;
     line-height: $line-height-normal;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    color: $text-color;
+    color: $color-text-strong;
   }
   
   @mixin label {
@@ -263,8 +365,8 @@
 
 // Ken Burns (לתמונות רקע)
 @mixin ken-burns-effect {
-  transform: scale(1.05);
-  transition: transform 15s ease-out;
+  transform: scale(1.03);
+  transition: transform 18s ease-out;
   
   &.ken-burns-active {
     transform: scale(1);
@@ -283,13 +385,13 @@
 }
 
 // פעימה (Pulse) לכפתורים
-@mixin pulse-effect($color: $main-color, $intensity: 0.35) {
-  animation: pulse-glow 2s infinite ease-in-out;
+@mixin pulse-effect($color: $main-color, $intensity: 0.22) {
+  animation: pulse-glow 2.8s infinite ease-in-out;
   
   @keyframes pulse-glow {
-    0% { box-shadow: 0px 8px 30px rgba($color, $intensity); }
-    50% { box-shadow: 0px 8px 45px rgba($color, $intensity + 0.15); }
-    100% { box-shadow: 0px 8px 30px rgba($color, $intensity); }
+    0% { box-shadow: 0px 6px 18px rgba($color, $intensity); }
+    50% { box-shadow: 0px 8px 24px rgba($color, $intensity + 0.1); }
+    100% { box-shadow: 0px 6px 18px rgba($color, $intensity); }
   }
   
   &:hover {

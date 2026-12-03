@@ -2,70 +2,54 @@
 @import "../../../styles/mixins";
 
 .finalCtaSection {
-  background: $background-color;
-  padding: $space-100 $space-20;
+  padding: $space-64 $space-20;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.backgroundVisual {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 80%;
-  height: 80%;
-  transform: translate(-50%, -50%);
-  background-image: url('/Hero.webp'); // החלף בתמונה/טקסטורה מתאימה
-  background-size: cover;
-  background-position: center;
-  opacity: 0.1;
-  filter: blur(20px);
-}
-
-
-.finalCtaSection::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(ellipse at center, rgba($background-color,0) 0%, rgba($background-color,0.8) 100%);
-  z-index: 1;
+  background: transparent;
 }
 
 .content {
-  position: relative;
-  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: min(100%, $content-width);
+  padding: $space-40 $space-24 $space-32;
+  border-radius: $radius-24;
+  @include liquid-glass;
+  box-shadow: $glass-shadow-flat;
 }
 
 .title {
   @include headingTitle;
   color: $color-white;
-  margin-bottom: $space-40;
-  line-height: $line-height-tight;
-  max-width: 750px;
+  margin-bottom: $space-24;
+  line-height: 1.12;
+  max-width: 14em;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    margin: 0 auto $space-20;
+    border-radius: 2px;
+    background: $main-color;
+    box-shadow: none;
+  }
 }
 
 .subtitle {
-  font-size: $font-size-base;
-  color: $text-color;
+  font-size: var(--fs-lead);
+  color: $color-text;
   margin-bottom: $space-40;
-  max-width: 500px;
-  line-height: $line-height-relaxed;
+  max-width: 42ch;
+  line-height: 1.6;
 }
 
-@media (max-width: $bp-md) {
-  .title {
-    font-size: 2.2rem;
-  }
+@media (min-width: $bp-md) {
   .finalCtaSection {
-    padding: $space-80 $space-20;
+    padding: $space-96 $space-24;
   }
 } 
