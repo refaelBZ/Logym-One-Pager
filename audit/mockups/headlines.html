@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { width: 1280px; background: #121412; }
+    .board { width: 1280px; padding: 48px; }
+    h1.page {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 32px;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .intro { color: var(--muted); font-size: 14px; line-height: 22px; max-width: 70ch; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .panel {
+      background: var(--canvas);
+      border: 1px solid rgba(244, 247, 241, 0.08);
+      border-radius: 20px;
+      padding: 28px 28px 32px;
+      min-height: 220px;
+    }
+    .tag {
+      font-size: 11px;
+      line-height: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: var(--lime);
+      margin-bottom: 18px;
+    }
+    .h-hero { font-size: 56px; line-height: 60px; letter-spacing: -2px; }
+    .h-hero .accent, .h-section .accent { display: block; }
+    .h-display { font-family: var(--display); font-weight: 700; font-size: 38px; line-height: 44px; letter-spacing: -1.5px; color: var(--text); }
+    .h-title { font-family: var(--display); font-weight: 700; font-size: 26px; line-height: 32px; letter-spacing: -0.5px; color: var(--text); }
+    .muted-line { margin-top: 6px; font-family: var(--sans); font-weight: 500; font-size: 18px; line-height: 24px; color: var(--muted); }
+    .support { margin-top: 12px; font-size: 14px; line-height: 22px; color: var(--muted); max-width: 42ch; }
+    .dont { color: #ff6b5c; }
+    .dont .sample {
+      margin-top: 8px;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 28px;
+      letter-spacing: -0.3px;
+      color: var(--text);
+      text-transform: uppercase;
+    }
+    .dont .sample em { color: var(--lime); font-style: normal; }
+    .tick {
+      width: 36px; height: 2px; background: var(--lime); border-radius: 2px; margin-bottom: 12px;
+    }
+    .note { margin-top: 10px; font-size: 12px; line-height: 16px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <h1 class="page">Headline system · the greeting pattern</h1>
+    <p class="intro">Taken from the app, not invented for the site. Home already sets “Good morning,” in Text and “Dana.” in Lime, Space Grotesk Bold, sentence case. The landing page should use that pattern and stop at two accent headlines per page.</p>
+    <div class="grid">
+      <section class="panel">
+        <p class="tag">A · TWO-TONE · HERO ONLY, PLUS ONE SECTION</p>
+        <h2 class="h-hero">Last time,<em class="accent">still on screen.</em></h2>
+        <p class="support">Desktop display.hero 56/60, letter-spacing −2px. Mobile uses display 38/44, letter-spacing −1.5px. Lime is the payoff line, never the whole headline.</p>
+      </section>
+      <section class="panel">
+        <p class="tag">A · THE SECOND USE · THE PRODUCT MOMENT</p>
+        <h2 class="h-section" style="font-size:38px;line-height:44px;letter-spacing:-1.5px">Last time is<em class="accent">already there.</em></h2>
+        <p class="support">Same pattern, one step down: display 38/44 on desktop, title 26/32 on mobile. No other section gets a lime word.</p>
+      </section>
+      <section class="panel">
+        <p class="tag">B · SIZE SPLIT · EVERY OTHER SECTION</p>
+        <p class="eyebrow" style="margin-bottom:10px">How it works</p>
+        <h2 class="h-display">Build it once.<br>Log it in seconds.</h2>
+        <p class="support">Overline 11/16 Bold, letter-spacing +0.3px, sentence case. Punch line is Text only. No 2px tick.</p>
+      </section>
+      <section class="panel">
+        <p class="tag">B · LARGE LINE + MUTED LINE · LAUNCH STATUS</p>
+        <h2 class="h-display">On both stores.</h2>
+        <p class="muted-line">Not yet.</p>
+        <p class="support">The denial stays quiet. Lime here would look like a button. 18/24 Medium, color Muted #A5ADA2.</p>
+      </section>
+      <section class="panel">
+        <p class="tag dont">DON'T · ALL CAPS, LIME ON A WHOLE LINE</p>
+        <p class="sample">Stop checking boxes. <em>Start seeing results.</em></p>
+        <p class="note">Live H1. Four lines, 68px on desktop, the entire second sentence in lime. Reads as a slogan for a habit app.</p>
+      </section>
+      <section class="panel">
+        <p class="tag dont">DON'T · THE 2PX TICK ON EVERY H2</p>
+        <div class="tick"></div>
+        <h2 class="h-title">More than tracking.<br>Real results.</h2>
+        <p class="note">The tick is a second accent that doesn't say anything. Combined with a lime word it would be a third. Delete it.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
