@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { width: 1440px; }
+    .screen { width: 1440px; height: 820px; }
+    .stage {
+      max-width: 1080px;
+      margin: 0 auto;
+      height: 100%;
+      padding: 72px 40px;
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .eyebrow { margin-bottom: 16px; }
+    .h-section { font-size: 38px; line-height: 44px; letter-spacing: -1.5px; }
+    .h-section .accent { display: block; }
+    .sub { margin-top: 16px; font-size: 16px; line-height: 24px; max-width: 42ch; }
+    .phone { width: 360px; }
+    .ex-name { font-size: 22px; line-height: 28px; }
+    .wheel .n.on { font-size: 34px; line-height: 40px; }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="stage">
+      <div class="phone" aria-hidden="true">
+        <div class="appbar"><span class="back">‹</span> Workout A</div>
+        <div class="card">
+          <div class="ex-name">Bench press</div>
+          <div class="ex-meta">Chest · 4 sets · 8–12 reps</div>
+          <div class="wheels">
+            <div class="wheel"><span class="k">Weight</span><span class="n">22</span><span class="n on">24</span><span class="n">28</span></div>
+            <div class="wheel"><span class="k">Reps</span><span class="n">8</span><span class="n on">9</span><span class="n">10</span></div>
+            <div class="wheel"><span class="k">Difficulty</span><span class="n">7</span><span class="n on">9</span><span class="n">10</span></div>
+          </div>
+          <div class="note">Write a note</div>
+          <div class="dots"><span>2/8</span><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+        <button class="cta complete" type="button">Complete set 1/4</button>
+      </div>
+      <div>
+        <p class="eyebrow">During the set</p>
+        <h2 class="h-section">Last time is<em class="accent">already there.</em></h2>
+        <p class="sub">The wheels open on your last weight, reps, and difficulty. Change what changed, then get back under the bar.</p>
+        <ul class="facts">
+          <li><strong>Weight</strong><span>Opens on last time. You only move it if the bar changed.</span></li>
+          <li><strong>Reps</strong><span>One flick off the last set. Not a form.</span></li>
+          <li><strong>Difficulty</strong><span>How it felt, so the percentage is honest.</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="proposal">PROPOSAL · REPLACES “MORE THAN TRACKING” · 1440</p>
+  </div>
+</body>
+</html>
