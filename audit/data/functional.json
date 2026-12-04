@@ -1,0 +1,604 @@
+{
+  "stickyHeader": {
+    "before": 0,
+    "after": 0,
+    "position": "fixed"
+  },
+  "skipLink": {
+    "text": "Skip to content",
+    "href": "#main",
+    "top": 16,
+    "visible": true,
+    "outline": "solid"
+  },
+  "afterSkip": {
+    "hash": "#main",
+    "active": "main",
+    "scrollY": 886
+  },
+  "focusChain": [
+    {
+      "tag": "button",
+      "text": "Get early access",
+      "outline": "2px solid rgb(244, 247, 241)"
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "outline": "3px none rgb(244, 247, 241)"
+    },
+    {
+      "tag": "button",
+      "text": "Get early access",
+      "outline": "2px solid rgb(244, 247, 241)"
+    },
+    {
+      "tag": "a",
+      "text": "Privacy",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Blog",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Tools",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Privacy Policy",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Terms of Service",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Cookies",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Health Disclaimer",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Accessibility",
+      "outline": "2px solid rgb(189, 255, 50)"
+    },
+    {
+      "tag": "a",
+      "text": "Contact",
+      "outline": "2px solid rgb(189, 255, 50)"
+    }
+  ],
+  "storeClick": {
+    "urlBefore": "http://127.0.0.1:3456/#main",
+    "urlAfter": "http://127.0.0.1:3456/#main",
+    "tag": "DIV"
+  },
+  "dialog": {
+    "labelled": "_r_0_",
+    "modal": "true",
+    "active": "button:button"
+  },
+  "dialogClosed": true,
+  "focusReturned": "Get early access",
+  "dialogEmpty": "Enter a valid email address.",
+  "dialogInvalid": "Enter a valid email address.",
+  "dialogSuccess": "You're on the list.",
+  "footerServerInvalid": "Enter a valid email address.",
+  "footerError": "Couldn't send that. Try again.",
+  "doubleSubmit": {
+    "requests": 1,
+    "payloads": [
+      "{\"email\":\"slow@example.com\",\"source\":\"final_cta\",\"page\":\"/\",\"utm\":{\"source\":\"\",\"medium\":\"\",\"campaign\":\"\",\"content\":\"\",\"term\":\"\"},\"company\":\"\"}"
+    ]
+  },
+  "doubleButtonText": "gone",
+  "afterSuccessEnter": 1,
+  "keyboardSubmit": "You're on the list.",
+  "mobileHeader": {
+    "headerRight": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "links": [
+      {
+        "text": "Logym",
+        "w": 76,
+        "h": 44,
+        "right": 84
+      },
+      {
+        "text": "Home",
+        "w": 56,
+        "h": 44,
+        "right": 272
+      },
+      {
+        "text": "Blog",
+        "w": 47,
+        "h": 44,
+        "right": 323
+      },
+      {
+        "text": "Tools",
+        "w": 55,
+        "h": 44,
+        "right": 382
+      }
+    ]
+  },
+  "reducedMotion": {
+    "h1Opacity": "1",
+    "scrollBehavior": "auto",
+    "videoPaused": true
+  },
+  "oneRm": "Epley: 116.7 kg\n\nBrzycki: 112.5 kg\n\nAverage: 114.6 kg\n\nPercent of average\tWeight (kg)\n50%\t57.3\n55%\t63\n60%\t68.8\n65%\t74.5\n70%\t80.2\n75%\t85.9\n80%\t91.7\n85%\t97.4\n90%\t103.1\n95%\t108.9\n100%\t114.6",
+  "oneRmInvalid": null,
+  "links": [
+    {
+      "href": "#main",
+      "from": "/contact",
+      "kind": "non-http"
+    },
+    {
+      "href": "/",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/"
+    },
+    {
+      "href": "/blog",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog"
+    },
+    {
+      "href": "/tools",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools"
+    },
+    {
+      "href": "/privacy",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/privacy"
+    },
+    {
+      "href": "/terms",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/terms"
+    },
+    {
+      "href": "/cookies",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/cookies"
+    },
+    {
+      "href": "/health",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/health"
+    },
+    {
+      "href": "/accessibility",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/accessibility"
+    },
+    {
+      "href": "/contact",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/contact"
+    },
+    {
+      "href": "/image-license",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/image-license"
+    },
+    {
+      "href": "/blog/rss.xml",
+      "from": "/contact",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/rss.xml"
+    },
+    {
+      "href": "/blog/why-gym-progress-feels-slow",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/why-gym-progress-feels-slow"
+    },
+    {
+      "href": "/blog/should-you-track-reps-or-weight",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/should-you-track-reps-or-weight"
+    },
+    {
+      "href": "/blog/how-to-review-a-month-of-training",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-review-a-month-of-training"
+    },
+    {
+      "href": "/blog/how-long-does-a-strength-plateau-last",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-long-does-a-strength-plateau-last"
+    },
+    {
+      "href": "/blog/what-to-do-when-your-bench-press-stalls",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/what-to-do-when-your-bench-press-stalls"
+    },
+    {
+      "href": "/blog/signs-you-are-getting-stronger",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/signs-you-are-getting-stronger"
+    },
+    {
+      "href": "/blog/how-to-track-gym-progress",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-track-gym-progress"
+    },
+    {
+      "href": "/blog/how-to-track-your-workouts",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-track-your-workouts"
+    },
+    {
+      "href": "/blog/progressive-overload",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/progressive-overload"
+    },
+    {
+      "href": "/blog/how-to-choose-weight-at-the-gym",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-choose-weight-at-the-gym"
+    },
+    {
+      "href": "/blog/how-to-measure-strength-progress",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-measure-strength-progress"
+    },
+    {
+      "href": "/blog/when-to-change-your-workout-program",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/when-to-change-your-workout-program"
+    },
+    {
+      "href": "/blog/how-to-compare-workouts-week-to-week",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-compare-workouts-week-to-week"
+    },
+    {
+      "href": "/blog/how-long-to-rest-between-sets",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-long-to-rest-between-sets"
+    },
+    {
+      "href": "/blog/first-4-weeks-in-the-gym",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/first-4-weeks-in-the-gym"
+    },
+    {
+      "href": "/blog/fatigue-vs-plateau",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/fatigue-vs-plateau"
+    },
+    {
+      "href": "/blog/double-progression",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/double-progression"
+    },
+    {
+      "href": "/blog/what-to-do-when-you-miss-reps",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/what-to-do-when-you-miss-reps"
+    },
+    {
+      "href": "/blog/how-to-deload",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-deload"
+    },
+    {
+      "href": "/blog/why-am-i-not-getting-stronger",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/why-am-i-not-getting-stronger"
+    },
+    {
+      "href": "/blog/full-body-workout-plan-for-beginners",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/full-body-workout-plan-for-beginners"
+    },
+    {
+      "href": "/blog/strength-plateaus",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/strength-plateaus"
+    },
+    {
+      "href": "/blog/overhead-press-strength-standards",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/overhead-press-strength-standards"
+    },
+    {
+      "href": "/blog/deadlift-strength-standards",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/deadlift-strength-standards"
+    },
+    {
+      "href": "/blog/how-to-track-progressive-overload",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-track-progressive-overload"
+    },
+    {
+      "href": "/blog/squat-strength-standards",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/squat-strength-standards"
+    },
+    {
+      "href": "/blog/bench-press-strength-standards",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/bench-press-strength-standards"
+    },
+    {
+      "href": "/blog/how-to-calculate-one-rep-max",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-calculate-one-rep-max"
+    },
+    {
+      "href": "/blog/strength-standards",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/strength-standards"
+    },
+    {
+      "href": "/blog/how-often-should-beginners-work-out",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-often-should-beginners-work-out"
+    },
+    {
+      "href": "/blog/how-to-customize-a-workout-plan",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-customize-a-workout-plan"
+    },
+    {
+      "href": "/blog/how-long-to-follow-a-workout-program",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-long-to-follow-a-workout-program"
+    },
+    {
+      "href": "/blog/3-day-vs-4-day-vs-5-day-split",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/3-day-vs-4-day-vs-5-day-split"
+    },
+    {
+      "href": "/blog/how-to-log-sets-during-your-workout",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-log-sets-during-your-workout"
+    },
+    {
+      "href": "/blog/upper-lower-split",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/upper-lower-split"
+    },
+    {
+      "href": "/blog/push-pull-legs-program",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/push-pull-legs-program"
+    },
+    {
+      "href": "/blog/5x5-workout-program",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/5x5-workout-program"
+    },
+    {
+      "href": "/blog/progressive-overload-for-beginners",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/progressive-overload-for-beginners"
+    },
+    {
+      "href": "/blog/how-to-choose-a-workout-split",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-choose-a-workout-split"
+    },
+    {
+      "href": "/blog/rpe-vs-rir",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/rpe-vs-rir"
+    },
+    {
+      "href": "/blog/how-to-track-training-volume",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-track-training-volume"
+    },
+    {
+      "href": "/blog/why-write-down-your-workouts",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/why-write-down-your-workouts"
+    },
+    {
+      "href": "/blog/how-to-track-personal-records",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-track-personal-records"
+    },
+    {
+      "href": "/blog/how-to-review-your-training-week",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/how-to-review-your-training-week"
+    },
+    {
+      "href": "/blog/workout-journal-vs-workout-tracker",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/workout-journal-vs-workout-tracker"
+    },
+    {
+      "href": "/blog/beginners-guide-to-strength-training",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/beginners-guide-to-strength-training"
+    },
+    {
+      "href": "/blog/progressive-overload-with-dumbbells",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/progressive-overload-with-dumbbells"
+    },
+    {
+      "href": "/blog/linear-vs-double-progression",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/linear-vs-double-progression"
+    },
+    {
+      "href": "/blog/what-to-log-in-a-workout",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/what-to-log-in-a-workout"
+    },
+    {
+      "href": "/blog/when-to-add-weight-vs-reps",
+      "from": "/blog",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/blog/when-to-add-weight-vs-reps"
+    },
+    {
+      "href": "/tools/1rm-calculator",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/1rm-calculator"
+    },
+    {
+      "href": "/tools/strength-standards-calculator",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/strength-standards-calculator"
+    },
+    {
+      "href": "/tools/plate-calculator",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/plate-calculator"
+    },
+    {
+      "href": "/tools/workout-templates",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/workout-templates"
+    },
+    {
+      "href": "/tools/double-progression-chart",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/double-progression-chart"
+    },
+    {
+      "href": "/tools/weekly-training-review",
+      "from": "/tools",
+      "status": 200,
+      "final": "http://127.0.0.1:3456/tools/weekly-training-review"
+    },
+    {
+      "href": "mailto:privacy@logym.fit",
+      "from": "/contact",
+      "kind": "non-http"
+    },
+    {
+      "href": "mailto:support@logym.fit",
+      "from": "/contact",
+      "kind": "non-http"
+    }
+  ],
+  "bucket": {
+    "console": [
+      {
+        "type": "warning",
+        "text": "The resource http://127.0.0.1:3456/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+      },
+      {
+        "type": "warning",
+        "text": "The resource http://127.0.0.1:3456/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      },
+      {
+        "type": "warning",
+        "text": "The resource http://127.0.0.1:3456/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+      },
+      {
+        "type": "warning",
+        "text": "The resource http://127.0.0.1:3456/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+      }
+    ],
+    "pageErrors": [],
+    "http": [
+      {
+        "status": 400,
+        "url": "http://127.0.0.1:3999/waitlist"
+      },
+      {
+        "status": 500,
+        "url": "http://127.0.0.1:3999/waitlist"
+      }
+    ],
+    "failed": []
+  }
+}

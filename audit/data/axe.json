@@ -1,0 +1,560 @@
+[
+  {
+    "route": "/",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/blog",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 158
+      }
+    ]
+  },
+  {
+    "route": "/tools",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 20
+      }
+    ]
+  },
+  {
+    "route": "/tools/1rm-calculator",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 45
+      }
+    ]
+  },
+  {
+    "route": "/privacy",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 142
+      }
+    ]
+  },
+  {
+    "route": "/terms",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 80
+      }
+    ]
+  },
+  {
+    "route": "/cookies",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 54
+      }
+    ]
+  },
+  {
+    "route": "/health",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 36
+      }
+    ]
+  },
+  {
+    "route": "/accessibility",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 38
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 33
+      }
+    ]
+  },
+  {
+    "route": "/image-license",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 27
+      }
+    ]
+  },
+  {
+    "route": "/casestudy",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "route": "/authors/logan-myers",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 160
+      }
+    ]
+  },
+  {
+    "route": "/blog/why-gym-progress-feels-slow",
+    "viewport": "360x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 61
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "390x844",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "414x896",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/blog",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 159
+      }
+    ]
+  },
+  {
+    "route": "/tools",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 21
+      }
+    ]
+  },
+  {
+    "route": "/tools/1rm-calculator",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/privacy",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 143
+      }
+    ]
+  },
+  {
+    "route": "/terms",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 81
+      }
+    ]
+  },
+  {
+    "route": "/cookies",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 55
+      }
+    ]
+  },
+  {
+    "route": "/health",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 37
+      }
+    ]
+  },
+  {
+    "route": "/accessibility",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 39
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 34
+      }
+    ]
+  },
+  {
+    "route": "/image-license",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 28
+      }
+    ]
+  },
+  {
+    "route": "/casestudy",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "route": "/authors/logan-myers",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 161
+      }
+    ]
+  },
+  {
+    "route": "/blog/why-gym-progress-feels-slow",
+    "viewport": "768x1024",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 62
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "1024x768",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "1280x800",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/blog",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 159
+      }
+    ]
+  },
+  {
+    "route": "/tools",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 21
+      }
+    ]
+  },
+  {
+    "route": "/tools/1rm-calculator",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "route": "/privacy",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 143
+      }
+    ]
+  },
+  {
+    "route": "/terms",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 81
+      }
+    ]
+  },
+  {
+    "route": "/cookies",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 55
+      }
+    ]
+  },
+  {
+    "route": "/health",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 37
+      }
+    ]
+  },
+  {
+    "route": "/accessibility",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 39
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 34
+      }
+    ]
+  },
+  {
+    "route": "/image-license",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 28
+      }
+    ]
+  },
+  {
+    "route": "/casestudy",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "route": "/authors/logan-myers",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 161
+      }
+    ]
+  },
+  {
+    "route": "/blog/why-gym-progress-feels-slow",
+    "viewport": "1440x900",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 62
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "1920x1080",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "count": 46
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "route": "/",
+    "viewport": "390x844",
+    "violations": []
+  },
+  {
+    "browser": "webkit",
+    "route": "/",
+    "viewport": "390x844",
+    "violations": []
+  }
+]
