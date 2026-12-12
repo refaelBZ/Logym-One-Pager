@@ -9,6 +9,7 @@ import { breadcrumbSchema, faqSchema, webApplicationSchema } from '@/lib/schema'
 import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
 import { getTool, TOOLS } from '@/lib/tools/catalog';
 import { LIFTS, LEVELS, THRESHOLDS } from '@/lib/tools/strength-standards';
+import ReferenceTables from '../ReferenceTables';
 import ToolCalculator from '../ToolCalculator';
 import styles from '../tools.module.scss';
 
@@ -24,15 +25,16 @@ export async function generateMetadata({ params }) {
   const tool = getTool(slug);
   if (!tool) return {};
   const canonical = `/tools/${tool.slug}`;
+  const pageTitle = tool.metaTitle ?? tool.title;
 
   return {
-    title: tool.title,
+    title: pageTitle,
     description: tool.description,
     alternates: { canonical },
     openGraph: {
       type: 'website',
       url: canonical,
-      title: `${tool.title} | ${SITE_NAME}`,
+      title: `${pageTitle} | ${SITE_NAME}`,
       description: tool.description,
       images: [
         {
@@ -45,7 +47,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${tool.title} | ${SITE_NAME}`,
+      title: `${pageTitle} | ${SITE_NAME}`,
       description: tool.description,
       images: [DEFAULT_OG_IMAGE],
     },
@@ -112,6 +114,7 @@ export default async function ToolPage({ params }) {
         </ol>
       </section>
       <ToolCalculator slug={tool.slug} />
+      <ReferenceTables slug={tool.slug} />
       <section className={styles.section} aria-labelledby="how-calculated">
         <h2 id="how-calculated" className={styles.sectionTitle}>How it is calculated</h2>
         <ul className={styles.method}>
