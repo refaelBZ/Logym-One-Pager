@@ -83,26 +83,29 @@ function OneRmReference() {
       <p className={styles.prose}>
         {`For ${example.weight} x ${example.reps}, Epley is ${example.epley}, Brzycki is ${example.brzycki}, and the average is ${example.average}. The calculator builds the same 5% steps from that average. This table uses an average of 100 so the weights are easy to scale. A completed single is already the max, and both formulas return the weight you entered.`}
       </p>
-      <div className={styles.tableWrap}>
-        <table className={`${styles.table} ${styles.compact}`}>
-          <thead>
-            <tr>
-              <th scope="col">Percent of the average</th>
-              <th scope="col">Weight per 100</th>
-              <th scope="col">Use</th>
-            </tr>
-          </thead>
-          <tbody>
-            {percentages.map((row) => (
-              <tr key={row.percent}>
-                <td>{`${row.percent}%`}</td>
-                <td className={styles.num}>{formatWeight(row.weight)}</td>
-                <td>{row.use}</td>
+      <details className={styles.referenceDetails}>
+        <summary>Show the percentage table</summary>
+        <div className={styles.tableWrap}>
+          <table className={`${styles.table} ${styles.compact}`}>
+            <thead>
+              <tr>
+                <th scope="col">%</th>
+                <th scope="col">Weight per 100</th>
+                <th scope="col">Use</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+            </thead>
+            <tbody>
+              {percentages.map((row) => (
+                <tr key={row.percent}>
+                  <td>{`${row.percent}%`}</td>
+                  <td className={styles.num}>{formatWeight(row.weight)}</td>
+                  <td className={styles.useCell}>{row.use}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
       <h3 className={styles.subhead}>Reps as a percent of one-rep max</h3>
       <p className={styles.prose}>
         A set of this many reps is about this share of the max. The percentages are the inverse of the same Epley and Brzycki formulas. One rep is the max itself.

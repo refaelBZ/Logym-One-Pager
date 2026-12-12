@@ -55,6 +55,7 @@ export default function ToolsIndexPage() {
                 <Link href={`/tools/${tool.slug}`}>{tool.title}</Link>
               </h2>
               <p className={styles.summary}>{tool.summary}</p>
+              {tool.preview ? <p className={styles.preview}>{tool.preview}</p> : null}
             </article>
           </li>
         ))}

@@ -54,32 +54,42 @@ export async function generateMetadata({ params }) {
   };
 }
 
+function titleCase(value) {
+  return value.replace(/\b\w/g, (letter) => letter.toUpperCase());
+}
+
 function StandardsTable() {
   return (
-    <div className={styles.tableWrap}>
-      <table className={styles.table}>
-        <thead>
-          <tr>
-            <th>Table</th>
-            <th>Lift</th>
-            {LEVELS.map((level) => (
-              <th key={level}>{level}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {['male', 'female'].flatMap((sex) => LIFTS.map((lift) => (
-            <tr key={`${sex}-${lift.id}`}>
-              <td>{sex}</td>
-              <td>{lift.label}</td>
-              {THRESHOLDS[sex][lift.id].map((cutoff) => (
-                <td key={cutoff}>{cutoff}</td>
-              ))}
-            </tr>
-          )))}
-        </tbody>
-      </table>
-    </div>
+    <details className={styles.referenceDetails}>
+      <summary>Full standards table</summary>
+      <div className={styles.scrollTable}>
+        <div className={styles.tableWrap}>
+          <table className={styles.table}>
+            <thead>
+              <tr>
+                <th>Table</th>
+                <th>Lift</th>
+                {LEVELS.map((level) => (
+                  <th key={level}>{titleCase(level)}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {['male', 'female'].flatMap((sex) => LIFTS.map((lift) => (
+                <tr key={`${sex}-${lift.id}`}>
+                  <td>{titleCase(sex)}</td>
+                  <td>{titleCase(lift.label)}</td>
+                  {THRESHOLDS[sex][lift.id].map((cutoff) => (
+                    <td key={cutoff}>{cutoff}</td>
+                  ))}
+                </tr>
+              )))}
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.swipeCue}>Swipe</p>
+      </div>
+    </details>
   );
 }
 
@@ -95,7 +105,7 @@ export default async function ToolPage({ params }) {
   ];
 
   return (
-    <div className={`${styles.wrap} ${styles.page}`}>
+    <div className={`${styles.wrap} ${styles.page} ${styles.toolPage}`}>
       <JsonLd data={breadcrumbSchema(crumbs)} />
       <JsonLd data={faqSchema(tool.faq)} />
       <JsonLd data={webApplicationSchema({
@@ -104,16 +114,23 @@ export default async function ToolPage({ params }) {
         path: `/tools/${tool.slug}`,
       })}
       />
-      <Breadcrumbs items={crumbs} />
+      <Link className={styles.backLink} href="/tools">{'< Tools'}</Link>
+      <div className={styles.desktopCrumbs}>
+        <Breadcrumbs items={crumbs} />
+      </div>
       <h1 className={styles.title}>{tool.title}</h1>
       <p className={styles.intro}>{tool.description}</p>
-      <section className={styles.section} aria-labelledby="how-to-use">
-        <h2 id="how-to-use" className={styles.sectionTitle}>How to use it</h2>
-        <ol className={styles.steps}>
-          {tool.howTo.map((step) => <li key={step}>{step}</li>)}
-        </ol>
-      </section>
-      <ToolCalculator slug={tool.slug} />
+      <div className={styles.stage}>
+        <section className={`${styles.section} ${styles.howTo}`} aria-labelledby="how-to-use">
+          <h2 id="how-to-use" className={styles.sectionTitle}>How to use it</h2>
+          <ol className={styles.steps}>
+            {tool.howTo.map((step) => <li key={step}>{step}</li>)}
+          </ol>
+        </section>
+        <div className={styles.calculatorSlot}>
+          <ToolCalculator slug={tool.slug} />
+        </div>
+      </div>
       <ReferenceTables slug={tool.slug} />
       <section className={styles.section} aria-labelledby="how-calculated">
         <h2 id="how-calculated" className={styles.sectionTitle}>How it is calculated</h2>

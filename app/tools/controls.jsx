@@ -1,7 +1,7 @@
 'use client';
 
-import { useId, useState } from 'react';
-import { shareQuery } from '@/lib/tools/preferences';
+import { useEffect, useId, useState } from 'react';
+import { normalizeDraft, shareQuery } from '@/lib/tools/preferences';
 import styles from './tools.module.scss';
 
 export function numberValue(value) {
@@ -19,7 +19,7 @@ export function pageUrl(slug, state) {
   return `${window.location.origin}${window.location.pathname}${query ? `?${query}` : ''}`;
 }
 
-export function ChoiceGroup({ label, name, value, onChange, options, columns = 2 }) {
+export function ChoiceGroup({ label, name, value, onChange, options, columns = 2, allowClear = false }) {
   return (
     <fieldset className={styles.group}>
       <legend className={styles.legend}>{label}</legend>
@@ -27,7 +27,16 @@ export function ChoiceGroup({ label, name, value, onChange, options, columns = 2
         {options.map((option) => {
           const selected = value === option.value;
           return (
-            <label className={selected ? styles.segmentOn : styles.segment} key={option.value}>
+            <label
+              className={selected ? styles.segmentOn : styles.segment}
+              key={option.value}
+              onClick={(event) => {
+                if (allowClear && selected) {
+                  event.preventDefault();
+                  onChange('');
+                }
+              }}
+            >
               <input
                 className={styles.srOnly}
                 type="radio"
@@ -54,7 +63,7 @@ export function Presets({ label, value, options, onChange }) {
           <button
             key={option.value}
             type="button"
-            className={selected ? styles.presetOn : styles.preset}
+            className={selected ? `${styles.preset} ${styles.presetOn}` : styles.preset}
             aria-pressed={selected}
             onClick={() => onChange(option.value)}
           >
@@ -103,7 +112,9 @@ export function Stepper({
           disabled={atMin}
           aria-label={`Decrease ${label}`}
         >
-          <span aria-hidden="true">-</span>
+          <svg className={styles.stepIcon} viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3 8h10" />
+          </svg>
         </button>
         <input
           id={id}
@@ -112,8 +123,10 @@ export function Stepper({
           autoComplete="off"
           autoCorrect="off"
           spellCheck="false"
+          pattern="[0-9]*[.,]?[0-9]*"
+          enterKeyHint="done"
           value={value}
-          onChange={(event) => onChange(event.target.value)}
+          onChange={(event) => onChange(normalizeDraft(event.target.value, value, { max }))}
           onFocus={(event) => event.target.select()}
           onKeyDown={(event) => {
             if (event.key === 'ArrowUp') {
@@ -154,8 +167,17 @@ export function Hero({ kicker, value, unit, note, alert = false }) {
     long ? styles.heroValueLong : styles.heroValue,
     alert ? styles.heroQuiet : '',
   ].filter(Boolean).join(' ');
+  const spoken = [kicker, value, unit, note].filter(Boolean).join(' ');
+  const [announced, setAnnounced] = useState(spoken);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setAnnounced(spoken), 500);
+    return () => window.clearTimeout(timer);
+  }, [spoken]);
+
   return (
-    <div className={styles.hero} aria-live="polite">
+    <div className={styles.hero}>
+      <p className={styles.srOnly} aria-live="polite" aria-atomic="true">{announced}</p>
       <p className={styles.kicker}>{kicker}</p>
       <p className={styles.heroLine}>
         <span className={valueClass}>{value}</span>

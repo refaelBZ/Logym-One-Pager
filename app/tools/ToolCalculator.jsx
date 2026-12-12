@@ -17,7 +17,8 @@ import { useToolState } from './state';
 import { progressionPath } from '@/lib/tools/double-progression';
 import { formatInput, formatRatio, formatWeight } from '@/lib/tools/format';
 import { estimateOneRepMax, percentageTable } from '@/lib/tools/one-rep-max';
-import { DEFAULT_BAR, nearestLoadable, platesPerSide, PLATES, warmupRamp } from '@/lib/tools/plates';
+import { DEFAULT_BAR, nearestLoadable, platesPerSide, PLATES, snapToLoadable, warmupRamp } from '@/lib/tools/plates';
+import { LIMITS, weightLimit } from '@/lib/tools/preferences';
 import { LIFTS, nextLevelGap } from '@/lib/tools/strength-standards';
 import { dayToText, TEMPLATES, templateToText } from '@/lib/tools/templates';
 import { convertBarString, convertRatioPair, convertWeightString } from '@/lib/tools/units';
@@ -86,9 +87,9 @@ function practicalLoad(weight, unit) {
 }
 
 function OneRepMaxCalculator() {
-  const [state, setState] = useToolState('1rm-calculator');
+  const [state, setState, ready] = useToolState('1rm-calculator');
   const { unit, weight, reps } = state;
-  const result = estimateOneRepMax(numberValue(weight), integerValue(reps));
+  const result = estimateOneRepMax(numberValue(weight), integerValue(reps), unit);
   const rows = result.ok ? percentageTable(result.average) : [];
   const setPercent = result.ok ? (numberValue(weight) / result.average) * 100 : null;
   const closest = rows.reduce((best, row) => {
@@ -113,7 +114,7 @@ function OneRepMaxCalculator() {
         : `This set is ${formatWeight(setPercent)}% of the estimate.`;
 
   return (
-    <div className={styles.tool} data-calculator="1rm-calculator">
+    <div className={styles.tool} data-calculator="1rm-calculator" data-ready={ready ? 'true' : 'false'}>
       <div className={styles.toolSplit}>
         <div className={styles.controls}>
           <ChoiceGroup
@@ -129,6 +130,7 @@ function OneRepMaxCalculator() {
             onChange={(next) => setState((current) => ({ ...current, weight: next }))}
             step={weightStep(unit)}
             min={0}
+            max={weightLimit(unit)}
           />
           <Stepper
             label="Reps (1 to 12)"
@@ -166,7 +168,7 @@ function OneRepMaxCalculator() {
             <table className={styles.table}>
               <thead>
                 <tr>
-                  <th scope="col">Percent of average</th>
+                  <th scope="col">%</th>
                   <th scope="col">Weight ({unit})</th>
                   <th scope="col">Use</th>
                 </tr>
@@ -186,7 +188,7 @@ function OneRepMaxCalculator() {
                           </span>
                         ) : null}
                       </td>
-                      <td>{percentUse(row.percent)}</td>
+                      <td className={styles.useCell}>{percentUse(row.percent)}</td>
                     </tr>
                   );
                 })}
@@ -219,7 +221,7 @@ function OneRepMaxCalculator() {
 }
 
 function StrengthStandardsCalculator() {
-  const [state, setState] = useToolState('strength-standards-calculator');
+  const [state, setState, ready] = useToolState('strength-standards-calculator');
   const { unit, sex, lift, bodyweight, liftWeight } = state;
   const gap = nextLevelGap({
     sex,
@@ -227,7 +229,8 @@ function StrengthStandardsCalculator() {
     bodyweight: numberValue(bodyweight),
     liftWeight: numberValue(liftWeight),
   });
-  const liftLabel = LIFTS.find((item) => item.id === lift)?.label ?? 'Lift';
+  const storedLabel = LIFTS.find((item) => item.id === lift)?.label ?? 'Lift';
+  const liftLabel = lift === 'bench' ? 'Bench Press' : lift === 'ohp' ? 'Overhead Press' : storedLabel;
 
   function changeUnit(next) {
     setState((current) => {
@@ -247,7 +250,7 @@ function StrengthStandardsCalculator() {
       : 'Top of this table.';
 
   return (
-    <div className={styles.tool} data-calculator="strength-standards-calculator">
+    <div className={styles.tool} data-calculator="strength-standards-calculator" data-ready={ready ? 'true' : 'false'}>
       <div className={styles.toolSplit}>
         <div className={styles.controls}>
           <ChoiceGroup
@@ -270,7 +273,10 @@ function StrengthStandardsCalculator() {
             columns={4}
             value={lift}
             onChange={(next) => setState((current) => ({ ...current, lift: next }))}
-            options={LIFTS.map((item) => ({ value: item.id, label: item.label }))}
+            options={LIFTS.map((item) => ({
+              value: item.id,
+              label: item.id === 'bench' ? 'Bench Press' : item.id === 'ohp' ? 'Overhead Press' : item.label,
+            }))}
           />
           <Stepper
             label={`Bodyweight (${unit})`}
@@ -278,6 +284,7 @@ function StrengthStandardsCalculator() {
             onChange={(next) => setState((current) => ({ ...current, bodyweight: next }))}
             step={1}
             min={0}
+            max={weightLimit(unit)}
           />
           <Stepper
             label={`Lift weight (${unit})`}
@@ -285,6 +292,7 @@ function StrengthStandardsCalculator() {
             onChange={(next) => setState((current) => ({ ...current, liftWeight: next }))}
             step={weightStep(unit)}
             min={0}
+            max={weightLimit(unit)}
           />
         </div>
         <div className={styles.results}>
@@ -335,8 +343,25 @@ function StrengthStandardsCalculator() {
   );
 }
 
+const BAR_OPTIONS = {
+  kg: [20, 15, 10],
+  lb: [45, 35, 25, 15],
+};
+
+function snapBar(value, unit) {
+  const options = BAR_OPTIONS[unit];
+  const numeric = Number(value);
+  if (!Number.isFinite(numeric)) return String(DEFAULT_BAR[unit]);
+  const exact = options.find((option) => Math.abs(option - numeric) < 0.001);
+  if (exact != null) return String(exact);
+  const nearest = options.reduce((best, option) => (
+    Math.abs(option - numeric) < Math.abs(best - numeric) ? option : best
+  ));
+  return String(nearest);
+}
+
 function PlateCalculator() {
-  const [state, setState] = useToolState('plate-calculator');
+  const [state, setState, ready] = useToolState('plate-calculator');
   const { unit, target, bar, plates } = state;
   const selected = platesFromState(unit, plates);
   const result = platesPerSide({
@@ -365,11 +390,18 @@ function PlateCalculator() {
   function changeUnit(next) {
     setState((current) => {
       if (current.unit === next) return current;
+      const bar = snapBar(convertBarString(current.bar, current.unit, next), next);
+      const plates = PLATES[next];
       return {
         unit: next,
-        target: convertWeightString(current.target, current.unit, next),
-        bar: convertBarString(current.bar, current.unit, next),
-        plates: PLATES[next].join(','),
+        bar,
+        plates: plates.join(','),
+        target: snapToLoadable({
+          target: convertWeightString(current.target, current.unit, next),
+          barWeight: Number(bar),
+          unit: next,
+          plates,
+        }),
       };
     });
   }
@@ -383,7 +415,7 @@ function PlateCalculator() {
   }
 
   return (
-    <div className={styles.tool} data-calculator="plate-calculator">
+    <div className={styles.tool} data-calculator="plate-calculator" data-ready={ready ? 'true' : 'false'}>
       <div className={styles.toolSplit}>
         <div className={styles.controls}>
           <ChoiceGroup
@@ -399,6 +431,7 @@ function PlateCalculator() {
             onChange={(next) => setState((current) => ({ ...current, target: next }))}
             step={weightStep(unit)}
             min={0}
+            max={weightLimit(unit)}
             presets={TARGETS[unit].map((value) => ({ label: value, value }))}
           />
           <Stepper
@@ -407,6 +440,7 @@ function PlateCalculator() {
             onChange={(next) => setState((current) => ({ ...current, bar: next }))}
             step={weightStep(unit)}
             min={0}
+            max={weightLimit(unit)}
             presets={BARS[unit].map((value) => ({ label: value, value }))}
           />
           <fieldset className={styles.group}>
@@ -418,7 +452,7 @@ function PlateCalculator() {
                   <button
                     key={plate}
                     type="button"
-                    className={on ? styles.chipOn : styles.chip}
+                    className={on ? `${styles.chip} ${styles.chipOn}` : styles.chip}
                     aria-pressed={on}
                     onClick={() => togglePlate(plate)}
                     style={{ '--plate': plateColor(unit, plate) }}
@@ -508,59 +542,83 @@ function PlateCalculator() {
   );
 }
 
+function TemplateBody({ template }) {
+  return (
+    <>
+      <h2 className={styles.sectionTitle}>{template.name}</h2>
+      <p className={styles.prose}>{template.summary}</p>
+      {template.days.map((day) => (
+        <div className={styles.session} key={day.name}>
+          <div className={styles.sessionHead}>
+            <h3 className={styles.blockTitle}>{day.name}</h3>
+            <CopyButton label="Copy day" text={dayToText(template, day)} />
+          </div>
+          <ul className={styles.exercises}>
+            {day.exercises.map(([name, scheme]) => (
+              <li className={styles.exercise} key={`${day.name}-${name}`}>
+                <span>{name}</span>
+                <span>{scheme}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      <div className={styles.copyRow}>
+        <CopyButton label="Copy template" text={templateToText(template)} />
+      </div>
+      <details className={styles.plain}>
+        <summary>Show plain text</summary>
+        <textarea className={styles.textarea} readOnly value={templateToText(template)} aria-label={`${template.name} as text`} />
+      </details>
+    </>
+  );
+}
+
 function WorkoutTemplates() {
-  const [state, setState] = useToolState('workout-templates');
+  const [state, setState, ready] = useToolState('workout-templates');
+  const active = TEMPLATES.find((template) => template.id === state.focus) ?? TEMPLATES[0];
 
   return (
-    <div className={styles.tool} data-calculator="workout-templates">
-      <Presets
-        label="Jump to a template"
-        value={state.focus}
-        options={TEMPLATES.map((template) => ({ label: template.name, value: template.id }))}
-        onChange={(id) => {
-          setState({ focus: id });
-          document.getElementById(`template-${id}`)?.scrollIntoView({ block: 'start' });
-        }}
-      />
-      {TEMPLATES.map((template) => (
-        <section
-          className={state.focus === template.id ? `${styles.template} ${styles.templateOn}` : styles.template}
-          id={`template-${template.id}`}
-          key={template.id}
-        >
-          <h2 className={styles.sectionTitle}>{template.name}</h2>
-          <p className={styles.prose}>{template.summary}</p>
-          {template.days.map((day) => (
-            <div className={styles.session} key={day.name}>
-              <div className={styles.sessionHead}>
-                <h3 className={styles.blockTitle}>{day.name}</h3>
-                <CopyButton label="Copy day" text={dayToText(template, day)} />
-              </div>
-              <ul className={styles.exercises}>
-                {day.exercises.map(([name, scheme]) => (
-                  <li className={styles.exercise} key={`${day.name}-${name}`}>
-                    <span>{name}</span>
-                    <span>{scheme}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-          <div className={styles.copyRow}>
-            <CopyButton label="Copy template" text={templateToText(template)} />
-          </div>
-          <details className={styles.plain}>
-            <summary>Plain text</summary>
-            <textarea className={styles.textarea} readOnly value={templateToText(template)} aria-label={`${template.name} as text`} />
-          </details>
-        </section>
-      ))}
+    <div className={styles.tool} data-calculator="workout-templates" data-ready={ready ? 'true' : 'false'}>
+      <div className={styles.tabBar} role="tablist" aria-label="Workout templates">
+        {TEMPLATES.map((template) => {
+          const selected = template.id === active.id;
+          return (
+            <button
+              key={template.id}
+              type="button"
+              role="tab"
+              id={`template-tab-${template.id}`}
+              className={selected ? `${styles.preset} ${styles.presetOn}` : styles.preset}
+              aria-selected={selected}
+              aria-controls={`template-panel-${template.id}`}
+              onClick={() => setState({ focus: template.id })}
+            >
+              {template.name}
+            </button>
+          );
+        })}
+      </div>
+      <section
+        className={`${styles.template} ${styles.templateOn}`}
+        id={`template-panel-${active.id}`}
+        role="tabpanel"
+        aria-labelledby={`template-tab-${active.id}`}
+      >
+        <TemplateBody template={active} />
+      </section>
+      <details className={styles.plain}>
+        <summary>All templates</summary>
+        {TEMPLATES.map((template) => (
+          <pre className={styles.templateText} key={template.id}>{templateToText(template)}</pre>
+        ))}
+      </details>
     </div>
   );
 }
 
 function DoubleProgressionChart() {
-  const [state, setState] = useToolState('double-progression-chart');
+  const [state, setState, ready] = useToolState('double-progression-chart');
   const { unit, repMin, repMax, reps, weight, increment } = state;
   const input = {
     repMin: integerValue(repMin),
@@ -592,7 +650,7 @@ function DoubleProgressionChart() {
   }
 
   return (
-    <div className={styles.tool} data-calculator="double-progression-chart">
+    <div className={styles.tool} data-calculator="double-progression-chart" data-ready={ready ? 'true' : 'false'}>
       <div className={styles.toolSplit}>
         <div className={styles.controls}>
           <ChoiceGroup
@@ -621,6 +679,7 @@ function DoubleProgressionChart() {
             onChange={(nextValue) => setState((current) => ({ ...current, repMin: nextValue }))}
             step={1}
             min={1}
+            max={LIMITS.reps}
             inputMode="numeric"
           />
           <Stepper
@@ -629,6 +688,7 @@ function DoubleProgressionChart() {
             onChange={(nextValue) => setState((current) => ({ ...current, repMax: nextValue }))}
             step={1}
             min={1}
+            max={LIMITS.reps}
             inputMode="numeric"
           />
           <Stepper
@@ -637,6 +697,7 @@ function DoubleProgressionChart() {
             onChange={(nextValue) => setState((current) => ({ ...current, reps: nextValue }))}
             step={1}
             min={1}
+            max={LIMITS.reps}
             inputMode="numeric"
           />
           <Stepper
@@ -645,6 +706,7 @@ function DoubleProgressionChart() {
             onChange={(nextValue) => setState((current) => ({ ...current, weight: nextValue }))}
             step={weightStep(unit)}
             min={0}
+            max={weightLimit(unit)}
           />
           <Stepper
             label={`Smallest weight jump (${unit})`}
@@ -652,6 +714,7 @@ function DoubleProgressionChart() {
             onChange={(nextValue) => setState((current) => ({ ...current, increment: nextValue }))}
             step={unit === 'lb' ? 1 : 0.5}
             min={0}
+            max={LIMITS.increment}
             presets={JUMPS[unit].map((value) => ({ label: value, value }))}
           />
         </div>
@@ -670,7 +733,7 @@ function DoubleProgressionChart() {
               <div className={styles.fill} style={{ width: `${fill}%` }} />
             </div>
           ) : null}
-          {next ? <p className={styles.note}>{reps} reps in a {repMin} to {repMax} range.</p> : null}
+          {next ? <p className={styles.note}>{`${reps} reps, target range ${repMin}-${repMax}`}</p> : null}
         </div>
       </div>
       {path.ok && path.rows.length ? (
@@ -717,10 +780,10 @@ const ACTION_TITLE = {
 };
 
 function WeeklyTrainingReview() {
-  const [state, setState] = useToolState('weekly-training-review');
+  const [state, setState, ready] = useToolState('weekly-training-review');
   const answered = QUESTIONS.filter(([key]) => state[key] === 'yes' || state[key] === 'no');
-  const ready = answered.length === QUESTIONS.length;
-  const result = ready
+  const complete = answered.length === QUESTIONS.length;
+  const result = complete
     ? weeklyReviewAction({
       weightUp: state.weightUp === 'yes',
       repsUp: state.repsUp === 'yes',
@@ -729,12 +792,17 @@ function WeeklyTrainingReview() {
     : null;
 
   return (
-    <div className={styles.tool} data-calculator="weekly-training-review">
+    <div className={styles.tool} data-calculator="weekly-training-review" data-ready={ready ? 'true' : 'false'}>
       <Hero
         kicker="Next session"
-        value={result?.ok ? ACTION_TITLE[result.action] : `${answered.length} of 3`}
+        value={result?.ok ? ACTION_TITLE[result.action] : 'Answer 3 questions'}
         note={result?.ok ? result.summary : 'Answer weight, then reps, then sets.'}
       />
+      <div className={styles.dots} aria-hidden="true">
+        {QUESTIONS.map(([key]) => (
+          <span key={key} className={state[key] ? styles.dotOn : styles.dot} />
+        ))}
+      </div>
       <div className={styles.checklist}>
         {QUESTIONS.map(([key, label]) => (
           <ChoiceGroup
@@ -742,11 +810,19 @@ function WeeklyTrainingReview() {
             label={label}
             name={key}
             value={state[key]}
+            allowClear
             onChange={(next) => setState((current) => ({ ...current, [key]: next }))}
             options={[{ value: 'yes', label: 'Yes' }, { value: 'no', label: 'No' }]}
           />
         ))}
       </div>
+      <button
+        className={styles.ghost}
+        type="button"
+        onClick={() => setState({ weightUp: '', repsUp: '', setsUp: '' })}
+      >
+        Reset
+      </button>
       {result?.ok ? (
         <div className={styles.copyRow}>
           <CopyButton
