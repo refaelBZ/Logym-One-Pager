@@ -4,6 +4,7 @@ import JsonLd from '../components/blog/JsonLd';
 import { breadcrumbSchema } from '@/lib/schema';
 import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
 import { TOOLS } from '@/lib/tools/catalog';
+import { CardArrow, ToolIcon } from './ToolIcons';
 import styles from './tools.module.scss';
 
 const title = 'Free Strength Training Tools';
@@ -51,6 +52,14 @@ export default function ToolsIndexPage() {
         {TOOLS.map((tool) => (
           <li key={tool.slug}>
             <article className={styles.card}>
+              <div className={styles.cardTop}>
+                <span className={styles.cardIcon}>
+                  <ToolIcon slug={tool.slug} />
+                </span>
+                <span className={styles.cardArrow}>
+                  <CardArrow />
+                </span>
+              </div>
               <h2 className={styles.cardTitle}>
                 <Link href={`/tools/${tool.slug}`}>{tool.title}</Link>
               </h2>
