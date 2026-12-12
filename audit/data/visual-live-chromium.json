@@ -1,0 +1,4039 @@
+{
+  "browser": "chromium",
+  "target": "live",
+  "viewports": [
+    {
+      "viewport": "360x800",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -5,
+            "right": 365,
+            "width": 371,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -10000,
+            "right": -9795,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 162,
+          "bottom": 318,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 452,
+          "bottom": 504,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 800,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "37.52px",
+            "fontWeight": "700",
+            "lineHeight": "39.0208px",
+            "letterSpacing": "-1.1256px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 156,
+            "width": 320,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "28.56px",
+            "fontWeight": "700",
+            "lineHeight": "31.9872px",
+            "letterSpacing": "-0.8568px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 86,
+            "width": 320,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 5378,
+            "width": 360,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 270,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 270,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 270,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 320,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 270,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 270,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 320,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 320,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-360x800-full.png",
+        "live-chromium-360x800-header.png",
+        "live-chromium-360x800-hero.png",
+        "live-chromium-360x800-problem.png",
+        "live-chromium-360x800-solution.png",
+        "live-chromium-360x800-benefits.png",
+        "live-chromium-360x800-progress.png",
+        "live-chromium-360x800-final-cta.png",
+        "live-chromium-360x800-footer.png"
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -6,
+            "right": 396,
+            "width": 402,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -10000,
+            "right": -9795,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 182,
+          "bottom": 343,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 476,
+          "bottom": 528,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 844,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "38.78px",
+            "fontWeight": "700",
+            "lineHeight": "40.3312px",
+            "letterSpacing": "-1.1634px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 161,
+            "width": 350,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "29.34px",
+            "fontWeight": "700",
+            "lineHeight": "32.8608px",
+            "letterSpacing": "-0.8802px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 88,
+            "width": 350,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 5378,
+            "width": 390,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 300,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 300,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 300,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 350,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 300,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 300,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 350,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 350,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-390x844-full.png",
+        "live-chromium-390x844-header.png",
+        "live-chromium-390x844-hero.png",
+        "live-chromium-390x844-problem.png",
+        "live-chromium-390x844-solution.png",
+        "live-chromium-390x844-benefits.png",
+        "live-chromium-390x844-progress.png",
+        "live-chromium-390x844-final-cta.png",
+        "live-chromium-390x844-footer.png"
+      ]
+    },
+    {
+      "viewport": "414x896",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 414,
+        "clientWidth": 414,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -6,
+            "right": 420,
+            "width": 426,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -10000,
+            "right": -9795,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 206,
+          "bottom": 371,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 505,
+          "bottom": 557,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 896,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "39.788px",
+            "fontWeight": "700",
+            "lineHeight": "41.3795px",
+            "letterSpacing": "-1.19364px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 165,
+            "width": 374,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "29.964px",
+            "fontWeight": "700",
+            "lineHeight": "33.5597px",
+            "letterSpacing": "-0.89892px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 89,
+            "width": 374,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 5329,
+            "width": 414,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 324,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 324,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 324,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 374,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 324,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 324,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 374,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 374,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-414x896-full.png",
+        "live-chromium-414x896-header.png",
+        "live-chromium-414x896-hero.png",
+        "live-chromium-414x896-problem.png",
+        "live-chromium-414x896-solution.png",
+        "live-chromium-414x896-benefits.png",
+        "live-chromium-414x896-progress.png",
+        "live-chromium-414x896-final-cta.png",
+        "live-chromium-414x896-footer.png"
+      ]
+    },
+    {
+      "viewport": "768x1024",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -12,
+            "right": 780,
+            "width": 791,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -9975,
+            "right": -9770,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 236,
+          "bottom": 463,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 602,
+          "bottom": 654,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 1024,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "54.656px",
+            "fontWeight": "700",
+            "lineHeight": "56.8422px",
+            "letterSpacing": "-1.63968px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 227,
+            "width": 550,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "39.168px",
+            "fontWeight": "700",
+            "lineHeight": "43.8682px",
+            "letterSpacing": "-1.17504px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 110,
+            "width": 627,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 5355,
+            "width": 768,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 420,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 420,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 420,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 550,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 420,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 420,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 550,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 550,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-768x1024-full.png",
+        "live-chromium-768x1024-header.png",
+        "live-chromium-768x1024-hero.png",
+        "live-chromium-768x1024-problem.png",
+        "live-chromium-768x1024-solution.png",
+        "live-chromium-768x1024-benefits.png",
+        "live-chromium-768x1024-progress.png",
+        "live-chromium-768x1024-final-cta.png",
+        "live-chromium-768x1024-footer.png"
+      ]
+    },
+    {
+      "viewport": "1024x768",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -15,
+            "right": 1039,
+            "width": 1055,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -9847,
+            "right": -9642,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 128,
+          "bottom": 400,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 538,
+          "bottom": 590,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 768,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "65.408px",
+            "fontWeight": "700",
+            "lineHeight": "68.0243px",
+            "letterSpacing": "-1.96224px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 272,
+            "width": 550,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "45.824px",
+            "fontWeight": "700",
+            "lineHeight": "51.3229px",
+            "letterSpacing": "-1.37472px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 125,
+            "width": 733,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 4144,
+            "width": 1024,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 420,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 420,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 420,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 136,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 420,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 420,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 136,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 149,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-1024x768-full.png",
+        "live-chromium-1024x768-header.png",
+        "live-chromium-1024x768-hero.png",
+        "live-chromium-1024x768-problem.png",
+        "live-chromium-1024x768-solution.png",
+        "live-chromium-1024x768-benefits.png",
+        "live-chromium-1024x768-progress.png",
+        "live-chromium-1024x768-final-cta.png",
+        "live-chromium-1024x768-footer.png"
+      ]
+    },
+    {
+      "viewport": "1280x800",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -19,
+            "right": 1299,
+            "width": 1318,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -9719,
+            "right": -9514,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 132,
+          "bottom": 415,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 554,
+          "bottom": 606,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 800,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "68px",
+            "fontWeight": "700",
+            "lineHeight": "70.72px",
+            "letterSpacing": "-2.04px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 283,
+            "width": 550,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "53.76px",
+            "letterSpacing": "-1.44px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 130,
+            "width": 768,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 4181,
+            "width": 1280,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 420,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 420,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 420,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 136,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 420,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 420,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 136,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 149,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-1280x800-full.png",
+        "live-chromium-1280x800-header.png",
+        "live-chromium-1280x800-hero.png",
+        "live-chromium-1280x800-problem.png",
+        "live-chromium-1280x800-solution.png",
+        "live-chromium-1280x800-benefits.png",
+        "live-chromium-1280x800-progress.png",
+        "live-chromium-1280x800-final-cta.png",
+        "live-chromium-1280x800-footer.png"
+      ]
+    },
+    {
+      "viewport": "1440x900",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -22,
+            "right": 1462,
+            "width": 1483,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -9639,
+            "right": -9434,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 182,
+          "bottom": 465,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 604,
+          "bottom": 656,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 900,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "68px",
+            "fontWeight": "700",
+            "lineHeight": "70.72px",
+            "letterSpacing": "-2.04px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 283,
+            "width": 550,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "53.76px",
+            "letterSpacing": "-1.44px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 130,
+            "width": 768,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 4281,
+            "width": 1440,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 420,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 420,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 420,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 136,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 420,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 420,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 136,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 149,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-1440x900-full.png",
+        "live-chromium-1440x900-header.png",
+        "live-chromium-1440x900-hero.png",
+        "live-chromium-1440x900-problem.png",
+        "live-chromium-1440x900-solution.png",
+        "live-chromium-1440x900-benefits.png",
+        "live-chromium-1440x900-progress.png",
+        "live-chromium-1440x900-final-cta.png",
+        "live-chromium-1440x900-footer.png"
+      ]
+    },
+    {
+      "viewport": "1920x1080",
+      "early": {
+        "h1Opacity": "0",
+        "h1Transform": "matrix(1, 0, 0, 1, 0, 20)"
+      },
+      "network": {
+        "console": [
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/d6003db6b1ff3ca4.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          },
+          {
+            "type": "warning",
+            "text": "The resource https://www.logym.fit/_next/static/css/40a9eb044bdb3b97.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+          }
+        ],
+        "pageErrors": [],
+        "http": [],
+        "failed": []
+      },
+      "measure": {
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "overflowX": false,
+        "overflowers": [
+          {
+            "tag": "video",
+            "id": "",
+            "cls": "style_bgVideo__6apGS ken-burns",
+            "left": -29,
+            "right": 1949,
+            "width": 1978,
+            "text": ""
+          },
+          {
+            "tag": "input",
+            "id": "",
+            "cls": "",
+            "left": -9399,
+            "right": -9194,
+            "width": 205,
+            "text": ""
+          }
+        ],
+        "h1": {
+          "top": 272,
+          "bottom": 555,
+          "aboveFold": true
+        },
+        "cta": {
+          "top": 694,
+          "bottom": 746,
+          "aboveFold": true,
+          "text": "Get early access"
+        },
+        "vh": 1080,
+        "hidden": [
+          {
+            "tag": "div",
+            "cls": "style_mockupWrapper__q4oQ5 animate-slide-right",
+            "opacity": "0",
+            "text": ""
+          }
+        ],
+        "styles": {
+          "h1": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "68px",
+            "fontWeight": "700",
+            "lineHeight": "70.72px",
+            "letterSpacing": "-2.04px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 283,
+            "width": 550,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "h2": {
+            "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "53.76px",
+            "letterSpacing": "-1.44px",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 247, 241)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 130,
+            "width": 768,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "body": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgb(9, 11, 9)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "0px",
+            "height": 4461,
+            "width": 1920,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "auto"
+          },
+          "heroButton": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 203,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "field": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(5, 6, 5, 0.3)",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(244, 247, 241, 0.04)",
+            "boxShadow": "rgba(0, 0, 0, 0.55) 0px 2px 6px 0px inset",
+            "minHeight": "46px",
+            "height": 48,
+            "width": 420,
+            "padding": "12px 14px",
+            "textTransform": "none",
+            "cursor": "text"
+          },
+          "submit": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.16px",
+            "color": "rgb(16, 23, 8)",
+            "backgroundColor": "rgb(189, 255, 50)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "rgba(244, 247, 241, 0.7) 0px 1px 0px 0px inset, rgba(189, 255, 50, 0.28) 0px 6px 20px 0px",
+            "minHeight": "52px",
+            "height": 52,
+            "width": 420,
+            "padding": "0px 32px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "label": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "color": "rgb(165, 173, 162)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(165, 173, 162)",
+            "boxShadow": "none",
+            "minHeight": "auto",
+            "height": 16,
+            "width": 420,
+            "padding": "0px",
+            "textTransform": "none",
+            "cursor": "default"
+          },
+          "navLink": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "21px",
+            "letterSpacing": "normal",
+            "color": "rgb(189, 255, 50)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderRadius": "0px",
+            "border": "0px none rgb(189, 255, 50)",
+            "boxShadow": "none",
+            "minHeight": "44px",
+            "height": 44,
+            "width": 56,
+            "padding": "0px 8px",
+            "textTransform": "none",
+            "cursor": "pointer"
+          },
+          "store": {
+            "fontFamily": "Manrope, \"Manrope Fallback\", Arial, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(244, 247, 241)",
+            "backgroundColor": "rgba(28, 32, 28, 0.72)",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(244, 247, 241, 0.16)",
+            "boxShadow": "rgba(244, 247, 241, 0.22) 0px 1px 0px 0px inset",
+            "minHeight": "auto",
+            "height": 52,
+            "width": 136,
+            "padding": "0px 16px",
+            "textTransform": "none",
+            "cursor": "auto"
+          }
+        },
+        "targets": [
+          {
+            "tag": "a",
+            "text": "Skip to content",
+            "w": 150,
+            "h": 44,
+            "href": "#main"
+          },
+          {
+            "tag": "a",
+            "text": "Logym",
+            "w": 76,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "w": 56,
+            "h": 44,
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 47,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 55,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 203,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "you@example.com",
+            "w": 420,
+            "h": 48,
+            "href": ""
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "w": 205,
+            "h": 21,
+            "href": ""
+          },
+          {
+            "tag": "button",
+            "text": "Get early access",
+            "w": 420,
+            "h": 52,
+            "href": ""
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "w": 54,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Blog",
+            "w": 44,
+            "h": 44,
+            "href": "/blog"
+          },
+          {
+            "tag": "a",
+            "text": "Tools",
+            "w": 47,
+            "h": 44,
+            "href": "/tools"
+          },
+          {
+            "tag": "a",
+            "text": "Privacy Policy",
+            "w": 104,
+            "h": 44,
+            "href": "/privacy"
+          },
+          {
+            "tag": "a",
+            "text": "Terms of Service",
+            "w": 126,
+            "h": 44,
+            "href": "/terms"
+          },
+          {
+            "tag": "a",
+            "text": "Cookies",
+            "w": 65,
+            "h": 44,
+            "href": "/cookies"
+          },
+          {
+            "tag": "a",
+            "text": "Health Disclaimer",
+            "w": 130,
+            "h": 44,
+            "href": "/health"
+          },
+          {
+            "tag": "a",
+            "text": "Accessibility",
+            "w": 96,
+            "h": 44,
+            "href": "/accessibility"
+          },
+          {
+            "tag": "a",
+            "text": "Contact",
+            "w": 65,
+            "h": 44,
+            "href": "/contact"
+          },
+          {
+            "tag": "a",
+            "text": "Image license",
+            "w": 104,
+            "h": 44,
+            "href": "/image-license"
+          },
+          {
+            "tag": "a",
+            "text": "RSS",
+            "w": 44,
+            "h": 44,
+            "href": "/blog/rss.xml"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "STOP CHECKING BOXES. START SEEING RESULTS."
+          },
+          {
+            "tag": "h2",
+            "text": "That feeling of being stuck? It's real."
+          },
+          {
+            "tag": "h3",
+            "text": "Memory betrays you at the worst time?"
+          },
+          {
+            "tag": "h3",
+            "text": "Is your workout time spent on guesswork?"
+          },
+          {
+            "tag": "h3",
+            "text": "All the effort, but no visible results?"
+          },
+          {
+            "tag": "h2",
+            "text": "Train smarter. And simpler."
+          },
+          {
+            "tag": "h3",
+            "text": "Choose Your Workout"
+          },
+          {
+            "tag": "h3",
+            "text": "Enter Your Data"
+          },
+          {
+            "tag": "h3",
+            "text": "See Your Results"
+          },
+          {
+            "tag": "h2",
+            "text": "More than tracking. Real results."
+          },
+          {
+            "tag": "h3",
+            "text": "Clarity & Focus"
+          },
+          {
+            "tag": "h3",
+            "text": "Data-Driven Motivation"
+          },
+          {
+            "tag": "h3",
+            "text": "Results You Can See & Feel"
+          },
+          {
+            "tag": "h2",
+            "text": "Your time is too precious to waste on guesswork."
+          }
+        ],
+        "stores": [
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on the App Store",
+            "cursor": "auto",
+            "w": 136,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          },
+          {
+            "tag": "div",
+            "role": "img",
+            "label": "Coming soon on Google Play",
+            "cursor": "auto",
+            "w": 149,
+            "h": 52,
+            "radius": "16px",
+            "clickableAncestor": false
+          }
+        ],
+        "imgs": [
+          {
+            "src": "https://www.logym.fit/mockup-step1.png",
+            "alt": "Logym home screen listing your workouts",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step2.png",
+            "alt": "Logym workout screen with weight, reps and difficulty pickers",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          },
+          {
+            "src": "https://www.logym.fit/mockup-step3.png",
+            "alt": "Logym progress screen showing percentage change per workout",
+            "w": 402,
+            "h": 402,
+            "displayW": 218,
+            "displayH": 218,
+            "complete": true
+          }
+        ],
+        "title": "Logym - Stop Checking Boxes. Start Seeing Results.",
+        "lang": "en",
+        "scrollBehavior": "smooth",
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        }
+      },
+      "files": [
+        "live-chromium-1920x1080-full.png",
+        "live-chromium-1920x1080-header.png",
+        "live-chromium-1920x1080-hero.png",
+        "live-chromium-1920x1080-problem.png",
+        "live-chromium-1920x1080-solution.png",
+        "live-chromium-1920x1080-benefits.png",
+        "live-chromium-1920x1080-progress.png",
+        "live-chromium-1920x1080-final-cta.png",
+        "live-chromium-1920x1080-footer.png"
+      ]
+    }
+  ],
+  "launchError": null
+}
