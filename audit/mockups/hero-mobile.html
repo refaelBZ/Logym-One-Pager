@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { width: 390px; }
+    .screen { width: 390px; height: 844px; }
+    .copy { padding: 8px 24px 0; }
+    .eyebrow { margin-bottom: 12px; }
+    .h-hero { font-size: 38px; line-height: 44px; letter-spacing: -1.5px; }
+    .h-hero .accent { display: block; }
+    .sub { margin-top: 16px; font-size: 16px; line-height: 24px; max-width: 32ch; }
+    .cta { margin-top: 24px; }
+    .status { margin-top: 12px; max-width: 34ch; }
+    .phone-wrap { margin: 28px 24px 0; display: flex; justify-content: center; }
+    .phone { width: 300px; }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <header class="header"><div class="logo">Logym</div></header>
+    <div class="copy">
+      <p class="eyebrow">Workout logging</p>
+      <h1 class="h-hero">Last time,<em class="accent">still on screen.</em></h1>
+      <p class="sub">Weight and reps, between sets, in seconds. You built the workout once. You don't think about it again.</p>
+      <button class="cta" type="button">Get early access</button>
+      <p class="status">iOS and Android. We'll email you when it opens.</p>
+    </div>
+    <div class="phone-wrap">
+      <div class="phone" aria-hidden="true">
+        <div class="appbar"><span class="back">‹</span> Workout A</div>
+        <div class="card">
+          <div class="ex-name">Bench press</div>
+          <div class="ex-meta">Chest · 4 sets · 8–12 reps</div>
+          <div class="wheels">
+            <div class="wheel"><span class="k">Weight</span><span class="n">22</span><span class="n on">24</span><span class="n">28</span></div>
+            <div class="wheel"><span class="k">Reps</span><span class="n">8</span><span class="n on">9</span><span class="n">10</span></div>
+            <div class="wheel"><span class="k">Difficulty</span><span class="n">7</span><span class="n on">9</span><span class="n">10</span></div>
+          </div>
+          <div class="note">Write a note</div>
+        </div>
+      </div>
+    </div>
+    <p class="proposal">PROPOSAL · HERO · 390×844</p>
+  </div>
+</body>
+</html>

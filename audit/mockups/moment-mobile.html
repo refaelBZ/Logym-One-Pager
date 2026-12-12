@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { width: 390px; }
+    .screen { width: 390px; min-height: 844px; padding: 48px 24px 56px; }
+    .eyebrow { margin-bottom: 12px; }
+    .h-section { font-size: 26px; line-height: 32px; letter-spacing: -0.5px; }
+    .h-section .accent { display: block; }
+    .sub { margin-top: 14px; font-size: 14px; line-height: 22px; max-width: 36ch; }
+    .phone-wrap { display: flex; justify-content: center; margin-top: 28px; }
+    .phone { width: 300px; }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <p class="eyebrow">During the set</p>
+    <h2 class="h-section">Last time is<em class="accent">already there.</em></h2>
+    <p class="sub">The wheels open on your last weight, reps, and difficulty. Change what changed, then get back under the bar.</p>
+    <div class="phone-wrap">
+      <div class="phone" aria-hidden="true">
+        <div class="card">
+          <div class="ex-name">Bench press</div>
+          <div class="ex-meta">Chest · 4 sets · 8–12 reps</div>
+          <div class="wheels">
+            <div class="wheel"><span class="k">Weight</span><span class="n">22</span><span class="n on">24</span><span class="n">28</span></div>
+            <div class="wheel"><span class="k">Reps</span><span class="n">8</span><span class="n on">9</span><span class="n">10</span></div>
+            <div class="wheel"><span class="k">Difficulty</span><span class="n">7</span><span class="n on">9</span><span class="n">10</span></div>
+          </div>
+          <div class="note">Write a note</div>
+          <div class="dots"><span>2/8</span><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+        <button class="cta complete" type="button">Complete set 1/4</button>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><strong>Weight</strong><span>Opens on last time. You only move it if the bar changed.</span></li>
+      <li><strong>Reps</strong><span>One flick off the last set. Not a form.</span></li>
+      <li><strong>Difficulty</strong><span>How it felt, so the percentage is honest.</span></li>
+    </ul>
+    <p class="proposal">PROPOSAL · REPLACES “MORE THAN TRACKING” · 390</p>
+  </div>
+</body>
+</html>
