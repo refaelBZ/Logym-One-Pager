@@ -73,10 +73,14 @@
 
 @media (max-width: $bp-md) {
   .links {
-    gap: 0 $space-8;
+    gap: 4px 8px;
   }
 
   .links li + li::before {
-    margin-inline: $space-8;
+    content: none;
+  }
+
+  .link {
+    padding: 10px 12px;
   }
 }
