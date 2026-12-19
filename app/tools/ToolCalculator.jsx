@@ -338,7 +338,12 @@ function StrengthStandardsCalculator() {
           </div>
         </div>
       ) : null}
-      <p className={styles.note}>These levels are approximate estimates. They are not a test result or a requirement. Use the same unit for bodyweight and the lift.</p>
+      <p className={styles.note}>
+        These levels are approximate estimates. They are not a test result or a requirement.
+        Use the same unit for bodyweight and the lift. Relative strength is commonly measured as
+        lift weight divided by bodyweight; our cutoffs are round estimates for general lifters,
+        not values taken from research tables.
+      </p>
     </div>
   );
 }
