@@ -137,7 +137,25 @@ export default async function ToolPage({ params }) {
         <ul className={styles.method}>
           {tool.method.map((line) => <li key={line}>{line}</li>)}
         </ul>
-        {tool.slug === 'strength-standards-calculator' ? <StandardsTable /> : null}
+        {tool.slug === 'strength-standards-calculator' ? (
+          <>
+            <StandardsTable />
+            <p className={styles.note}>
+              Relative strength is commonly measured as the weight lifted divided by bodyweight.
+              Peer-reviewed studies of competitive powerlifters report strength this way (
+              <a href="https://pubmed.ncbi.nlm.nih.gov/39060209/" rel="noopener noreferrer" target="_blank">
+                van den Hoek et al., 2024
+              </a>
+              ). Our levels are round estimates for general lifters, not values taken from these studies.
+              A fixed bodyweight ratio is a simple comparison, but relative strength tends to decline as
+              bodyweight rises, so the same ratio is not equally attainable at every bodyweight (
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13582683/" rel="noopener noreferrer" target="_blank">
+                Montenegro et al., 2026
+              </a>
+              ).
+            </p>
+          </>
+        ) : null}
       </section>
       <Faq items={tool.faq} />
       <section className={styles.section} aria-labelledby="related-guides">
