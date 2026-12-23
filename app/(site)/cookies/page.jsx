@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import LegalDocument from '@/app/components/LegalDocument';
-import { PRIVACY_EMAIL } from '@/lib/legal';
+import { COOKIE_CONSENT_KEY, PRIVACY_EMAIL } from '@/lib/legal';
 import { legalMetadata } from '@/lib/legal-pages';
+import CookiePreferences from './CookiePreferences';
 
 export const metadata = legalMetadata({
   title: 'Cookie Policy',
@@ -19,8 +20,10 @@ export default function CookiesPage() {
       <h2>1. Summary</h2>
       <p>
         The marketing site (<strong>www.logym.fit</strong>) can use Google
-        Analytics 4, which sets non-essential cookies/identifiers to understand
-        aggregated traffic and CTA clicks.
+        Analytics 4, which sets non-essential cookies/identifiers. Analytics
+        storage stays denied until you choose <strong>Accept analytics</strong>.
+        We use Google Consent Mode v2 so that choice is applied before
+        measurement begins.
       </p>
       <p>
         The Logym service primarily uses browser <code>localStorage</code> for
@@ -30,31 +33,36 @@ export default function CookiesPage() {
 
       <h2>2. Manage your choice</h2>
       <p>
-        You can control cookies and site data through your browser settings
-        (block third-party cookies, clear site data, or use a tracking-protection
-        mode). Clearing data for this site removes analytics identifiers stored
-        by Google Analytics in your browser.
+        Use the controls below to accept or refuse analytics. Your choice is
+        stored in this browser and the banner stays dismissed until you change
+        it here or clear site data.
       </p>
-      <p>
-        For questions about cookies or analytics on this site, contact{' '}
-        <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.
-      </p>
+      <CookiePreferences />
 
       <h2>3. Marketing site (www.logym.fit)</h2>
-      <h3>Analytics</h3>
+      <h3>Essential</h3>
+      <ul>
+        <li>
+          <strong>Cookie consent preference</strong> — stored in{' '}
+          <code>localStorage</code> key <code>{COOKIE_CONSENT_KEY}</code> so we
+          remember whether you accepted or rejected analytics.
+        </li>
+      </ul>
+      <h3>Analytics (optional, consent required)</h3>
       <ul>
         <li>
           <strong>Google Analytics 4</strong> (measurement ID configured for
           Logym) — may set cookies such as <code>_ga</code> and related
           identifiers to understand aggregated traffic and CTA clicks on the
-          marketing site.
+          marketing site, only after you accept.
         </li>
       </ul>
       <p>
         We do not use a Google Tag Manager container on this site. Analytics
         scripts are omitted in development and on Vercel preview deployments.
-        On the production host (<code>www.logym.fit</code>), the analytics
-        snippet loads with the page.
+        On the production host (<code>www.logym.fit</code>), Google’s tag may
+        load with Consent Mode defaults of{' '}
+        <code>analytics_storage: denied</code> until you accept.
       </p>
 
       <h2>4. The Logym service</h2>
@@ -78,7 +86,7 @@ export default function CookiesPage() {
 
       <h2>5. Fonts and similar assets</h2>
       <p>
-        This marketing site uses the Geist typeface via Next.js{' '}
+        This marketing site uses Manrope and Space Grotesk via Next.js{' '}
         <code>next/font</code>. Font files are self-hosted from this site’s own
         origin (<code>/_next/static/media/</code>). Visiting the site does{' '}
         <strong>not</strong> load fonts from fonts.google.com or another Google

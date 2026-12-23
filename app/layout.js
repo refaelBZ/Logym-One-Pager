@@ -1,4 +1,5 @@
 import { Manrope, Space_Grotesk } from "next/font/google";
+import CookieConsent from "./components/CookieConsent";
 import GoogleAnalytics from "./components/GoogleAnalytics";
 import JsonLd from "./components/blog/JsonLd";
 import { organizationSchema } from "@/lib/schema";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${body.variable} ${display.variable}`}>
         <GoogleAnalytics />
+        <CookieConsent />
         <JsonLd data={organizationSchema()} />
         {children}
       </body>
