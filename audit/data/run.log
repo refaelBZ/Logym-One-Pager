@@ -1,0 +1,210 @@
+live meta saved
+visual local chromium 360x800 ok
+visual local chromium 390x844 ok
+visual local chromium 414x896 ok
+visual local chromium 768x1024 ok
+visual local chromium 1024x768 ok
+visual local chromium 1280x800 ok
+visual local chromium 1440x900 ok
+visual local chromium 1920x1080 ok
+visual local firefox 360x800 ok
+visual local firefox 390x844 ok
+visual local firefox 414x896 ok
+visual local firefox 768x1024 ok
+visual local firefox 1024x768 ok
+visual local firefox 1280x800 ok
+visual local firefox 1440x900 ok
+visual local firefox 1920x1080 ok
+visual local webkit 360x800 ok
+visual local webkit 390x844 ok
+visual local webkit 414x896 ok
+visual local webkit 768x1024 ok
+visual local webkit 1024x768 ok
+visual local webkit 1280x800 ok
+visual local webkit 1440x900 ok
+visual local webkit 1920x1080 ok
+visual live chromium 360x800 ok
+visual live chromium 390x844 ok
+visual live chromium 414x896 ok
+visual live chromium 768x1024 ok
+visual live chromium 1024x768 ok
+visual live chromium 1280x800 ok
+visual live chromium 1440x900 ok
+visual live chromium 1920x1080 ok
+page /blog 360x800 200
+page /tools 360x800 200
+page /tools/1rm-calculator 360x800 200
+page /privacy 360x800 200
+page /terms 360x800 200
+page /cookies 360x800 200
+page /health 360x800 200
+page /accessibility 360x800 200
+page /contact 360x800 200
+page /image-license 360x800 200
+page /casestudy 360x800 200
+page /authors/logan-myers 360x800 200
+page /blog/why-gym-progress-feels-slow 360x800 200
+page /does-not-exist 360x800 404
+page /blog 390x844 200
+page /tools 390x844 200
+page /tools/1rm-calculator 390x844 200
+page /privacy 390x844 200
+page /terms 390x844 200
+page /cookies 390x844 200
+page /health 390x844 200
+page /accessibility 390x844 200
+page /contact 390x844 200
+page /image-license 390x844 200
+page /casestudy 390x844 200
+page /authors/logan-myers 390x844 200
+page /blog/why-gym-progress-feels-slow 390x844 200
+page /does-not-exist 390x844 404
+page /blog 414x896 200
+page /tools 414x896 200
+page /tools/1rm-calculator 414x896 200
+page /privacy 414x896 200
+page /terms 414x896 200
+page /cookies 414x896 200
+page /health 414x896 200
+page /accessibility 414x896 200
+page /contact 414x896 200
+page /image-license 414x896 200
+page /casestudy 414x896 200
+page /authors/logan-myers 414x896 200
+page /blog/why-gym-progress-feels-slow 414x896 200
+page /does-not-exist 414x896 404
+page /blog 768x1024 200
+page /tools 768x1024 200
+page /tools/1rm-calculator 768x1024 200
+page /privacy 768x1024 200
+page /terms 768x1024 200
+page /cookies 768x1024 200
+page /health 768x1024 200
+page /accessibility 768x1024 200
+page /contact 768x1024 200
+page /image-license 768x1024 200
+page /casestudy 768x1024 200
+page /authors/logan-myers 768x1024 200
+page /blog/why-gym-progress-feels-slow 768x1024 200
+page /does-not-exist 768x1024 404
+page /blog 1024x768 200
+page /tools 1024x768 200
+page /tools/1rm-calculator 1024x768 200
+page /privacy 1024x768 200
+page /terms 1024x768 200
+page /cookies 1024x768 200
+page /health 1024x768 200
+page /accessibility 1024x768 200
+page /contact 1024x768 200
+page /image-license 1024x768 200
+page /casestudy 1024x768 200
+page /authors/logan-myers 1024x768 200
+page /blog/why-gym-progress-feels-slow 1024x768 200
+page /does-not-exist 1024x768 404
+page /blog 1280x800 200
+page /tools 1280x800 200
+page /tools/1rm-calculator 1280x800 200
+page /privacy 1280x800 200
+page /terms 1280x800 200
+page /cookies 1280x800 200
+page /health 1280x800 200
+page /accessibility 1280x800 200
+page /contact 1280x800 200
+page /image-license 1280x800 200
+page /casestudy 1280x800 200
+page /authors/logan-myers 1280x800 200
+page /blog/why-gym-progress-feels-slow 1280x800 200
+page /does-not-exist 1280x800 404
+page /blog 1440x900 200
+page /tools 1440x900 200
+page /tools/1rm-calculator 1440x900 200
+page /privacy 1440x900 200
+page /terms 1440x900 200
+page /cookies 1440x900 200
+page /health 1440x900 200
+page /accessibility 1440x900 200
+page /contact 1440x900 200
+page /image-license 1440x900 200
+page /casestudy 1440x900 200
+page /authors/logan-myers 1440x900 200
+page /blog/why-gym-progress-feels-slow 1440x900 200
+page /does-not-exist 1440x900 404
+page /blog 1920x1080 200
+page /tools 1920x1080 200
+page /tools/1rm-calculator 1920x1080 200
+page /privacy 1920x1080 200
+page /terms 1920x1080 200
+page /cookies 1920x1080 200
+page /health 1920x1080 200
+page /accessibility 1920x1080 200
+page /contact 1920x1080 200
+page /image-license 1920x1080 200
+page /casestudy 1920x1080 200
+page /authors/logan-myers 1920x1080 200
+page /blog/why-gym-progress-feels-slow 1920x1080 200
+page /does-not-exist 1920x1080 404
+axe / 360x800 violations=0
+axe /blog 360x800 violations=0
+axe /tools 360x800 violations=0
+axe /tools/1rm-calculator 360x800 violations=0
+axe /privacy 360x800 violations=0
+axe /terms 360x800 violations=0
+axe /cookies 360x800 violations=0
+axe /health 360x800 violations=0
+axe /accessibility 360x800 violations=0
+axe /contact 360x800 violations=0
+axe /image-license 360x800 violations=0
+axe /casestudy 360x800 violations=0
+axe /authors/logan-myers 360x800 violations=0
+axe /blog/why-gym-progress-feels-slow 360x800 violations=0
+axe / 390x844 violations=0
+axe / 414x896 violations=0
+axe / 768x1024 violations=0
+axe /blog 768x1024 violations=0
+axe /tools 768x1024 violations=0
+axe /tools/1rm-calculator 768x1024 violations=0
+axe /privacy 768x1024 violations=0
+axe /terms 768x1024 violations=0
+axe /cookies 768x1024 violations=0
+axe /health 768x1024 violations=0
+axe /accessibility 768x1024 violations=0
+axe /contact 768x1024 violations=0
+axe /image-license 768x1024 violations=0
+axe /casestudy 768x1024 violations=0
+axe /authors/logan-myers 768x1024 violations=0
+axe /blog/why-gym-progress-feels-slow 768x1024 violations=0
+axe / 1024x768 violations=0
+axe / 1280x800 violations=0
+axe / 1440x900 violations=0
+axe /blog 1440x900 violations=0
+axe /tools 1440x900 violations=0
+axe /tools/1rm-calculator 1440x900 violations=0
+axe /privacy 1440x900 violations=0
+axe /terms 1440x900 violations=0
+axe /cookies 1440x900 violations=0
+axe /health 1440x900 violations=0
+axe /accessibility 1440x900 violations=0
+axe /contact 1440x900 violations=0
+axe /image-license 1440x900 violations=0
+axe /casestudy 1440x900 violations=0
+axe /authors/logan-myers 1440x900 violations=0
+axe /blog/why-gym-progress-feels-slow 1440x900 violations=0
+axe / 1920x1080 violations=0
+locator.fill: Error: Input of type "radio" cannot be filled
+Call log:
+  - waiting for locator('input').first()
+    - locator resolved to <input checked name="unit" type="radio"/>
+    - fill("100")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+    at runFunctional (/agent/repos/Logym-One-Pager/audit/run-audit.mjs:640:38)
+    at async main (/agent/repos/Logym-One-Pager/audit/run-audit.mjs:781:24) {
+  log: [
+    "  - waiting for locator('input').first()",
+    '    - locator resolved to <input checked name="unit" type="radio"/>',
+    '    - fill("100")',
+    '  - attempting fill action',
+    '    - waiting for element to be visible, enabled and editable'
+  ]
+}

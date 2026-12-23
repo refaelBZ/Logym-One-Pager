@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "url": "https://logym.fit/",
+      "status": 308,
+      "location": "https://www.logym.fit/",
+      "contentType": "text/plain",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/",
+      "status": 200,
+      "location": "",
+      "contentType": "text/html; charset=utf-8",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "http://logym.fit/",
+      "status": 308,
+      "location": "https://logym.fit/",
+      "contentType": "text/plain",
+      "robots": "",
+      "cache": ""
+    },
+    {
+      "url": "http://www.logym.fit/",
+      "status": 308,
+      "location": "https://www.logym.fit/",
+      "contentType": "text/plain",
+      "robots": "",
+      "cache": ""
+    },
+    {
+      "url": "https://www.logym.fit/robots.txt",
+      "status": 200,
+      "location": "",
+      "contentType": "text/plain",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/sitemap.xml",
+      "status": 200,
+      "location": "",
+      "contentType": "application/xml",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/manifest.webmanifest",
+      "status": 200,
+      "location": "",
+      "contentType": "application/manifest+json",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/site.webmanifest",
+      "status": 200,
+      "location": "",
+      "contentType": "application/manifest+json; charset=utf-8",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/favicon.ico",
+      "status": 200,
+      "location": "",
+      "contentType": "image/x-icon",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/og-default.png",
+      "status": 200,
+      "location": "",
+      "contentType": "image/png",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://www.logym.fit/apple-touch-icon.png",
+      "status": 200,
+      "location": "",
+      "contentType": "image/png",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "url": "https://logym.fit/blog",
+      "status": 308,
+      "location": "https://www.logym.fit/blog",
+      "contentType": "text/plain",
+      "robots": "",
+      "cache": "public, max-age=0, must-revalidate"
+    }
+  ],
+  "meta": {
+    "status": 200,
+    "canonical": "https://www.logym.fit",
+    "description": "Logym is a workout tracker: log weight and reps in seconds and see your progress over time.",
+    "ogTitle": "Logym - Stop Checking Boxes. Start Seeing Results.",
+    "ogImage": "https://www.logym.fit/og-default.png",
+    "twitterCard": "summary_large_image",
+    "theme": "#090B09",
+    "geistMention": false,
+    "gaSnippet": true,
+    "consentUi": false
+  },
+  "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://www.logym.fit/sitemap.xml\n",
+  "sitemapCount": 68,
+  "sitemapHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://www.logym.fit/</loc>\n<lastmod>2026-01-31</lastmod>\n</url>\n<url>\n<loc>https://www.logym.fit/blog</loc>\n<lastmod>2026-12-02</lastmod>\n</url>\n<url>\n<loc>https://www.logym.fit/tools</loc>\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.logym.fit/casestudy</loc>\n<lastmod>2026-01-31</lastmod>\n</url>\n<url>\n<loc>https://www.logym.fit/tools/1rm-calculator</loc>\n<lastmod>2026-"
+}
