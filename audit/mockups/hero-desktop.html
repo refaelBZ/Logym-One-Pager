@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { width: 1440px; }
+    .screen { width: 1440px; height: 900px; }
+    .header { padding: 0 40px; }
+    .stage {
+      height: calc(900px - 64px);
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      align-items: center;
+      gap: 64px;
+    }
+    .eyebrow { margin-bottom: 16px; }
+    .h-hero { font-size: 56px; line-height: 60px; letter-spacing: -2px; max-width: 12ch; }
+    .h-hero .accent { display: block; }
+    .sub { margin-top: 20px; font-size: 18px; line-height: 28px; max-width: 38ch; }
+    .cta { margin-top: 28px; }
+    .status { margin-top: 14px; max-width: 36ch; }
+    .phone { width: 340px; padding: 18px 16px 18px; }
+    .ex-name { font-size: 22px; line-height: 28px; }
+    .wheel .n.on { font-size: 34px; line-height: 40px; }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <header class="header">
+      <div class="logo">Logym</div>
+    </header>
+    <div class="stage">
+      <div>
+        <p class="eyebrow">Workout logging</p>
+        <h1 class="h-hero">Last time,<em class="accent">still on screen.</em></h1>
+        <p class="sub">Weight and reps, between sets, in seconds. You built the workout once. You don't think about it again.</p>
+        <button class="cta" type="button">Get early access</button>
+        <p class="status">iOS and Android. We'll email you when it opens.</p>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="appbar"><span class="back">‹</span> Workout A</div>
+        <div class="card">
+          <div class="ex-name">Bench press</div>
+          <div class="ex-meta">Chest · 4 sets · 8–12 reps</div>
+          <div class="wheels">
+            <div class="wheel"><span class="k">Weight</span><span class="n">22</span><span class="n on">24</span><span class="n">28</span></div>
+            <div class="wheel"><span class="k">Reps</span><span class="n">8</span><span class="n on">9</span><span class="n">10</span></div>
+            <div class="wheel"><span class="k">Difficulty</span><span class="n">7</span><span class="n on">9</span><span class="n">10</span></div>
+          </div>
+          <div class="note">Write a note</div>
+          <div class="dots"><span>2/8</span><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+    <p class="proposal">PROPOSAL · HERO · 1440×900 · ONE LIME CONTROL</p>
+  </div>
+</body>
+</html>
