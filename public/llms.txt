@@ -1,0 +1,108 @@
+# Logym
+
+> Logym is a fast, one-screen workout tracker: log weight and reps between sets and see your progress over time.
+
+Logym (https://www.logym.fit) is the marketing site for the Logym strength-training app. The site covers the product landing page, free interactive calculators, and a library of strength-training guides.
+
+## Product
+
+- [Logym](https://www.logym.fit/): Landing page for the workout tracker (early access waitlist)
+- [Privacy Policy](https://www.logym.fit/privacy): How Logym handles personal data
+- [Cookie Policy](https://www.logym.fit/cookies): Cookies and analytics choices on the marketing site
+- [Contact](https://www.logym.fit/contact): Support and privacy contact
+
+## Tools
+
+Free strength-training calculators and helpers (no account required):
+
+- [Free Strength Training Tools](https://www.logym.fit/tools): Tools hub
+- [1RM Calculator](https://www.logym.fit/tools/1rm-calculator): Estimate one-rep max (Epley & Brzycki)
+- [Strength Standards Calculator](https://www.logym.fit/tools/strength-standards-calculator): Approximate lift levels from bodyweight
+- [Plate Calculator](https://www.logym.fit/tools/plate-calculator): Plate loading for a target weight
+- [Workout Templates](https://www.logym.fit/tools/workout-templates): Simple program templates
+- [Double Progression Chart](https://www.logym.fit/tools/double-progression-chart): Double-progression planning helper
+- [Weekly Training Review](https://www.logym.fit/tools/weekly-training-review): Review a training week
+
+## Blog hubs and guides
+
+- [Strength Training Guides](https://www.logym.fit/blog): Blog index
+- [RSS feed](https://www.logym.fit/blog/rss.xml): Blog RSS
+
+### Pillar guides
+
+- [How to Track Your Workouts](https://www.logym.fit/blog/how-to-track-your-workouts)
+- [Progressive Overload](https://www.logym.fit/blog/progressive-overload)
+- [How to Choose a Workout Split](https://www.logym.fit/blog/how-to-choose-a-workout-split)
+- [Strength Standards](https://www.logym.fit/blog/strength-standards)
+- [Strength Plateaus](https://www.logym.fit/blog/strength-plateaus)
+- [Beginners Guide to Strength Training](https://www.logym.fit/blog/beginners-guide-to-strength-training)
+
+### Beginners
+
+- [First 4 Weeks in the Gym](https://www.logym.fit/blog/first-4-weeks-in-the-gym)
+- [How Long to Rest Between Sets](https://www.logym.fit/blog/how-long-to-rest-between-sets)
+- [How Often Should Beginners Work Out](https://www.logym.fit/blog/how-often-should-beginners-work-out)
+- [How to Choose Weight at the Gym](https://www.logym.fit/blog/how-to-choose-weight-at-the-gym)
+
+### Workout logging
+
+- [What to Log in a Workout](https://www.logym.fit/blog/what-to-log-in-a-workout)
+- [How to Log Sets During Your Workout](https://www.logym.fit/blog/how-to-log-sets-during-your-workout)
+- [How to Track Gym Progress](https://www.logym.fit/blog/how-to-track-gym-progress)
+- [How to Track Personal Records](https://www.logym.fit/blog/how-to-track-personal-records)
+- [How to Track Training Volume](https://www.logym.fit/blog/how-to-track-training-volume)
+- [How to Measure Strength Progress](https://www.logym.fit/blog/how-to-measure-strength-progress)
+- [How to Compare Workouts Week to Week](https://www.logym.fit/blog/how-to-compare-workouts-week-to-week)
+- [How to Review Your Training Week](https://www.logym.fit/blog/how-to-review-your-training-week)
+- [How to Review a Month of Training](https://www.logym.fit/blog/how-to-review-a-month-of-training)
+- [RPE vs RIR](https://www.logym.fit/blog/rpe-vs-rir)
+- [Signs You Are Getting Stronger](https://www.logym.fit/blog/signs-you-are-getting-stronger)
+- [Why Write Down Your Workouts](https://www.logym.fit/blog/why-write-down-your-workouts)
+- [Workout Journal vs Workout Tracker](https://www.logym.fit/blog/workout-journal-vs-workout-tracker)
+
+### Progressive overload
+
+- [How to Track Progressive Overload](https://www.logym.fit/blog/how-to-track-progressive-overload)
+- [Double Progression](https://www.logym.fit/blog/double-progression)
+- [Linear vs Double Progression](https://www.logym.fit/blog/linear-vs-double-progression)
+- [Progressive Overload for Beginners](https://www.logym.fit/blog/progressive-overload-for-beginners)
+- [Progressive Overload with Dumbbells](https://www.logym.fit/blog/progressive-overload-with-dumbbells)
+- [Should You Track Reps or Weight](https://www.logym.fit/blog/should-you-track-reps-or-weight)
+- [When to Add Weight vs Reps](https://www.logym.fit/blog/when-to-add-weight-vs-reps)
+
+### Training programs
+
+- [3-Day vs 4-Day vs 5-Day Split](https://www.logym.fit/blog/3-day-vs-4-day-vs-5-day-split)
+- [5x5 Workout Program](https://www.logym.fit/blog/5x5-workout-program)
+- [Full Body Workout Plan for Beginners](https://www.logym.fit/blog/full-body-workout-plan-for-beginners)
+- [How Long to Follow a Workout Program](https://www.logym.fit/blog/how-long-to-follow-a-workout-program)
+- [How to Customize a Workout Plan](https://www.logym.fit/blog/how-to-customize-a-workout-plan)
+- [Push Pull Legs Program](https://www.logym.fit/blog/push-pull-legs-program)
+- [Upper Lower Split](https://www.logym.fit/blog/upper-lower-split)
+- [When to Change Your Workout Program](https://www.logym.fit/blog/when-to-change-your-workout-program)
+
+### Plateaus
+
+- [Fatigue vs Plateau](https://www.logym.fit/blog/fatigue-vs-plateau)
+- [How Long Does a Strength Plateau Last](https://www.logym.fit/blog/how-long-does-a-strength-plateau-last)
+- [How to Deload](https://www.logym.fit/blog/how-to-deload)
+- [What to Do When You Miss Reps](https://www.logym.fit/blog/what-to-do-when-you-miss-reps)
+- [What to Do When Your Bench Press Stalls](https://www.logym.fit/blog/what-to-do-when-your-bench-press-stalls)
+- [Why Am I Not Getting Stronger](https://www.logym.fit/blog/why-am-i-not-getting-stronger)
+- [Why Gym Progress Feels Slow](https://www.logym.fit/blog/why-gym-progress-feels-slow)
+
+### 1RM and standards
+
+- [How to Calculate One Rep Max](https://www.logym.fit/blog/how-to-calculate-one-rep-max)
+- [Bench Press Strength Standards](https://www.logym.fit/blog/bench-press-strength-standards)
+- [Squat Strength Standards](https://www.logym.fit/blog/squat-strength-standards)
+- [Deadlift Strength Standards](https://www.logym.fit/blog/deadlift-strength-standards)
+- [Overhead Press Strength Standards](https://www.logym.fit/blog/overhead-press-strength-standards)
+
+## Optional
+
+- [Authors: Logan Myers](https://www.logym.fit/authors/logan-myers)
+- [Terms of Service](https://www.logym.fit/terms)
+- [Health Disclaimer](https://www.logym.fit/health)
+- [Accessibility](https://www.logym.fit/accessibility)
+- [Image license](https://www.logym.fit/image-license)
