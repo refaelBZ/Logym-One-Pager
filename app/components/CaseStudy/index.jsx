@@ -224,7 +224,7 @@ const CaseStudy = () => {
             location={CTA_LOCATION.caseStudy}
             className={styles.footerLink}
           >
-            Get early access
+            Join the waitlist
           </EarlyAccessButton>
           <span className={styles.separator}>|</span>
           <a
