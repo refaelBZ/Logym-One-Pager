@@ -49,3 +49,34 @@ Do not change design tokens, landing or blog layout, styles, or posts that are a
 ## Review
 
 A PR that only adds or edits `content/blog` or `content/authors` may be merged without owner review. A PR that changes code or design stays open for owner review.
+
+## Editorial voice
+
+Write body copy like a knowledgeable fitness editor: credible, direct, and not formulaic. Preserve SEO frontmatter and factual claims; improve rhythm and readability in the MDX body only.
+
+**CTAs and closings**
+
+- Give every post its own closing angle and `<CtaBlock>` text. Do not reuse long phrases across posts (for example shared "log weight and reps between sets" or "Free, no commitment. More training guides are on the Logym blog" blocks).
+- Never use the phrase "see your progress visually" in body copy or `<CtaBlock>`.
+- Do not end multiple posts with the same footer line linking to `/blog`. Prefer a one-line next step unique to the article (a related post link is fine).
+- Tie any Logym mention to the article topic. Drop a forced promo paragraph if the piece ends stronger with only a unique `<CtaBlock>`.
+- Early access / waitlist wording may vary; not every CTA needs "free" or "no commitment."
+
+**Language**
+
+- Use natural contractions in body copy where they sound normal (`don't`, `it's`, `you're`, `can't`, etc.).
+- Do not use em dashes (`—`) or en dashes (`–`) in new copy. Use commas, periods, or rephrasing instead.
+- Do not invent first-person coaching stories or rhetorical clichés.
+
+**Internal links**
+
+- Keep every `/blog/...` and `/tools/...` href unchanged. Rewrite anchor text to fit the sentence; do not paste exact post titles as the link label unless the sentence truly calls for the title.
+
+**Comparisons and alternatives**
+
+- For journal vs tracker posts, app-alternative posts, and similar comparisons: keep distinct angles per article, minimal competitor praise, and no trashing. Do not homogenize openings or closings across the set.
+
+**Hard limits (unchanged)**
+
+- Do not change SEO frontmatter (`title`, `description`, `slug`, dates, `faq`, etc.) unless the task explicitly asks.
+- English only. Do not claim Logym is live on app stores; early access and waitlist only. No competitor pricing or personal identity in copy.
