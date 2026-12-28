@@ -125,7 +125,7 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
       </label>
       <p className={styles.reassurance}>No spam. Unsubscribe anytime.</p>
       <button className={styles.submit} type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>
-        {status === 'sending' ? 'Sending...' : 'Get early access'}
+        {status === 'sending' ? 'Sending...' : 'Join the waitlist'}
       </button>
       {status === 'invalid' ? (
         <p className={styles.error} id={errorId} role="alert">Enter a valid email address.</p>

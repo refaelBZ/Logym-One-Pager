@@ -73,7 +73,7 @@ export default function Hero() {
             location={CTA_LOCATION.landingHero}
             className={buttonStyles.button}
           >
-            Get early access
+            Join the waitlist
           </EarlyAccessButton>
           <div className={styles.launch}>
             <p className={styles.proof}>{WAITLIST_SOCIAL_PROOF}</p>

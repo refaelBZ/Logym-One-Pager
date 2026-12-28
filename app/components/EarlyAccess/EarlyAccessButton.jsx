@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { trackCtaClick } from '@/lib/analytics';
 import EarlyAccessDialog from './EarlyAccessDialog';
 
-export default function EarlyAccessButton({ location, className, children = 'Get early access' }) {
+export default function EarlyAccessButton({ location, className, children = 'Join the waitlist' }) {
   const pathname = usePathname() || '/';
   const [open, setOpen] = useState(false);
 
