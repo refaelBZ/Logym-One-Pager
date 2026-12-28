@@ -2,7 +2,7 @@ import Link from 'next/link';
 import LegalDocument from '@/app/components/LegalDocument';
 import {
   MINIMUM_AGE,
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
   PRIVACY_EMAIL,
   SUPPORT_EMAIL,
 } from '@/lib/legal';
@@ -10,7 +10,7 @@ import { legalMetadata } from '@/lib/legal-pages';
 
 export const metadata = legalMetadata({
   title: 'Terms of Service',
-  description: 'Draft terms for using the Logym workout tracking website and app.',
+  description: 'Terms for using the Logym workout tracking website and app.',
   path: '/terms',
 });
 
@@ -24,8 +24,8 @@ export default function TermsPage() {
       <p>
         Logym (“Logym”, “we”, “us”) is a workout tracking product available at{' '}
         <a href="https://www.logym.fit">www.logym.fit</a> (marketing site) and
-        through the Logym service. The legal
-        operator of Logym is currently: <strong>{OPERATOR_PLACEHOLDER}</strong>.
+        through the Logym service. Logym is operated by{' '}
+        <strong>{OPERATOR_NAME}</strong>.
       </p>
 
       <h2>2. Agreement</h2>
@@ -37,8 +37,8 @@ export default function TermsPage() {
         not agree, do not use Logym.
       </p>
       <p>
-        This document is a <strong>draft pending legal review</strong>. We may
-        update it; the “Last updated” date at the top will change when we do.
+        We may update these Terms; the “Last updated” date at the top will
+        change when we do.
       </p>
 
       <h2>3. The service</h2>
@@ -164,12 +164,11 @@ export default function TermsPage() {
 
       <h2>15. Governing law</h2>
       <p>
-        Until a legal entity and jurisdiction are finalized (
-        <strong>{OPERATOR_PLACEHOLDER}</strong>), these Terms are intended to
-        be interpreted in a manner consistent with consumer protections that
-        apply to you in your place of residence, including EU/UK consumer law
-        where applicable. Governing law and venue will be confirmed when the
-        operator entity is added.
+        These Terms are intended to be interpreted in a manner consistent with
+        consumer protections that apply to you in your place of residence,
+        including EU/UK consumer law where applicable. If a formal operating
+        entity and governing jurisdiction are designated later, we will update
+        this section.
       </p>
 
       <h2>16. Contact</h2>

@@ -1,10 +1,9 @@
 import Link from 'next/link';
 import {
-  DRAFT_NOTICE,
   LEGAL_NAV,
   LEGAL_UPDATED,
   LEGAL_UPDATED_DISPLAY,
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
 } from '@/lib/legal';
 import styles from './style.module.scss';
 
@@ -16,7 +15,6 @@ export default function LegalDocument({
 }) {
   return (
     <article className={styles.doc}>
-      <p className={styles.draft}>{DRAFT_NOTICE}</p>
       <header>
         <h1 className={styles.title}>{title}</h1>
         {description ? <p className={styles.lede}>{description}</p> : null}
@@ -26,7 +24,7 @@ export default function LegalDocument({
         </p>
         {showOperator ? (
           <p className={styles.operator}>
-            Operator: <span>{OPERATOR_PLACEHOLDER}</span>
+            Operator: <span>{OPERATOR_NAME}</span>
           </p>
         ) : null}
       </header>

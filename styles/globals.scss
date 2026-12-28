@@ -1,6 +1,10 @@
 @import './_vars.scss';
 @import './_mixins.scss';
 
+html {
+  overflow-x: clip;
+}
+
 :root {
   --color-bg: #{$color-bg};
   --color-surface: #{$color-surface};
@@ -193,6 +197,7 @@ body {
   accent-color: $color-accent;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: no-preference) {

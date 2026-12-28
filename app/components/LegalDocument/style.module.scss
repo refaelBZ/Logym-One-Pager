@@ -7,17 +7,6 @@
   font-family: var(--font-geist-sans), Arial, sans-serif;
 }
 
-.draft {
-  margin-bottom: var(--space-16);
-  color: var(--color-bg);
-  background: var(--color-accent);
-  display: inline-block;
-  padding: var(--space-4) var(--space-12);
-  border-radius: var(--radius-sm);
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-medium);
-}
-
 .title {
   color: var(--color-text-strong);
   font-size: var(--font-size-xl);

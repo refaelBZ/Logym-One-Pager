@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import LegalDocument from '@/app/components/LegalDocument';
 import {
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
   PRIVACY_EMAIL,
   SUPPORT_EMAIL,
 } from '@/lib/legal';
@@ -25,11 +25,6 @@ export default function ContactPage() {
         Product help and account questions:{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
       </p>
-      <p>
-        Mailboxes on <strong>logym.fit</strong> are reserved for Logym. The
-        owner still needs to create and monitor these addresses (see
-        LEGAL-TODO).
-      </p>
 
       <h2>Privacy</h2>
       <p>
@@ -43,10 +38,11 @@ export default function ContactPage() {
         <Link href="/terms">Terms of Service</Link>.
       </p>
 
-      <h2>Postal / legal entity</h2>
+      <h2>Operator</h2>
       <p>
-        Formal operator details are not finalized yet:{' '}
-        <strong>{OPERATOR_PLACEHOLDER}</strong>
+        Logym is operated by <strong>{OPERATOR_NAME}</strong>. For formal
+        correspondence, use the email addresses above. A postal mailing address
+        is not published on this site.
       </p>
     </LegalDocument>
   );

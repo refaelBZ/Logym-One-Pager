@@ -2,7 +2,7 @@ import Link from 'next/link';
 import LegalDocument from '@/app/components/LegalDocument';
 import {
   MINIMUM_AGE,
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
   PRIVACY_EMAIL,
   SUPPORT_EMAIL,
 } from '@/lib/legal';
@@ -11,7 +11,7 @@ import { legalMetadata } from '@/lib/legal-pages';
 export const metadata = legalMetadata({
   title: 'Privacy Policy',
   description:
-    'Draft privacy policy describing how Logym collects and uses personal data under GDPR, UK GDPR, and US privacy laws.',
+    'Privacy policy describing how Logym collects and uses personal data under GDPR, UK GDPR, and US privacy laws.',
   path: '/privacy',
 });
 
@@ -23,15 +23,14 @@ export default function PrivacyPage() {
     >
       <h2>1. Who is responsible</h2>
       <p>
-        The controller of your personal data is:{' '}
-        <strong>{OPERATOR_PLACEHOLDER}</strong>. Contact:{' '}
+        The controller of your personal data is{' '}
+        <strong>{OPERATOR_NAME}</strong>. Contact:{' '}
         <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a> (privacy) or{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> (support).
       </p>
       <p>
-        This document is a <strong>draft pending legal review</strong>. Data
-        statements below are based on the current Logym application and
-        marketing site code.
+        Data statements below are based on the current Logym application and
+        marketing site.
       </p>
 
       <h2>2. Scope</h2>
@@ -154,16 +153,14 @@ export default function PrivacyPage() {
       <p>
         Where workout data is treated as special-category/health data, we
         process it only as needed to provide the fitness logging service you
-        actively use. A lawyer should confirm the precise Art. 9 condition
-        before launch in the EU/UK.
+        actively use.
       </p>
 
       <h2>6. Where data is stored and who processes it</h2>
       <p>Based on the current architecture:</p>
       <ul>
         <li>
-          <strong>Application database:</strong> MongoDB (hosted MongoDB Atlas
-          or equivalent via <code>MONGO_URI</code>)
+          <strong>Application database:</strong> MongoDB Atlas
         </li>
         <li>
           <strong>Service frontend hosting:</strong> Vercel (the Logym service
@@ -173,13 +170,12 @@ export default function PrivacyPage() {
           <strong>Marketing site hosting:</strong> Vercel (<code>www.logym.fit</code>)
         </li>
         <li>
-          <strong>API / backend hosting:</strong> the Node/Express API that
-          serves the app (hosting provider to be confirmed in LEGAL-TODO)
+          <strong>API / backend hosting:</strong> Render (Node/Express API,
+          including the waitlist endpoint at <code>logym.onrender.com</code>)
         </li>
         <li>
-          <strong>Transactional email:</strong> SMTP / email provider configured
-          via environment variables (Nodemailer) for welcome and password-reset
-          messages
+          <strong>Transactional email:</strong> SMTP email delivery (Nodemailer)
+          for welcome and password-reset messages
         </li>
         <li>
           <strong>Analytics (optional):</strong> Google Analytics 4 on the
@@ -188,9 +184,8 @@ export default function PrivacyPage() {
       </ul>
       <p>
         These providers may process data in the United States or other
-        countries. Where required, we will use appropriate transfer safeguards
-        (such as Standard Contractual Clauses). Confirm processor list and
-        regions before launch.
+        countries. Where required, we use appropriate transfer safeguards
+        (such as Standard Contractual Clauses).
       </p>
 
       <h2>7. How long we keep data</h2>

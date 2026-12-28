@@ -7,6 +7,8 @@
   flex-direction: column;
   align-items: center;
   background: transparent;
+  // Contain pre-animation translateX offsets so mobile never gains horizontal scroll.
+  overflow-x: clip;
 
   @media (min-width: $bp-md) {
     padding: $space-96 $space-24;
