@@ -35,7 +35,6 @@ export default function AccessibilityPage() {
         <li>Some older interactive flows in the app may need further keyboard and screen-reader testing.</li>
         <li>Chart visualizations may be harder to interpret with assistive technology; we aim to keep underlying numbers available in the UI where possible.</li>
         <li>Third-party embeds or analytics scripts (when enabled) are outside our full control.</li>
-        <li>The optional case-study page still needs English control labels and contrast polish.</li>
         <li>This statement is not a claim of full WCAG 2.2 AA conformance; a formal audit is still outstanding.</li>
       </ul>
 
@@ -56,9 +55,8 @@ export default function AccessibilityPage() {
 
       <h2>5. Preparation of this statement</h2>
       <p>
-        This statement was prepared as a launch draft based on the current
-        Logym One-Pager and app architecture. It should be reviewed again after
-        a formal accessibility audit.
+        This statement is based on the current Logym website and app. It should
+        be reviewed again after a formal accessibility audit.
       </p>
     </LegalDocument>
   );

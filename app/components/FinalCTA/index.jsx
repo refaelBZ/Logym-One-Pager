@@ -15,7 +15,7 @@ export default function FinalCTA() {
           Your time is too precious to waste on guesswork.
         </h2>
         <p className={`${styles.subtitle} animate-on-scroll`}>
-          The path to real progress starts with a single click. No payment, no commitment. Just results.
+          The path to real progress starts with a single click. Joining the waitlist is free.
         </p>
         <EarlyAccessForm location={CTA_LOCATION.landingFooter} />
       </div>

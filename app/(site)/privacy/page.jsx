@@ -2,7 +2,7 @@ import Link from 'next/link';
 import LegalDocument from '@/app/components/LegalDocument';
 import {
   MINIMUM_AGE,
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
   PRIVACY_EMAIL,
   SUPPORT_EMAIL,
 } from '@/lib/legal';
@@ -24,14 +24,12 @@ export default function PrivacyPage() {
       <h2>1. Who is responsible</h2>
       <p>
         The controller of your personal data is:{' '}
-        <strong>{OPERATOR_PLACEHOLDER}</strong>. Contact:{' '}
+        <strong>{OPERATOR_NAME}</strong>. Contact:{' '}
         <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a> (privacy) or{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> (support).
       </p>
       <p>
-        This document is a <strong>draft pending legal review</strong>. Data
-        statements below are based on the current Logym application and
-        marketing site code.
+        This document is a <strong>draft pending legal review</strong>.
       </p>
 
       <h2>2. Scope</h2>
@@ -87,9 +85,8 @@ export default function PrivacyPage() {
         approximate usage data on <strong>www.logym.fit</strong> (pages viewed,
         device/browser information, approximate location derived by Google, and
         similar metrics). See the <Link href="/cookies">Cookie Policy</Link>.
-        Analytics storage stays denied by default (Google Consent Mode v2) until
-        you consent. You can change your choice anytime on the Cookie Policy
-        page.
+        Google’s analytics script is not loaded until you consent. You can change
+        your choice anytime on the Cookie Policy page.
       </p>
       <p>
         Site fonts (Manrope and Space Grotesk) are self-hosted with the
@@ -100,9 +97,9 @@ export default function PrivacyPage() {
       <h3>Early access signup</h3>
       <p>
         If you submit your email on this site to ask for early access, we
-        collect that email address. We use it only to tell you when early
-        access opens and to write to you about Logym. We store it in our
-        database. You can ask us to remove it by emailing{' '}
+        collect that email address. We use it only to send you an early access
+        invitation. We store it in our database. You can ask us to remove it by
+        emailing{' '}
         <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.
       </p>
 
@@ -115,10 +112,7 @@ export default function PrivacyPage() {
         <li>Contacts from your device</li>
       </ul>
       <p>
-        An OpenAI client library exists in the server codebase but is not
-        active in the current product paths we reviewed. We do not presently
-        send your workout content to generative AI providers. If that changes,
-        we will update this policy first.
+        We do not send your workout content to generative AI providers.
       </p>
 
       <h2>4. How we collect data</h2>
@@ -154,32 +148,28 @@ export default function PrivacyPage() {
       <p>
         Where workout data is treated as special-category/health data, we
         process it only as needed to provide the fitness logging service you
-        actively use. A lawyer should confirm the precise Art. 9 condition
-        before launch in the EU/UK.
+        actively use.
       </p>
 
       <h2>6. Where data is stored and who processes it</h2>
-      <p>Based on the current architecture:</p>
       <ul>
         <li>
           <strong>Application database:</strong> MongoDB (hosted MongoDB Atlas
-          or equivalent via <code>MONGO_URI</code>)
+          or equivalent)
         </li>
         <li>
-          <strong>Service frontend hosting:</strong> Vercel (the Logym service
-          frontend / Vercel project hosting)
+          <strong>Service frontend hosting:</strong> Vercel
         </li>
         <li>
           <strong>Marketing site hosting:</strong> Vercel (<code>www.logym.fit</code>)
         </li>
         <li>
-          <strong>API / backend hosting:</strong> the Node/Express API that
-          serves the app (hosting provider to be confirmed in LEGAL-TODO)
+          <strong>API / backend hosting:</strong> Render (the API that serves
+          the app)
         </li>
         <li>
-          <strong>Transactional email:</strong> SMTP / email provider configured
-          via environment variables (Nodemailer) for welcome and password-reset
-          messages
+          <strong>Transactional email:</strong> an SMTP email provider, for
+          welcome and password-reset messages
         </li>
         <li>
           <strong>Analytics (optional):</strong> Google Analytics 4 on the
@@ -188,9 +178,7 @@ export default function PrivacyPage() {
       </ul>
       <p>
         These providers may process data in the United States or other
-        countries. Where required, we will use appropriate transfer safeguards
-        (such as Standard Contractual Clauses). Confirm processor list and
-        regions before launch.
+        countries.
       </p>
 
       <h2>7. How long we keep data</h2>

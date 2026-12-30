@@ -4,7 +4,6 @@ import styles from "./style.module.scss";
 import { useImmediateAnimation } from "../../hooks/useScrollAnimation";
 import EarlyAccessButton from "../EarlyAccess/EarlyAccessButton";
 import { CTA_LOCATION } from "@/lib/analytics";
-import { WAITLIST_SOCIAL_PROOF } from "@/lib/site";
 import buttonStyles from "../Button/style.module.scss";
 
 function AppleMark() {
@@ -76,7 +75,6 @@ export default function Hero() {
             Join the waitlist
           </EarlyAccessButton>
           <div className={styles.launch}>
-            <p className={styles.proof}>{WAITLIST_SOCIAL_PROOF}</p>
             <p className={styles.overline}>Coming soon</p>
             <div className={styles.stores}>
               <div className={styles.store} role="img" aria-label="Coming soon on the App Store">

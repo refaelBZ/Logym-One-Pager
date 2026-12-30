@@ -4,7 +4,7 @@ import { useId, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { trackCtaClick, trackWaitlistSubmit } from '@/lib/analytics';
-import { WAITLIST_SOCIAL_PROOF } from '@/lib/site';
+import { PRIVACY_EMAIL } from '@/lib/legal';
 import { buildWaitlistPayload, isValidEmail, submitWaitlist } from '@/lib/waitlist';
 import styles from './style.module.scss';
 
@@ -87,7 +87,6 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
 
   return (
     <form className={styles.form} onSubmit={onSubmit} noValidate>
-      <p className={styles.proof}>{WAITLIST_SOCIAL_PROOF}</p>
       <label className={styles.label} htmlFor={emailId}>Email</label>
       <input
         id={emailId}
@@ -113,17 +112,17 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
         }}
       />
       <label className={styles.honeypot} aria-hidden="true">
-        Company
+        Leave this empty
         <input
           type="text"
-          name="company"
+          name="lg_hp"
           tabIndex={-1}
           autoComplete="off"
           value={company}
           onChange={(event) => setCompany(event.target.value)}
         />
       </label>
-      <p className={styles.reassurance}>No spam. Unsubscribe anytime.</p>
+      <p className={styles.reassurance}>No spam. To unsubscribe, email {PRIVACY_EMAIL}.</p>
       <button className={styles.submit} type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>
         {status === 'sending' ? 'Sending...' : 'Join the waitlist'}
       </button>

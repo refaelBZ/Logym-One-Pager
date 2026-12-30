@@ -4,7 +4,7 @@ import {
   LEGAL_NAV,
   LEGAL_UPDATED,
   LEGAL_UPDATED_DISPLAY,
-  OPERATOR_PLACEHOLDER,
+  OPERATOR_NAME,
 } from '@/lib/legal';
 import styles from './style.module.scss';
 
@@ -26,7 +26,7 @@ export default function LegalDocument({
         </p>
         {showOperator ? (
           <p className={styles.operator}>
-            Operator: <span>{OPERATOR_PLACEHOLDER}</span>
+            Operator: <span>{OPERATOR_NAME}</span>
           </p>
         ) : null}
       </header>
