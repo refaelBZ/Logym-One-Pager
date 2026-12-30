@@ -62,3 +62,10 @@
     margin-inline: 0;
   }
 }
+
+// Beside the phone on a tablet the column is narrow, so the headline steps down.
+@media (min-width: $bp-md) and (max-width: #{$bp-lg - 1px}) {
+  .title {
+    font-size: 2.75rem;
+  }
+}
