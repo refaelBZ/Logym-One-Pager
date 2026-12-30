@@ -49,7 +49,7 @@ export default function TermsPage() {
         of the current product.
       </p>
       <p>
-        Logym is provided free of charge today. We do not currently process
+        Logym is not yet publicly released. We do not currently process
         payments or subscriptions through the product. If paid plans are
         introduced later, separate billing and refund terms will be published
         before those features go live.

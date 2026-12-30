@@ -152,7 +152,6 @@ export default function PrivacyPage() {
       </p>
 
       <h2>6. Where data is stored and who processes it</h2>
-      <p>Based on the current architecture:</p>
       <ul>
         <li>
           <strong>Application database:</strong> MongoDB (hosted MongoDB Atlas

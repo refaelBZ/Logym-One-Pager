@@ -55,9 +55,8 @@ export default function AccessibilityPage() {
 
       <h2>5. Preparation of this statement</h2>
       <p>
-        This statement was prepared as a launch draft based on the current
-        Logym One-Pager and app architecture. It should be reviewed again after
-        a formal accessibility audit.
+        This statement is based on the current Logym website and app. It should
+        be reviewed again after a formal accessibility audit.
       </p>
     </LegalDocument>
   );
