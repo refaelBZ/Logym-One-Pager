@@ -23,10 +23,10 @@ const display = Space_Grotesk({
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Logym - Stop Checking Boxes. Start Seeing Results.",
+    default: "Logym - Effortless real-time workout logging. Progress you can see.",
     template: "%s | Logym",
   },
-  description: "Logym is a workout tracker: log weight and reps in seconds and see your progress over time.",
+  description: "A workout log for strength training. Record weight, reps and difficulty during your workout and see how your lifts change over time.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

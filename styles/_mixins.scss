@@ -10,35 +10,10 @@
     background-color: $background-color;
   }
 
-  @mixin headingTitle {
-    font-family: $font-family-display;
-    font-size: var(--fs-h2);
-    font-weight: $font-weight-bold;
-    letter-spacing: -0.03em;
-    line-height: 1.12;
-    color: $color-text-strong;
-    margin-bottom: $space-16;
-  }
-  @mixin subHeadingTitle {
-    font-family: $font-family-display;
-    font-size: var(--fs-h2);
-    font-weight: $font-weight-bold;
-    letter-spacing: -0.03em;
-    line-height: 1.12;
-    color: $color-text-strong;
-    margin-bottom: $space-16;
-  }
-
-  
   @mixin layout-padding {
     padding: $space-20;
   }
   
-  @mixin canvas-glow {
-    background-color: $color-bg;
-    background-image: $ambient-lime, $ambient-neutral;
-  }
-
   // $blur: card frost from tablet up. Bars pass true for the single sticky layer.
   @mixin liquid-glass($blur: false) {
     background: $glass-sheen, $glass-fill;
@@ -91,42 +66,46 @@
     }
   }
 
-  @mixin card-info {
-    position: relative;
-    border-radius: $radius-20;
+// Web presets of the app card materials. Cards never cast a drop shadow and are
+// never stacked on each other.
+@mixin card-base {
+  position: relative;
+  border-radius: $radius-20;
+  padding: $space-24;
+
+  @media (min-width: $bp-md) {
     padding: $space-32;
-    @include liquid-glass;
-    box-shadow: $glass-shadow-flat;
   }
+}
 
-  // Whole-card tap targets (blog and tool cards). Not used on the landing page.
-  @mixin card-interactive {
-    position: relative;
-    border-radius: $radius-20;
-    padding: $space-32;
-    transition: border-color $motion-base $ease-standard;
+// Information or a group of controls.
+@mixin card-info {
+  @include card-base;
+  background: $card-info-fill;
+  border: 1px solid $card-info-border;
+  backdrop-filter: blur($card-info-blur);
+  -webkit-backdrop-filter: blur($card-info-blur);
+}
 
-    &:hover {
-      border-color: rgba(244, 247, 241, 0.28);
-    }
+// The main action surface, or a card that is one tap target.
+@mixin card-interactive {
+  @include card-base;
+  background: $card-interactive-fill;
+  border: 1px solid $card-interactive-border;
+  backdrop-filter: blur($card-interactive-blur);
+  -webkit-backdrop-filter: blur($card-interactive-blur);
+}
 
-    @include liquid-glass;
-  }
+// Inputs only. The border is brighter than the app's so the field reads as a control (WCAG 1.4.11).
+@mixin recessed {
+  border: 1px solid $recessed-border;
+  border-radius: $radius-16;
+  background: $recessed-fill;
+  box-shadow: $shadow-inset;
+  backdrop-filter: blur($recessed-blur);
+  -webkit-backdrop-filter: blur($recessed-blur);
+}
 
-  @mixin card-style {
-    display: flex;
-    flex-direction: column;
-    border-radius: $radius-20;
-    padding: $space-32;
-    transition: border-color $motion-base $ease-standard;
-
-    &:hover {
-      border-color: rgba(244, 247, 241, 0.28);
-    }
-
-    @include liquid-glass;
-  }
-  
   @mixin border-card-style {
     border: 1px solid $border-color;
     border-radius: $radius-15;
@@ -199,8 +178,12 @@
     outline-offset: 3px;
   }
 
-  &:disabled,
+  // Busy keeps the lime material: the label says what is happening.
   &[aria-busy='true'] {
+    cursor: progress;
+  }
+
+  &:disabled:not([aria-busy='true']) {
     background: rgba(244, 247, 241, 0.06);
     border-color: rgba(244, 247, 241, 0.08);
     color: rgba(244, 247, 241, 0.35);
@@ -305,148 +288,3 @@
     color: $color-white;
     text-align: start;
   }
-
-// === ANIMATION MIXINS ===
-// Motion with Intent - כל תנועה עם מטרה ברורה
-
-// מצב התחלתי לאלמנטים שיכנסו באנימציה
-@mixin animate-prepare {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-}
-
-// אנימציה בסיסית - Fade-in-Up
-@mixin animate-in($delay: 0s) {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: $delay;
-}
-
-// אנימציה מדורגת (Staggered) - לרכיבים מרובים
-@mixin animate-staggered($index, $base-delay: 0.1s) {
-  @include animate-prepare;
-  transition-delay: #{$index * $base-delay};
-}
-
-// כניסה מהצד (Slide-in)
-@mixin animate-slide-prepare($direction: left) {
-  opacity: 0;
-  @if $direction == left {
-    transform: translateX(-30px);
-  } @else if $direction == right {
-    transform: translateX(30px);
-  } @else if $direction == up {
-    transform: translateY(30px);
-  } @else if $direction == down {
-    transform: translateY(-30px);
-  }
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-}
-
-@mixin animate-slide-in($delay: 0s) {
-  opacity: 1;
-  transform: translate(0, 0);
-  transition-delay: $delay;
-}
-
-// אנימציית Scale (גדילה)
-@mixin animate-scale-prepare {
-  opacity: 0;
-  transform: scale(0.9);
-  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
-}
-
-@mixin animate-scale-in($delay: 0s) {
-  opacity: 1;
-  transform: scale(1);
-  transition-delay: $delay;
-}
-
-// Ken Burns (לתמונות רקע)
-@mixin ken-burns-effect {
-  transform: scale(1.03);
-  transition: transform 18s ease-out;
-  
-  &.ken-burns-active {
-    transform: scale(1);
-  }
-}
-
-// ציור קו (Timeline)
-@mixin timeline-draw-prepare {
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: transform 1.5s ease-out;
-}
-
-@mixin timeline-draw-active {
-  transform: scaleY(1);
-}
-
-// פעימה (Pulse) לכפתורים
-@mixin pulse-effect($color: $main-color, $intensity: 0.22) {
-  animation: pulse-glow 2.8s infinite ease-in-out;
-  
-  @keyframes pulse-glow {
-    0% { box-shadow: 0px 6px 18px rgba($color, $intensity); }
-    50% { box-shadow: 0px 8px 24px rgba($color, $intensity + 0.1); }
-    100% { box-shadow: 0px 6px 18px rgba($color, $intensity); }
-  }
-  
-  &:hover {
-    animation-play-state: paused;
-  }
-}
-
-// ריחוף (Float) למוקאפים
-@mixin float-effect($duration: 6s) {
-  animation: float $duration ease-in-out infinite;
-  
-  @keyframes float {
-    0% { transform: translateY(0px); }
-    50% { transform: translateY(-15px); }
-    100% { transform: translateY(0px); }
-  }
-}
-
-// מחלקות עזר לשימוש ב-JavaScript
-.animate-on-scroll {
-  @include animate-prepare;
-  
-  &.animate-in {
-    @include animate-in;
-  }
-}
-
-.animate-slide-left {
-  @include animate-slide-prepare(left);
-  
-  &.animate-in {
-    @include animate-slide-in;
-  }
-}
-
-.animate-slide-right {
-  @include animate-slide-prepare(right);
-  
-  &.animate-in {
-    @include animate-slide-in;
-  }
-}
-
-.animate-scale {
-  @include animate-scale-prepare;
-  
-  &.animate-in {
-    @include animate-scale-in;
-  }
-}
-
-.timeline-line {
-  @include timeline-draw-prepare;
-  
-  &.animate-in {
-    @include timeline-draw-active;
-  }
-}

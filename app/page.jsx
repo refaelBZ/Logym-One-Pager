@@ -1,17 +1,14 @@
-import styles from "./page.module.scss";
 import Hero from "./components/Hero";
-import ProblemSection from "./components/ProblemSection";
-import SolutionSection from "./components/SolutionSection";
-import BenefitsSection from "./components/BenefitsSection";
+import Section from "./components/Section";
+import SiteShell from "./components/SiteShell";
+import HowItWorks from "./components/HowItWorks";
 import ProgressSection from "./components/ProgressSection";
+import HomeFaq from "./components/HomeFaq";
 import FinalCTA from "./components/FinalCTA";
-import Footer from "./components/Footer";
-import SkipLink from "./components/SkipLink";
-import SiteHeader from "./components/SiteHeader";
-import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_URL } from "@/lib/site";
 
-const title = "Logym - Stop Checking Boxes. Start Seeing Results.";
-const description = "Logym is a workout tracker: log weight and reps in seconds and see your progress over time.";
+const title = "Logym - Effortless real-time workout logging. Progress you can see.";
+const description = "A workout log for strength training. Record weight, reps and difficulty during your workout and see how your lifts change over time.";
 
 export const metadata = {
   title,
@@ -29,7 +26,7 @@ export const metadata = {
         url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Logym — Stop checking boxes. Start seeing results.",
+        alt: DEFAULT_OG_IMAGE_ALT,
       },
     ],
   },
@@ -43,18 +40,16 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <SkipLink />
-      <SiteHeader variant="landing" current="home" />
-      <main id="main" className={styles.main} tabIndex={-1}>
-        <Hero />
-        <ProblemSection />
-        <SolutionSection />
-        <BenefitsSection />
-        <ProgressSection />
-        <FinalCTA />
-      </main>
-      <Footer />
-    </div>
+    <SiteShell current="home">
+      <Hero />
+      <Section
+        title="Still scrolling through notes between sets?"
+        lead="Finding last week's numbers and writing down today's are two separate chores. Logym puts your previous values in the controls you use to record the current set."
+      />
+      <HowItWorks />
+      <ProgressSection />
+      <HomeFaq />
+      <FinalCTA />
+    </SiteShell>
   );
 }

@@ -1,35 +1,21 @@
-"use client";
-import React, { useState, useEffect } from "react";
-import styles from "./style.module.scss";
-import { useScrollAnimation } from "../../hooks/useScrollAnimation";
-import ProgressBar from "../ProgressBar";
+import PhoneFrame from '../PhoneFrame';
+import Section from '../Section';
 
 export default function ProgressSection() {
-  const progressRef = useScrollAnimation({ threshold: 0.4 });
-  const [isProgressVisible, setIsProgressVisible] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsProgressVisible(true);
-        }
-      },
-      { threshold: 0.4 }
-    );
-
-    if (progressRef.current) {
-      observer.observe(progressRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, [progressRef]);
-
   return (
-    <section className={styles.progressSection}>
-      <div className={styles.progressBarContainer} ref={progressRef}>
-        <ProgressBar percent={80} isVisible={isProgressVisible} />
-      </div>
-    </section>
+    <Section
+      split
+      title={
+        <>
+          <span>Know what you lifted.</span> <span>Know where you stand.</span>
+        </>
+      }
+      lead="See how each lift changes over sessions. Pick an exercise and compare each session with the one before, as a percentage."
+    >
+      <PhoneFrame
+        screen="progress"
+        alt="Logym progress screen showing Bench press percentage changes across five sessions"
+      />
+    </Section>
   );
-} 
+}

@@ -6,7 +6,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  padding: var(--space-16);
+  padding: var(--space-8);
   pointer-events: none;
   animation: cookie-rise 220ms $ease-standard both;
 }
@@ -26,27 +26,27 @@
   pointer-events: auto;
   width: min(100%, 720px);
   margin: 0 auto;
-  padding: var(--space-20);
+  padding: var(--space-12);
   background: $glass-sheen, $glass-fill-solid;
   border: 1px solid $glass-border;
   border-radius: var(--radius-20);
   display: flex;
   flex-direction: column;
-  gap: var(--space-16);
+  gap: var(--space-8);
   box-shadow: $glass-shadow;
 }
 
 .copy {
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--space-4);
 }
 
 .title {
   margin: 0;
   color: var(--color-text-strong);
   font-family: $font-family-display;
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-sm);
   font-weight: var(--font-weight-bold);
   letter-spacing: $tracking-heading;
   line-height: var(--line-height-tight);
@@ -55,8 +55,8 @@
 .text {
   margin: 0;
   color: var(--color-text);
-  font-size: var(--font-size-sm);
-  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-normal);
 }
 
 .text a {
@@ -72,8 +72,7 @@
 
 .actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-12);
+  gap: var(--space-8);
 }
 
 .reject,
@@ -84,9 +83,9 @@
   font: inherit;
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-medium);
+  flex: 1;
   min-height: 44px;
-  min-width: 9.5rem;
-  padding: var(--space-12) var(--space-16);
+  padding: var(--space-8) var(--space-12);
   border-radius: var(--radius-lg);
   line-height: 1;
   transition: background-color $motion-base $ease-standard,
@@ -116,7 +115,13 @@
 }
 
 @media (min-width: $bp-md) {
+  .banner {
+    padding: var(--space-16);
+  }
+
   .inner {
+    padding: var(--space-16);
+    gap: var(--space-16);
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -124,6 +129,11 @@
 
   .actions {
     flex-shrink: 0;
+  }
+
+  .reject,
+  .accept {
+    flex: none;
   }
 }
 

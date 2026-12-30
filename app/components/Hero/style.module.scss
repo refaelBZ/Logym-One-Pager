@@ -1,192 +1,91 @@
 @import "../../../styles/vars";
-@import "../../../styles/mixins";
-
-
-// .hero {  margin-top: -$header-height;
-//     z-index: -100;
-// }
-.bgVideo {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  z-index: 0;
-  @include ken-burns-effect;
-}
-
-.overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba($background-color, 0.7); // כהות קלה מעל התמונה
-  z-index: 1;
-}
 
 .hero {
-  position: relative;
-  overflow: hidden;
-  padding-top: $header-height;
-  background: $color-bg;
-  /* padding: 64px 0 48px 0; -> padding פנימי עובר ל-heroContent */
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  flex-direction: column;
-  min-height: 480px; /* גובה מינימלי אחיד לכל ה-Hero */
-
-}
-
-.heroContent {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  max-width: $landing-wide;
+  width: min(100%, $landing-wide);
   margin: 0 auto;
-  padding: $space-64 $space-24 $space-48;
-  min-height: calc(100vh - #{$header-height}); /* תואם ל-hero */
-  min-height: calc(100svh - #{$header-height});
-}
-
-.textWrapper {
+  padding: $space-32 $space-24 $space-48;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  max-width: 550px;
+  align-items: center;
+  gap: $space-48;
+  text-align: center;
 }
 
-.mockupWrapper {
-  display: none;
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 660px;
 }
 
 .title {
+  color: $color-text-strong;
   font-size: var(--fs-h1);
-  font-weight: $font-weight-bold;
-  letter-spacing: -0.03em;
-  color: $color-white;
-  margin-bottom: $space-20;
-  line-height: 1.04;
-  text-shadow: none;
 }
 
-.subtitle {
-  font-size: var(--fs-lead);
-  // On the hero video, app muted (#A5ADA2) is 3.5:1 on the brightest frame.
-  color: $color-text-muted;
-  font-weight: $font-weight-light;
-  margin-bottom: $space-32;
-  line-height: 1.6;
-  max-width: 36ch;
-}
-
-.description {
-  font-size: $font-size-base;
-  color: $text-color;
-  font-weight: $font-weight-light;
-  margin-bottom: $space-32;
-  line-height: $line-height-relaxed;
-  max-width: 450px;
+.nowrap {
+  white-space: nowrap;
 }
 
 .highlight {
   display: block;
-  color: $main-color;
-}
-
-.launch {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  width: 100%;
-  margin-top: $space-32;
-}
-
-.overline {
-  margin: 0 0 $space-12;
-  font-family: $font-family-sans;
-  font-size: 11px;
-  font-weight: $font-weight-bold;
-  line-height: 16px;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
   color: $color-accent;
+  text-wrap: balance;
 }
 
-.stores {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $space-12;
-  width: 100%;
+.subtitle {
+  max-width: 40ch;
+  margin-top: $space-20;
+  color: $color-text-muted;
+  font-size: var(--fs-lead);
+  line-height: $line-height-relaxed;
 }
 
-.store {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  height: 52px;
-  padding: 0 $space-16;
-  border-radius: $radius-16;
-  background: $glass-sheen, $glass-fill;
-  border: 1px solid $glass-border;
-  box-shadow: $glass-shadow-flat;
-  color: $color-text-strong;
-  font-family: $font-family-sans;
+.platforms {
+  margin-top: $space-16;
+  color: $color-text;
   font-size: $font-size-sm;
-  font-weight: $font-weight-bold;
-  line-height: calc(20 / 14);
-  backdrop-filter: blur($glass-blur) saturate($glass-saturate);
-  -webkit-backdrop-filter: blur($glass-blur) saturate($glass-saturate);
+}
 
-  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-    background: $color-surface;
+@media (min-width: $bp-md) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: $space-40;
+    padding-block: $space-64 $space-80;
+    text-align: start;
+  }
+
+  .copy {
+    align-items: flex-start;
+  }
+
+  .copy > form {
+    margin-inline: 0;
   }
 }
 
-.mark {
-  display: block;
-  flex-shrink: 0;
+// Headline sizes chosen so each sentence breaks cleanly in its column.
+@media (max-width: 420px) {
+  .title {
+    font-size: 2rem;
+  }
 }
 
-.markApple {
-  width: 22px;
-  height: 22px;
+@media (max-width: 359px) {
+  .title {
+    font-size: 1.75rem;
+  }
 }
 
-.markPlay {
-  width: auto;
-  height: 22px;
+@media (min-width: $bp-md) and (max-width: #{$bp-lg - 1px}) {
+  .title {
+    font-size: 2.375rem;
+  }
 }
 
-@media (max-width: $bp-md) {
-    .heroContent{
-        width: auto;
-        padding: $space-20
-    }
-    .textWrapper{
-      width: 100%;
-    }
-
-    .launch {
-      margin-top: $space-24;
-    }
-
-    .stores {
-      flex-direction: column;
-    }
-
-    .store {
-      width: 100%;
-    }
-    
-    .bgVideo {
-      object-position: 70% center;
-    }
+@media (min-width: $bp-lg) {
+  .title {
+    font-size: 4rem;
+  }
 }

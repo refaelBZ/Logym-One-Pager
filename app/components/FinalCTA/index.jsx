@@ -1,24 +1,15 @@
-"use client";
-import styles from "./style.module.scss";
-import { useScrollAnimation } from "../../hooks/useScrollAnimation";
-import EarlyAccessForm from "../EarlyAccess/EarlyAccessForm";
-import { CTA_LOCATION } from "@/lib/analytics";
+import Card from '../Card';
+import EarlyAccessForm from '../EarlyAccess/EarlyAccessForm';
+import Section from '../Section';
+import { CTA_LOCATION } from '@/lib/analytics';
+import styles from './style.module.scss';
 
 export default function FinalCTA() {
-  const contentRef = useScrollAnimation({ threshold: 0.4 });
-
   return (
-    <section className={styles.finalCtaSection}>
-      {/* <div className={styles.backgroundVisual}></div> */}
-      <div className={styles.content} ref={contentRef}>
-        <h2 className={`${styles.title} animate-on-scroll`}>
-          Your time is too precious to waste on guesswork.
-        </h2>
-        <p className={`${styles.subtitle} animate-on-scroll`}>
-          The path to real progress starts with a single click. Joining the waitlist is free.
-        </p>
+    <Section title="Don't lose sight of your progress.">
+      <Card variant="interactive" className={styles.card}>
         <EarlyAccessForm location={CTA_LOCATION.landingFooter} />
-      </div>
-    </section>
+      </Card>
+    </Section>
   );
-} 
+}

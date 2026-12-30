@@ -1,12 +1,30 @@
 @import "../../../styles/vars";
 @import "../../../styles/mixins";
 
-// החלת ה-mixin החדש על מחלקת הכפתור
+// The one lime button. `compact` for the header, `block` to fill its container.
 .button {
   @include button-premium;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
-// ניתן להוסיף כאן וריאציות בעתיד, לדוגמה:
-// .secondary {
-//   ...
-// } 
+.compact {
+  min-height: 44px;
+  padding: 0 $space-16;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  white-space: nowrap;
+}
+
+.block {
+  width: 100%;
+}
+
+@media (max-width: 420px) {
+  .compact {
+    padding: 0 $space-8;
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+}

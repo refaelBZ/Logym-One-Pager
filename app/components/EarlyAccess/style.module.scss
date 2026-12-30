@@ -21,26 +21,18 @@
   line-height: 16px;
 }
 
-// Figma Form / Field (2115:1059): recessed fill, flat hairline, inner shadow only.
 .input {
+  @include recessed;
   appearance: none;
   -webkit-appearance: none;
-  box-sizing: border-box;
   width: 100%;
   min-height: 46px;
-  padding: 12px 14px;
-  border: 1px solid rgba(244, 247, 241, 0.04);
-  border-radius: 12px;
-  background: rgba(5, 6, 5, 0.3);
-  background-image: none;
+  padding: $space-12 $space-14;
   color: $color-text-strong;
   font-family: $font-family-sans;
   font-size: 16px;
   font-weight: 400;
   line-height: 22px;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
 }
 
 .input::placeholder {
@@ -50,17 +42,11 @@
 
 .input:focus-visible {
   border-color: $color-accent;
-  background: rgba(5, 6, 5, 0.3);
-  background-image: none;
   outline: none;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
 }
 
 .input[aria-invalid='true'] {
-  border: 1px solid rgba(255, 107, 92, 0.6);
-  background: rgba(5, 6, 5, 0.3);
-  background-image: none;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+  border-color: $color-danger;
 }
 
 .input:disabled {
@@ -76,13 +62,6 @@
   overflow: hidden;
 }
 
-.submit {
-  @include button-premium;
-  width: 100%;
-  cursor: pointer;
-}
-
-.submit:focus-visible,
 .close:focus-visible {
   outline: 2px solid var(--color-white);
   outline-offset: 3px;
@@ -101,22 +80,15 @@
   color: $color-text;
 }
 
-.submit:disabled {
-  cursor: progress;
-  opacity: 0.72;
-}
-
 .note {
   color: $color-text;
 }
 
 .note a {
   color: $color-accent;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+  // Inline padding grows the hit area (to 44px) without moving the text around it.
   margin-inline: -4px;
-  padding-inline: 4px;
+  padding: 13px 4px;
   text-underline-offset: 0.18em;
   text-decoration: underline;
 }
@@ -134,18 +106,13 @@
 }
 
 .success {
-  @include card-info;
-  & {
-    width: fit-content;
-    max-width: 100%;
-    margin-top: $space-20;
-    padding: $space-16 $space-20;
-    border-radius: $radius-16;
-    display: flex;
-    align-items: center;
-    gap: $space-12;
-    color: $color-text-strong;
-  }
+  width: fit-content;
+  max-width: 100%;
+  margin: $space-20 auto 0;
+  display: flex;
+  align-items: center;
+  gap: $space-12;
+  color: $color-text-strong;
 }
 
 .successMark {
@@ -237,10 +204,4 @@
 
 .dialog .form {
   margin-top: var(--space-16);
-  padding: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
 }

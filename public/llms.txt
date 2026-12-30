@@ -1,6 +1,6 @@
 # Logym
 
-> Logym is a fast, one-screen workout tracker: log weight and reps between sets and see your progress over time.
+> Logym is a workout log for strength training: record weight, reps and difficulty between sets and see how your lifts change over time.
 
 Logym (https://www.logym.fit) is the marketing site for the Logym strength-training app. The site covers the product landing page, free interactive calculators, and a library of strength-training guides.
 

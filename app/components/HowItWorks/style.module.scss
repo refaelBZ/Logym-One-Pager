@@ -1,0 +1,43 @@
+@import '../../../styles/vars';
+
+.steps {
+  display: grid;
+  gap: $space-48;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+
+  @media (min-width: $bp-md) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: $space-24;
+  }
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  counter-increment: step;
+}
+
+.title {
+  color: $color-text-strong;
+  font-size: var(--fs-h3);
+
+  &::before {
+    content: counter(step) '. ';
+  }
+}
+
+// Grows so the three phones line up when one text wraps further.
+.text {
+  flex: 1 0 auto;
+  max-width: 30ch;
+  margin: $space-8 0 $space-24;
+  color: $color-text;
+  font-size: var(--fs-body);
+  line-height: $line-height-relaxed;
+}

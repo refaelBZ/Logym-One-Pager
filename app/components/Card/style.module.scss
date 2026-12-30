@@ -1,0 +1,10 @@
+@import '../../../styles/vars';
+@import '../../../styles/mixins';
+
+.info {
+  @include card-info;
+}
+
+.interactive {
+  @include card-interactive;
+}

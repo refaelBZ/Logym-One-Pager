@@ -5,7 +5,7 @@ import Breadcrumbs from '../../components/blog/Breadcrumbs';
 import JsonLd from '../../components/blog/JsonLd';
 import { formatDate, getAllAuthors, getAuthor, getPostsByAuthor } from '@/lib/blog';
 import { breadcrumbSchema, profilePageSchema } from '@/lib/schema';
-import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
+import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_NAME } from '@/lib/site';
 import styles from '../author.module.scss';
 
 export const dynamic = 'force-static';
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
         url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'Logym logo mark on a dark background',
+        alt: DEFAULT_OG_IMAGE_ALT,
       };
 
   return {
