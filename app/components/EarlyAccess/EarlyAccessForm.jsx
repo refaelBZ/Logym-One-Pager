@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { trackCtaClick, trackWaitlistSubmit } from '@/lib/analytics';
 import { PRIVACY_EMAIL } from '@/lib/legal';
 import { buildWaitlistPayload, isValidEmail, submitWaitlist } from '@/lib/waitlist';
+import buttonStyles from '@/app/components/Button/style.module.scss';
 import styles from './style.module.scss';
 
 export default function EarlyAccessForm({ location, layout = 'inline' }) {
@@ -123,7 +124,7 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
         />
       </label>
       <p className={styles.reassurance}>No spam. To unsubscribe, email {PRIVACY_EMAIL}.</p>
-      <button className={styles.submit} type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>
+      <button className={`${buttonStyles.button} ${buttonStyles.block} ${styles.submit}`} type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>
         {status === 'sending' ? 'Sending...' : 'Join the waitlist'}
       </button>
       {status === 'invalid' ? (
