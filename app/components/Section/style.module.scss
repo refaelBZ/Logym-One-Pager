@@ -1,0 +1,51 @@
+@import '../../../styles/vars';
+
+.section {
+  width: min(100%, $landing-wide);
+  margin: 0 auto;
+  padding: $space-48 $space-24;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-32;
+
+  @media (min-width: $bp-md) {
+    padding: $space-80 $space-24;
+    gap: $space-48;
+  }
+}
+
+.heading {
+  max-width: $content-width;
+  text-align: center;
+}
+
+.title {
+  color: $color-text-strong;
+  font-size: var(--fs-h2);
+}
+
+.lead {
+  max-width: 46ch;
+  margin: $space-16 auto 0;
+  color: $color-text;
+  font-size: var(--fs-lead);
+  line-height: $line-height-relaxed;
+}
+
+@media (min-width: $bp-md) {
+  .split {
+    flex-direction: row;
+    justify-content: center;
+    gap: $space-96;
+
+    .heading {
+      max-width: 440px;
+      text-align: start;
+    }
+
+    .lead {
+      margin-inline: 0;
+    }
+  }
+}

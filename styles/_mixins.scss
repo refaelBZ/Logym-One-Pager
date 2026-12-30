@@ -34,11 +34,6 @@
     padding: $space-20;
   }
   
-  @mixin canvas-glow {
-    background-color: $color-bg;
-    background-image: $ambient-lime, $ambient-neutral;
-  }
-
   // $blur: card frost from tablet up. Bars pass true for the single sticky layer.
   @mixin liquid-glass($blur: false) {
     background: $glass-sheen, $glass-fill;
@@ -91,42 +86,46 @@
     }
   }
 
-  @mixin card-info {
-    position: relative;
-    border-radius: $radius-20;
+// Web presets of the app card materials. Cards never cast a drop shadow and are
+// never stacked on each other.
+@mixin card-base {
+  position: relative;
+  border-radius: $radius-20;
+  padding: $space-24;
+
+  @media (min-width: $bp-md) {
     padding: $space-32;
-    @include liquid-glass;
-    box-shadow: $glass-shadow-flat;
   }
+}
 
-  // Whole-card tap targets (blog and tool cards). Not used on the landing page.
-  @mixin card-interactive {
-    position: relative;
-    border-radius: $radius-20;
-    padding: $space-32;
-    transition: border-color $motion-base $ease-standard;
+// Information or a group of controls.
+@mixin card-info {
+  @include card-base;
+  background: $card-info-fill;
+  border: 1px solid $card-info-border;
+  backdrop-filter: blur($card-info-blur);
+  -webkit-backdrop-filter: blur($card-info-blur);
+}
 
-    &:hover {
-      border-color: rgba(244, 247, 241, 0.28);
-    }
+// The main action surface, or a card that is one tap target.
+@mixin card-interactive {
+  @include card-base;
+  background: $card-interactive-fill;
+  border: 1px solid $card-interactive-border;
+  backdrop-filter: blur($card-interactive-blur);
+  -webkit-backdrop-filter: blur($card-interactive-blur);
+}
 
-    @include liquid-glass;
-  }
+// Inputs only. The border is brighter than the app's so the field reads as a control (WCAG 1.4.11).
+@mixin recessed {
+  border: 1px solid $color-field-border;
+  border-radius: $radius-16;
+  background: $recessed-fill;
+  box-shadow: $shadow-inset;
+  backdrop-filter: blur($recessed-blur);
+  -webkit-backdrop-filter: blur($recessed-blur);
+}
 
-  @mixin card-style {
-    display: flex;
-    flex-direction: column;
-    border-radius: $radius-20;
-    padding: $space-32;
-    transition: border-color $motion-base $ease-standard;
-
-    &:hover {
-      border-color: rgba(244, 247, 241, 0.28);
-    }
-
-    @include liquid-glass;
-  }
-  
   @mixin border-card-style {
     border: 1px solid $border-color;
     border-radius: $radius-15;

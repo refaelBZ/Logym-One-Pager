@@ -1,0 +1,19 @@
+@import '../../../styles/vars';
+
+// The radii are percentages so the corners keep their shape at any width.
+.frame {
+  flex-shrink: 0;
+  width: min(100%, 280px);
+  padding: $space-6;
+  border: 1px solid $card-interactive-border;
+  border-radius: 15% / 7%;
+  background: $color-surface;
+  box-shadow: $shadow-floating;
+}
+
+.screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 13% / 6%;
+}

@@ -182,7 +182,6 @@ body {
   --font-sans: var(--font-body), Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   background-color: $color-bg;
-  background-image: $ambient-lime, $ambient-neutral;
   color: $text-color;
   font-family: var(--font-body), Arial, sans-serif;
   font-weight: 400;
@@ -193,6 +192,16 @@ body {
   accent-color: $color-accent;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+}
+
+// Shared screen background, fixed like the app's: it does not stretch with page length.
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: $screen-glow-top, $screen-glow-side;
 }
 
 @media (prefers-reduced-motion: no-preference) {
