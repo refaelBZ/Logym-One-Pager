@@ -22,8 +22,9 @@ Last reviewed in-repo: 2026-11-16.
 
 ## Minimum age
 
-- Product decision: **minimum age 16 globally** (`MINIMUM_AGE` in `lib/legal.js`).
-- Age 16 satisfies GDPR Art. 8 in every EU/EEA member state and is above the
+- Product decision: **minimum age 18 globally** (`MINIMUM_AGE` in `lib/legal.js`),
+  matching the app (owner, 2026-12-30).
+- Age 18 is at or above GDPR Art. 8 in every EU/EEA member state and above the
   US COPPA under-13 threshold. No parental-consent or country-based age-gate
   open item.
 
