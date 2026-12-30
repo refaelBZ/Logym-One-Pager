@@ -220,19 +220,6 @@ body::before {
     scroll-behavior: auto !important;
   }
 
-  .animate-on-scroll,
-  [class*='animate-slide'],
-  [class*='animate-scale'] {
-    opacity: 1 !important;
-    transform: none !important;
-  }
-
-  .ken-burns,
-  .ken-burns.ken-burns-active {
-    transform: none !important;
-    animation: none !important;
-  }
-
   video {
     animation: none !important;
   }

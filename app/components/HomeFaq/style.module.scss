@@ -1,0 +1,5 @@
+@import '../../../styles/vars';
+
+.card {
+  width: min(100%, $content-width);
+}

@@ -3,6 +3,7 @@ import Section from "./components/Section";
 import SiteShell from "./components/SiteShell";
 import HowItWorks from "./components/HowItWorks";
 import ProgressSection from "./components/ProgressSection";
+import HomeFaq from "./components/HomeFaq";
 import FinalCTA from "./components/FinalCTA";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
 
@@ -47,6 +48,7 @@ export default function Home() {
       />
       <HowItWorks />
       <ProgressSection />
+      <HomeFaq />
       <FinalCTA />
     </SiteShell>
   );

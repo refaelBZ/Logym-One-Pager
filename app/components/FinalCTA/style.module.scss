@@ -1,55 +1,9 @@
-@import "../../../styles/vars";
-@import "../../../styles/mixins";
+@import '../../../styles/vars';
 
-.finalCtaSection {
-  padding: $space-64 $space-20;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  background: transparent;
-}
+.card {
+  width: min(100%, 480px);
 
-.content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: min(100%, $content-width);
-  padding: $space-40 $space-24 $space-32;
-  border-radius: $radius-24;
-  @include liquid-glass;
-  box-shadow: $glass-shadow-flat;
-}
-
-.title {
-  @include headingTitle;
-  color: $color-white;
-  margin-bottom: $space-24;
-  line-height: 1.12;
-  max-width: 14em;
-
-  &::before {
-    content: "";
-    display: block;
-    width: 36px;
-    height: 2px;
-    margin: 0 auto $space-20;
-    border-radius: 2px;
-    background: $main-color;
-    box-shadow: none;
+  > * {
+    margin-top: 0;
   }
 }
-
-.subtitle {
-  font-size: var(--fs-lead);
-  color: $color-text;
-  margin-bottom: $space-40;
-  max-width: 42ch;
-  line-height: 1.6;
-}
-
-@media (min-width: $bp-md) {
-  .finalCtaSection {
-    padding: $space-96 $space-24;
-  }
-} 

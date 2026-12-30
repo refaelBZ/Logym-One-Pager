@@ -27,23 +27,11 @@
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
+  column-gap: $space-20;
   list-style: none;
   margin: 0;
-  padding: 0 $space-16;
-  max-width: 720px;
-}
-
-.links li {
-  display: flex;
-  align-items: center;
-}
-
-.links li + li::before {
-  content: "";
-  width: 1px;
-  height: 12px;
-  background: rgba(244, 247, 241, 0.18);
-  margin-inline: $space-12;
+  padding: 0;
+  max-width: $content-width;
 }
 
 .link {
@@ -68,19 +56,5 @@
     outline: 2px solid $main-color;
     outline-offset: 3px;
     border-radius: 2px;
-  }
-}
-
-@media (max-width: $bp-md) {
-  .links {
-    gap: 4px 8px;
-  }
-
-  .links li + li::before {
-    content: none;
-  }
-
-  .link {
-    padding: 10px 12px;
   }
 }
