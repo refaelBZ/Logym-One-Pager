@@ -1,8 +1,7 @@
 import Hero from "./components/Hero";
 import Section from "./components/Section";
 import SiteShell from "./components/SiteShell";
-import SolutionSection from "./components/SolutionSection";
-import BenefitsSection from "./components/BenefitsSection";
+import HowItWorks from "./components/HowItWorks";
 import ProgressSection from "./components/ProgressSection";
 import FinalCTA from "./components/FinalCTA";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
@@ -46,8 +45,7 @@ export default function Home() {
         title="Still scrolling through notes between sets?"
         lead="Finding last week's numbers and writing down today's are two separate chores. Logym puts your previous values in the controls you use to record the current set."
       />
-      <SolutionSection />
-      <BenefitsSection />
+      <HowItWorks />
       <ProgressSection />
       <FinalCTA />
     </SiteShell>
