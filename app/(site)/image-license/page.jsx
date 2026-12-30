@@ -16,9 +16,8 @@ export default function ImageLicensePage() {
     >
       <h2>Logym brand assets</h2>
       <p>
-        The Logym name, logo (including{' '}
-        <a href="https://www.logym.fit/logym.svg">logym.svg</a>), and other
-        images we create for this site, such as author photos, are © Logym.
+        The Logym name and logo (including{' '}
+        <a href="https://www.logym.fit/logym.svg">logym.svg</a>) are © Logym.
         You need permission before you copy or reuse them.
       </p>
       <p>
