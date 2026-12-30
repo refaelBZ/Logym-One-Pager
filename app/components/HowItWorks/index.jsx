@@ -4,14 +4,14 @@ import styles from './style.module.scss';
 
 const steps = [
   {
-    title: 'Open your workout',
-    text: 'The next time you do it, your last numbers are already in the pickers.',
+    title: 'Pick your workout',
+    text: 'Choose what you are training today and start.',
     screen: 'home',
     alt: 'Logym home screen with a workout ready to start',
   },
   {
     title: 'Change what differs',
-    text: 'Adjust weight, reps or difficulty (1 to 10), then complete the set.',
+    text: 'Each exercise starts from what you did last time. Change what differs and log the set.',
     screen: 'workout',
     alt: 'Logym pickers set to weight 24, 9 reps and difficulty 9',
   },

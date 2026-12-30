@@ -98,7 +98,7 @@
 
 // Inputs only. The border is brighter than the app's so the field reads as a control (WCAG 1.4.11).
 @mixin recessed {
-  border: 1px solid $color-field-border;
+  border: 1px solid $recessed-border;
   border-radius: $radius-16;
   background: $recessed-fill;
   box-shadow: $shadow-inset;
@@ -178,8 +178,12 @@
     outline-offset: 3px;
   }
 
-  &:disabled,
+  // Busy keeps the lime material: the label says what is happening.
   &[aria-busy='true'] {
+    cursor: progress;
+  }
+
+  &:disabled:not([aria-busy='true']) {
     background: rgba(244, 247, 241, 0.06);
     border-color: rgba(244, 247, 241, 0.08);
     color: rgba(244, 247, 241, 0.35);

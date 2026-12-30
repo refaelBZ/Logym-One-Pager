@@ -5,7 +5,11 @@ export default function ProgressSection() {
   return (
     <Section
       split
-      title="Know what you lifted. Know where you stand."
+      title={
+        <>
+          <span>Know what you lifted.</span> <span>Know where you stand.</span>
+        </>
+      }
       lead="See how each lift changes over sessions. Pick an exercise and compare each session with the one before, as a percentage."
     >
       <PhoneFrame

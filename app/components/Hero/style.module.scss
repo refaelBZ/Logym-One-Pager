@@ -15,7 +15,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: 560px;
+  max-width: 660px;
 }
 
 .title {
@@ -28,7 +28,9 @@
 }
 
 .highlight {
+  display: block;
   color: $color-accent;
+  text-wrap: balance;
 }
 
 .subtitle {
@@ -63,9 +65,27 @@
   }
 }
 
-// Beside the phone on a tablet the column is narrow, so the headline steps down.
+// Headline sizes chosen so each sentence breaks cleanly in its column.
+@media (max-width: 420px) {
+  .title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .title {
+    font-size: 1.75rem;
+  }
+}
+
 @media (min-width: $bp-md) and (max-width: #{$bp-lg - 1px}) {
   .title {
-    font-size: 2.75rem;
+    font-size: 2.375rem;
+  }
+}
+
+@media (min-width: $bp-lg) {
+  .title {
+    font-size: 4rem;
   }
 }

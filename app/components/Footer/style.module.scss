@@ -23,15 +23,23 @@
 }
 
 .links {
-  display: flex;
-  flex-wrap: wrap;
+  // Ten links: two even rows below desktop, one row from there up.
+  display: grid;
+  grid-template-columns: repeat(2, auto);
   justify-content: center;
-  align-items: center;
+  justify-items: center;
   column-gap: $space-20;
   list-style: none;
   margin: 0;
   padding: 0;
-  max-width: $content-wide;
+
+  @media (min-width: $bp-md) {
+    grid-template-columns: repeat(5, auto);
+  }
+
+  @media (min-width: $bp-lg) {
+    grid-template-columns: repeat(10, auto);
+  }
 }
 
 .link {

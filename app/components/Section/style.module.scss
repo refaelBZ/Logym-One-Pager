@@ -23,6 +23,12 @@
 .title {
   color: $color-text-strong;
   font-size: var(--fs-h2);
+
+  // A heading given as sentences in spans gets one per line.
+  span {
+    display: block;
+    text-wrap: balance;
+  }
 }
 
 .lead {
@@ -37,15 +43,28 @@
   .split {
     flex-direction: row;
     justify-content: center;
-    gap: $space-96;
+    gap: $space-40;
 
     .heading {
-      max-width: 440px;
+      max-width: 540px;
       text-align: start;
     }
 
     .lead {
       margin-inline: 0;
     }
+  }
+}
+
+// The tablet column is too narrow for a sentence per line at the full heading size.
+@media (min-width: $bp-md) and (max-width: #{$bp-lg - 1px}) {
+  .split .title {
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: $bp-lg) {
+  .split {
+    gap: $space-96;
   }
 }

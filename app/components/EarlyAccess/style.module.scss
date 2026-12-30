@@ -80,22 +80,15 @@
   color: $color-text;
 }
 
-.form .submit:disabled {
-  cursor: progress;
-  opacity: 0.72;
-}
-
 .note {
   color: $color-text;
 }
 
 .note a {
   color: $color-accent;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+  // Inline padding grows the hit area (to 44px) without moving the text around it.
   margin-inline: -4px;
-  padding-inline: 4px;
+  padding: 13px 4px;
   text-underline-offset: 0.18em;
   text-decoration: underline;
 }
@@ -113,18 +106,13 @@
 }
 
 .success {
-  @include card-info;
-  & {
-    width: fit-content;
-    max-width: 100%;
-    margin-top: $space-20;
-    padding: $space-16 $space-20;
-    border-radius: $radius-16;
-    display: flex;
-    align-items: center;
-    gap: $space-12;
-    color: $color-text-strong;
-  }
+  width: fit-content;
+  max-width: 100%;
+  margin: $space-20 auto 0;
+  display: flex;
+  align-items: center;
+  gap: $space-12;
+  color: $color-text-strong;
 }
 
 .successMark {
@@ -216,10 +204,4 @@
 
 .dialog .form {
   margin-top: var(--space-16);
-  padding: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
 }

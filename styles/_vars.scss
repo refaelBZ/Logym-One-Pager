@@ -116,6 +116,8 @@ $card-info-border: rgba($color-text-strong, 0.08);
 $card-info-blur: 8px;
 $recessed-fill: rgba(5, 6, 5, 0.3);
 $recessed-blur: 12px;
+// 3:1 against the lightest card and dialog surfaces.
+$recessed-border: #7F8C7D;
 $lime-sheen: linear-gradient(180deg, rgba(244, 247, 241, 0.34) 0%, rgba(244, 247, 241, 0.06) 48%, rgba(244, 247, 241, 0) 100%);
 $shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.55);
 $shadow-glow: 0 6px 20px rgba(189, 255, 50, 0.278);
