@@ -5,7 +5,7 @@ import HowItWorks from "./components/HowItWorks";
 import ProgressSection from "./components/ProgressSection";
 import HomeFaq from "./components/HomeFaq";
 import FinalCTA from "./components/FinalCTA";
-import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_URL } from "@/lib/site";
 
 const title = "Logym - Effortless real-time workout logging. Progress you can see.";
 const description = "A workout log for strength training. Record weight, reps and difficulty during your workout and see how your lifts change over time.";
@@ -26,7 +26,7 @@ export const metadata = {
         url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Logym — Effortless real-time workout logging. Progress you can see.",
+        alt: DEFAULT_OG_IMAGE_ALT,
       },
     ],
   },

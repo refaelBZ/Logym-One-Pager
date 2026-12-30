@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/blog/Breadcrumbs';
 import JsonLd from '../components/blog/JsonLd';
 import { formatDate, getRenderablePosts } from '@/lib/blog';
 import { breadcrumbSchema } from '@/lib/schema';
-import { absoluteUrl, BREAKPOINT_MD, DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
+import { absoluteUrl, BREAKPOINT_MD, DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_NAME } from '@/lib/site';
 import styles from './blog.module.scss';
 
 const title = 'Strength Training Guides';
@@ -31,7 +31,7 @@ export const metadata = {
         url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'Logym logo mark on a dark background',
+        alt: DEFAULT_OG_IMAGE_ALT,
       },
     ],
   },

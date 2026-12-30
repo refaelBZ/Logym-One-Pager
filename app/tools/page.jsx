@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Breadcrumbs from '../components/blog/Breadcrumbs';
 import JsonLd from '../components/blog/JsonLd';
 import { breadcrumbSchema } from '@/lib/schema';
-import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
+import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_NAME } from '@/lib/site';
 import { TOOLS } from '@/lib/tools/catalog';
 import { CardArrow, ToolIcon } from './ToolIcons';
 import styles from './tools.module.scss';
@@ -24,7 +24,7 @@ export const metadata = {
         url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'Logym logo mark on a dark background',
+        alt: DEFAULT_OG_IMAGE_ALT,
       },
     ],
   },

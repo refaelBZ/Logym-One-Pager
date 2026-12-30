@@ -6,7 +6,7 @@ import Faq from '../../components/blog/Faq';
 import JsonLd from '../../components/blog/JsonLd';
 import { CTA_LOCATION } from '@/lib/analytics';
 import { breadcrumbSchema, faqSchema, webApplicationSchema } from '@/lib/schema';
-import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
+import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_NAME } from '@/lib/site';
 import { getTool, TOOLS } from '@/lib/tools/catalog';
 import { LIFTS, LEVELS, THRESHOLDS } from '@/lib/tools/strength-standards';
 import ReferenceTables from '../ReferenceTables';
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }) {
           url: DEFAULT_OG_IMAGE,
           width: 1200,
           height: 630,
-          alt: 'Logym logo mark on a dark background',
+          alt: DEFAULT_OG_IMAGE_ALT,
         },
       ],
     },
