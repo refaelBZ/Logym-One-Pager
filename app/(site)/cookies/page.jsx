@@ -20,10 +20,11 @@ export default function CookiesPage() {
       <h2>1. Summary</h2>
       <p>
         The marketing site (<strong>www.logym.fit</strong>) can use Google
-        Analytics 4, which sets non-essential cookies/identifiers. Analytics
-        storage stays denied until you choose <strong>Accept analytics</strong>.
-        We use Google Consent Mode v2 so that choice is applied before
-        measurement begins.
+        Analytics 4, which sets non-essential cookies/identifiers. Google’s
+        analytics script is not loaded until you choose{' '}
+        <strong>Accept analytics</strong>. If you later switch to{' '}
+        <strong>Essential only</strong>, measurement stops and the Google
+        Analytics cookies are removed from your browser.
       </p>
       <p>
         The Logym service primarily uses browser <code>localStorage</code> for
@@ -60,9 +61,10 @@ export default function CookiesPage() {
       <p>
         We do not use a Google Tag Manager container on this site. Analytics
         scripts are omitted in development and on Vercel preview deployments.
-        On the production host (<code>www.logym.fit</code>), Google’s tag may
-        load with Consent Mode defaults of{' '}
-        <code>analytics_storage: denied</code> until you accept.
+        On the production host (<code>www.logym.fit</code>), Google’s script is
+        requested only after you accept analytics. It is not requested before
+        you choose, or if you choose <strong>Essential only</strong>.
+        Advertising storage stays denied (Google Consent Mode v2).
       </p>
 
       <h2>4. The Logym service</h2>

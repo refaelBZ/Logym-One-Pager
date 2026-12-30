@@ -85,9 +85,8 @@ export default function PrivacyPage() {
         approximate usage data on <strong>www.logym.fit</strong> (pages viewed,
         device/browser information, approximate location derived by Google, and
         similar metrics). See the <Link href="/cookies">Cookie Policy</Link>.
-        Analytics storage stays denied by default (Google Consent Mode v2) until
-        you consent. You can change your choice anytime on the Cookie Policy
-        page.
+        Google’s analytics script is not loaded until you consent. You can change
+        your choice anytime on the Cookie Policy page.
       </p>
       <p>
         Site fonts (Manrope and Space Grotesk) are self-hosted with the
