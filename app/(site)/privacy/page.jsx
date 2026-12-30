@@ -100,9 +100,9 @@ export default function PrivacyPage() {
       <h3>Early access signup</h3>
       <p>
         If you submit your email on this site to ask for early access, we
-        collect that email address. We use it only to tell you when early
-        access opens and to write to you about Logym. We store it in our
-        database. You can ask us to remove it by emailing{' '}
+        collect that email address. We use it only to send you an early access
+        invitation. We store it in our database. You can ask us to remove it by
+        emailing{' '}
         <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.
       </p>
 
