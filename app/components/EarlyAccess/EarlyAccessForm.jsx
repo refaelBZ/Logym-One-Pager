@@ -112,10 +112,10 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
         }}
       />
       <label className={styles.honeypot} aria-hidden="true">
-        Company
+        Leave this empty
         <input
           type="text"
-          name="company"
+          name="lg_hp"
           tabIndex={-1}
           autoComplete="off"
           value={company}
