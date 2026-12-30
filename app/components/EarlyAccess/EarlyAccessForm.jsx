@@ -4,7 +4,6 @@ import { useId, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { trackCtaClick, trackWaitlistSubmit } from '@/lib/analytics';
-import { WAITLIST_SOCIAL_PROOF } from '@/lib/site';
 import { buildWaitlistPayload, isValidEmail, submitWaitlist } from '@/lib/waitlist';
 import styles from './style.module.scss';
 
@@ -87,7 +86,6 @@ export default function EarlyAccessForm({ location, layout = 'inline' }) {
 
   return (
     <form className={styles.form} onSubmit={onSubmit} noValidate>
-      <p className={styles.proof}>{WAITLIST_SOCIAL_PROOF}</p>
       <label className={styles.label} htmlFor={emailId}>Email</label>
       <input
         id={emailId}
