@@ -23,6 +23,10 @@
   font-size: var(--fs-h1);
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .highlight {
   color: $color-accent;
 }

@@ -8,7 +8,7 @@ export default function Hero() {
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.copy}>
         <h1 id="hero-title" className={styles.title}>
-          Effortless real-time workout logging. <span className={styles.highlight}>Progress you can see.</span>
+          Effortless <span className={styles.nowrap}>real-time</span> workout logging. <span className={styles.highlight}>Progress you can see.</span>
         </h1>
         <p className={styles.subtitle}>
           A workout log for strength training. Record weight, reps and difficulty set by set, as you lift.
