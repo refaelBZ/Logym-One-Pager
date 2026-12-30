@@ -9,7 +9,7 @@ const items = [
   {
     question: 'How much does Logym cost?',
     answer:
-      'Free trial, then a paid plan. After the trial you can still see your history and export it. Logging new workouts and viewing progress charts need a paid plan.',
+      'Free trial, then a paid plan. After the trial your history is kept and you can export it. Logging new workouts and viewing progress charts need a paid plan.',
   },
   {
     question: 'Which phones is it for?',
